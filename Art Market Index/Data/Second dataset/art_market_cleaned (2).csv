@@ -1,0 +1,2501 @@
+name_of_painter,subject_of_painting,style,medium,size,frame,location,price_usd,delivery_days,shipment
+Noah,Seascape,Abstract Expressionism,Watercolor,"20""x30""",Yes,Chicago,459,6,Free Shipping
+Vincent,Abstract,Abstract Expressionism,Charcoal,"20""x30""",No,Miami,657,6,Free Shipping
+Ava,Still Life,Modern,Watercolor,"18""x24""",No,Miami,907,7,Standard
+Liam,Wildlife,Cubism,Acrylic,"18""x24""",No,Calgary,649,3,Standard
+Olivia,Landscape,Abstract Expressionism,Charcoal,"30""x40""",Yes,Miami,539,5,Free Shipping
+Ava,Landscape,Abstract Expressionism,Watercolor,"24""x36""",No,Chicago,943,3,Free Shipping
+Frida,Fantasy,Modern,Charcoal,"18""x24""",Yes,Montreal,623,4,Free Shipping
+Jija,Fantasy,Cubism,Watercolor,"30""x40""",No,Montreal,344,4,Free Shipping
+Noah,Fantasy,Surrealism,Oil,"16""x20""",Yes,Los Angeles,205,3,Free Shipping
+Vincent,Landscape,Abstract Expressionism,Mixed Media,"30""x40""",Yes,Montreal,965,6,Free Shipping
+Leonardo,Portrait,Cubism,Charcoal,"18""x24""",No,Miami,663,10,Express
+Emma,Abstract,Surrealism,Acrylic,"24""x36""",Yes,Los Angeles,715,7,Standard
+Pablo,Seascape,Cubism,Oil,"20""x30""",Yes,Toronto,649,6,Standard
+Pablo,Seascape,Realism,Oil,"16""x20""",Yes,Vancouver,130,4,Standard
+Noah,Wildlife,Realism,Charcoal,"30""x40""",No,Miami,225,8,Free Shipping
+Liam,Wildlife,Impressionism,Watercolor,"20""x30""",Yes,New York,924,7,Free Shipping
+Frida,Wildlife,Modern,Acrylic,"30""x40""",No,New York,879,5,Express
+Emma,Landscape,Surrealism,Oil,"18""x24""",Yes,Miami,205,7,Express
+Emma,Still Life,Surrealism,Acrylic,"24""x36""",Yes,Los Angeles,212,10,Express
+Jija,Fantasy,Cubism,Watercolor,"16""x20""",Yes,Montreal,746,3,Standard
+Liam,Wildlife,Surrealism,Oil,"30""x40""",Yes,Toronto,727,10,Free Shipping
+Frida,Portrait,Modern,Acrylic,"24""x36""",Yes,Vancouver,715,4,Standard
+Leonardo,Wildlife,Modern,Watercolor,"18""x24""",Yes,Chicago,956,4,Free Shipping
+Liam,Fantasy,Realism,Charcoal,"18""x24""",No,Los Angeles,891,8,Express
+Claude,Seascape,Impressionism,Acrylic,"20""x30""",No,Montreal,875,10,Express
+Olivia,Abstract,Surrealism,Mixed Media,"20""x30""",No,Calgary,825,4,Standard
+Olivia,Fantasy,Surrealism,Watercolor,"20""x30""",Yes,Montreal,127,7,Free Shipping
+Pablo,Abstract,Surrealism,Watercolor,"24""x36""",No,New York,452,8,Express
+Frida,Portrait,Abstract Expressionism,Mixed Media,"30""x40""",Yes,Montreal,907,6,Free Shipping
+Ava,Still Life,Realism,Acrylic,"16""x20""",Yes,Vancouver,344,4,Express
+Olivia,Still Life,Modern,Watercolor,"24""x36""",Yes,Calgary,339,10,Standard
+Claude,Portrait,Impressionism,Oil,"20""x30""",Yes,Toronto,663,6,Express
+Leonardo,Abstract,Abstract Expressionism,Charcoal,"16""x20""",No,Los Angeles,221,3,Express
+Frida,Landscape,Realism,Oil,"16""x20""",No,Miami,644,8,Free Shipping
+Leonardo,Wildlife,Cubism,Charcoal,"18""x24""",No,Montreal,505,5,Standard
+Emma,Landscape,Impressionism,Mixed Media,"18""x24""",Yes,Chicago,505,10,Express
+Olivia,Seascape,Abstract Expressionism,Charcoal,"18""x24""",No,New York,450,3,Standard
+Frida,Fantasy,Surrealism,Oil,"16""x20""",No,Los Angeles,907,9,Standard
+Vincent,Still Life,Realism,Oil,"30""x40""",Yes,Miami,623,9,Standard
+Frida,Portrait,Modern,Oil,"16""x20""",No,Chicago,161,4,Standard
+Liam,Still Life,Cubism,Oil,"30""x40""",Yes,Toronto,644,8,Express
+Emma,Still Life,Cubism,Charcoal,"16""x20""",No,Calgary,130,5,Standard
+Leonardo,Fantasy,Cubism,Mixed Media,"24""x36""",No,Los Angeles,840,6,Express
+Ava,Landscape,Realism,Charcoal,"30""x40""",No,Chicago,558,7,Express
+Leonardo,Seascape,Impressionism,Charcoal,"16""x20""",Yes,Toronto,605,7,Express
+Ava,Portrait,Surrealism,Charcoal,"16""x20""",Yes,Miami,868,8,Standard
+Jija,Seascape,Surrealism,Watercolor,"18""x24""",Yes,Montreal,171,3,Express
+Pablo,Wildlife,Modern,Oil,"20""x30""",No,Calgary,663,7,Free Shipping
+Pablo,Wildlife,Impressionism,Oil,"16""x20""",No,Los Angeles,746,8,Express
+Vincent,Landscape,Abstract Expressionism,Oil,"24""x36""",Yes,Miami,854,7,Standard
+Leonardo,Wildlife,Realism,Mixed Media,"16""x20""",Yes,Los Angeles,127,9,Standard
+Noah,Wildlife,Modern,Watercolor,"18""x24""",Yes,Montreal,368,6,Express
+Frida,Seascape,Realism,Watercolor,"30""x40""",Yes,Chicago,965,5,Express
+Jija,Wildlife,Surrealism,Watercolor,"20""x30""",No,Montreal,719,9,Express
+Claude,Landscape,Abstract Expressionism,Oil,"24""x36""",Yes,Los Angeles,197,7,Standard
+Pablo,Seascape,Surrealism,Acrylic,"18""x24""",No,Calgary,965,9,Express
+Noah,Abstract,Modern,Oil,"30""x40""",No,Los Angeles,222,3,Standard
+Noah,Seascape,Cubism,Charcoal,"20""x30""",Yes,Montreal,727,8,Standard
+Claude,Still Life,Modern,Watercolor,"18""x24""",Yes,Montreal,719,6,Express
+Emma,Still Life,Abstract Expressionism,Charcoal,"30""x40""",Yes,Calgary,657,10,Free Shipping
+Vincent,Abstract,Modern,Charcoal,"30""x40""",No,Chicago,469,7,Express
+Liam,Still Life,Cubism,Watercolor,"18""x24""",Yes,Toronto,943,8,Express
+Noah,Still Life,Abstract Expressionism,Oil,"18""x24""",Yes,Toronto,515,6,Free Shipping
+Frida,Fantasy,Realism,Mixed Media,"20""x30""",No,Los Angeles,924,5,Standard
+Vincent,Abstract,Cubism,Watercolor,"16""x20""",No,Chicago,272,6,Free Shipping
+Claude,Portrait,Cubism,Oil,"20""x30""",No,Vancouver,891,6,Standard
+Pablo,Seascape,Modern,Acrylic,"30""x40""",No,Vancouver,499,9,Free Shipping
+Noah,Portrait,Abstract Expressionism,Acrylic,"24""x36""",No,Miami,339,6,Express
+Vincent,Abstract,Realism,Mixed Media,"24""x36""",No,Chicago,515,6,Free Shipping
+Jija,Seascape,Surrealism,Watercolor,"30""x40""",Yes,Montreal,719,8,Standard
+Vincent,Wildlife,Modern,Charcoal,"20""x30""",Yes,Chicago,413,4,Free Shipping
+Ava,Landscape,Impressionism,Watercolor,"16""x20""",No,Calgary,234,7,Free Shipping
+Noah,Seascape,Impressionism,Mixed Media,"30""x40""",No,Montreal,576,6,Express
+Noah,Still Life,Impressionism,Oil,"20""x30""",No,Toronto,715,3,Free Shipping
+Vincent,Abstract,Impressionism,Charcoal,"20""x30""",Yes,Vancouver,956,6,Standard
+Vincent,Still Life,Realism,Oil,"30""x40""",No,Toronto,913,7,Standard
+Frida,Landscape,Surrealism,Oil,"20""x30""",No,Los Angeles,644,4,Standard
+Leonardo,Landscape,Realism,Mixed Media,"16""x20""",No,Chicago,508,3,Standard
+Ava,Abstract,Abstract Expressionism,Acrylic,"30""x40""",Yes,Calgary,938,7,Free Shipping
+Ava,Wildlife,Modern,Mixed Media,"18""x24""",No,Chicago,649,7,Express
+Noah,Still Life,Impressionism,Watercolor,"20""x30""",No,Calgary,272,7,Express
+Claude,Landscape,Realism,Charcoal,"20""x30""",No,Toronto,848,4,Free Shipping
+Liam,Seascape,Abstract Expressionism,Charcoal,"18""x24""",Yes,Miami,719,10,Standard
+Vincent,Portrait,Abstract Expressionism,Charcoal,"30""x40""",No,Montreal,294,8,Free Shipping
+Frida,Portrait,Modern,Watercolor,"20""x30""",No,Chicago,891,4,Express
+Vincent,Seascape,Realism,Watercolor,"20""x30""",No,Miami,816,5,Standard
+Liam,Wildlife,Impressionism,Watercolor,"18""x24""",Yes,Chicago,272,6,Standard
+Vincent,Still Life,Modern,Mixed Media,"20""x30""",No,Chicago,774,3,Express
+Emma,Wildlife,Abstract Expressionism,Oil,"20""x30""",No,Miami,918,8,Express
+Pablo,Seascape,Cubism,Acrylic,"18""x24""",Yes,Chicago,975,4,Standard
+Jija,Wildlife,Modern,Watercolor,"30""x40""",No,Montreal,197,5,Standard
+Liam,Fantasy,Cubism,Mixed Media,"30""x40""",No,New York,663,5,Free Shipping
+Frida,Landscape,Modern,Watercolor,"16""x20""",No,Chicago,719,7,Free Shipping
+Jija,Wildlife,Realism,Watercolor,"24""x36""",Yes,Montreal,816,7,Standard
+Emma,Fantasy,Cubism,Oil,"30""x40""",No,Chicago,848,10,Express
+Vincent,Landscape,Abstract Expressionism,Charcoal,"16""x20""",No,Chicago,924,6,Express
+Noah,Still Life,Abstract Expressionism,Oil,"30""x40""",No,Vancouver,384,5,Express
+Frida,Wildlife,Modern,Oil,"30""x40""",No,Montreal,149,8,Express
+Frida,Landscape,Surrealism,Charcoal,"24""x36""",No,Chicago,918,4,Standard
+Vincent,Seascape,Modern,Watercolor,"16""x20""",Yes,Miami,344,4,Standard
+Emma,Wildlife,Surrealism,Oil,"24""x36""",No,Miami,265,10,Express
+Vincent,Wildlife,Cubism,Watercolor,"30""x40""",Yes,Vancouver,623,4,Free Shipping
+Pablo,Fantasy,Abstract Expressionism,Watercolor,"16""x20""",No,Montreal,875,9,Express
+Noah,Still Life,Cubism,Oil,"20""x30""",No,Chicago,130,9,Free Shipping
+Leonardo,Abstract,Surrealism,Charcoal,"24""x36""",Yes,Toronto,127,3,Standard
+Leonardo,Landscape,Surrealism,Acrylic,"24""x36""",No,New York,975,9,Express
+Emma,Seascape,Cubism,Mixed Media,"24""x36""",Yes,Miami,623,3,Standard
+Emma,Fantasy,Abstract Expressionism,Oil,"16""x20""",No,New York,825,7,Standard
+Leonardo,Landscape,Modern,Acrylic,"24""x36""",No,Miami,644,9,Free Shipping
+Claude,Still Life,Cubism,Oil,"18""x24""",Yes,Los Angeles,222,3,Free Shipping
+Claude,Portrait,Impressionism,Oil,"20""x30""",Yes,Calgary,746,10,Standard
+Liam,Wildlife,Realism,Oil,"24""x36""",Yes,Miami,771,7,Standard
+Emma,Landscape,Abstract Expressionism,Oil,"16""x20""",No,Los Angeles,731,6,Express
+Vincent,Portrait,Abstract Expressionism,Charcoal,"24""x36""",Yes,Montreal,477,6,Express
+Ava,Wildlife,Realism,Watercolor,"18""x24""",Yes,Toronto,294,9,Standard
+Pablo,Portrait,Surrealism,Oil,"16""x20""",Yes,Chicago,918,3,Standard
+Vincent,Portrait,Modern,Watercolor,"16""x20""",No,Chicago,221,9,Standard
+Ava,Fantasy,Impressionism,Charcoal,"18""x24""",Yes,Los Angeles,334,9,Free Shipping
+Claude,Landscape,Realism,Watercolor,"20""x30""",No,Montreal,918,6,Express
+Liam,Still Life,Cubism,Acrylic,"20""x30""",No,Miami,127,3,Free Shipping
+Pablo,Fantasy,Cubism,Watercolor,"24""x36""",Yes,Montreal,890,10,Free Shipping
+Claude,Seascape,Realism,Charcoal,"30""x40""",No,Los Angeles,459,10,Free Shipping
+Olivia,Fantasy,Realism,Mixed Media,"30""x40""",Yes,New York,782,4,Free Shipping
+Ava,Portrait,Realism,Watercolor,"30""x40""",No,Los Angeles,924,7,Free Shipping
+Noah,Wildlife,Surrealism,Watercolor,"30""x40""",Yes,Montreal,179,8,Express
+Emma,Portrait,Realism,Watercolor,"24""x36""",Yes,Calgary,907,4,Free Shipping
+Jija,Still Life,Modern,Watercolor,"16""x20""",Yes,Montreal,130,4,Standard
+Frida,Wildlife,Surrealism,Mixed Media,"20""x30""",No,Miami,539,6,Standard
+Claude,Seascape,Abstract Expressionism,Watercolor,"20""x30""",No,Toronto,127,4,Standard
+Pablo,Landscape,Realism,Charcoal,"16""x20""",Yes,Vancouver,663,7,Standard
+Frida,Portrait,Impressionism,Charcoal,"30""x40""",Yes,New York,938,5,Free Shipping
+Noah,Seascape,Abstract Expressionism,Mixed Media,"20""x30""",No,Calgary,299,10,Free Shipping
+Claude,Seascape,Abstract Expressionism,Watercolor,"20""x30""",Yes,Chicago,339,10,Standard
+Noah,Abstract,Surrealism,Acrylic,"24""x36""",Yes,Toronto,853,6,Standard
+Liam,Abstract,Surrealism,Oil,"24""x36""",Yes,Miami,605,9,Standard
+Leonardo,Portrait,Abstract Expressionism,Oil,"18""x24""",No,Calgary,707,10,Express
+Liam,Abstract,Cubism,Mixed Media,"18""x24""",No,Los Angeles,344,4,Express
+Vincent,Fantasy,Abstract Expressionism,Mixed Media,"24""x36""",Yes,Vancouver,918,9,Standard
+Ava,Landscape,Modern,Mixed Media,"18""x24""",Yes,Miami,727,4,Free Shipping
+Pablo,Portrait,Surrealism,Acrylic,"30""x40""",No,Chicago,225,4,Standard
+Claude,Seascape,Abstract Expressionism,Mixed Media,"18""x24""",Yes,Montreal,234,9,Standard
+Pablo,Wildlife,Cubism,Oil,"24""x36""",Yes,Vancouver,640,9,Express
+Claude,Landscape,Modern,Acrylic,"18""x24""",No,Miami,794,9,Free Shipping
+Claude,Portrait,Abstract Expressionism,Mixed Media,"24""x36""",No,Toronto,339,5,Express
+Frida,Landscape,Realism,Charcoal,"20""x30""",Yes,Chicago,879,9,Free Shipping
+Emma,Wildlife,Realism,Charcoal,"20""x30""",Yes,New York,875,7,Express
+Olivia,Still Life,Surrealism,Oil,"18""x24""",No,New York,707,8,Free Shipping
+Jija,Abstract,Realism,Watercolor,"30""x40""",No,Montreal,290,8,Standard
+Noah,Portrait,Modern,Charcoal,"30""x40""",Yes,Montreal,956,9,Standard
+Vincent,Seascape,Surrealism,Oil,"20""x30""",No,New York,528,4,Standard
+Noah,Abstract,Realism,Oil,"18""x24""",Yes,Los Angeles,918,8,Free Shipping
+Noah,Landscape,Surrealism,Watercolor,"30""x40""",No,Los Angeles,918,8,Free Shipping
+Claude,Still Life,Abstract Expressionism,Mixed Media,"18""x24""",No,Toronto,680,3,Free Shipping
+Frida,Still Life,Cubism,Acrylic,"20""x30""",No,Toronto,853,9,Free Shipping
+Frida,Abstract,Cubism,Mixed Media,"18""x24""",Yes,Calgary,663,4,Standard
+Noah,Fantasy,Cubism,Acrylic,"16""x20""",Yes,Montreal,683,4,Free Shipping
+Claude,Wildlife,Abstract Expressionism,Watercolor,"24""x36""",No,Miami,975,10,Standard
+Leonardo,Abstract,Surrealism,Oil,"20""x30""",Yes,Montreal,704,4,Express
+Pablo,Landscape,Cubism,Oil,"20""x30""",No,Miami,404,8,Standard
+Noah,Seascape,Cubism,Watercolor,"16""x20""",No,Miami,179,9,Standard
+Claude,Seascape,Cubism,Charcoal,"30""x40""",No,Toronto,396,6,Free Shipping
+Pablo,Portrait,Realism,Charcoal,"16""x20""",Yes,Los Angeles,704,4,Free Shipping
+Noah,Abstract,Modern,Charcoal,"24""x36""",No,Miami,840,9,Standard
+Frida,Portrait,Modern,Acrylic,"18""x24""",No,Chicago,368,7,Express
+Jija,Fantasy,Realism,Watercolor,"24""x36""",Yes,Montreal,294,4,Standard
+Claude,Seascape,Modern,Acrylic,"16""x20""",Yes,Chicago,719,4,Free Shipping
+Pablo,Abstract,Impressionism,Watercolor,"18""x24""",Yes,Chicago,879,8,Standard
+Olivia,Portrait,Modern,Mixed Media,"30""x40""",Yes,Los Angeles,707,8,Express
+Frida,Fantasy,Surrealism,Watercolor,"18""x24""",No,New York,731,4,Express
+Pablo,Fantasy,Modern,Charcoal,"24""x36""",Yes,Vancouver,344,4,Standard
+Leonardo,Fantasy,Impressionism,Watercolor,"18""x24""",Yes,Los Angeles,344,9,Express
+Liam,Wildlife,Surrealism,Charcoal,"24""x36""",No,New York,231,8,Express
+Liam,Abstract,Cubism,Charcoal,"20""x30""",Yes,Toronto,157,4,Express
+Emma,Seascape,Cubism,Mixed Media,"16""x20""",Yes,Toronto,404,10,Standard
+Claude,Abstract,Impressionism,Charcoal,"16""x20""",No,New York,680,7,Express
+Claude,Landscape,Cubism,Mixed Media,"18""x24""",No,Vancouver,539,3,Express
+Vincent,Abstract,Modern,Watercolor,"24""x36""",Yes,Toronto,149,3,Free Shipping
+Vincent,Landscape,Surrealism,Acrylic,"24""x36""",Yes,Chicago,785,6,Free Shipping
+Olivia,Landscape,Surrealism,Mixed Media,"16""x20""",Yes,Los Angeles,368,8,Free Shipping
+Jija,Abstract,Realism,Watercolor,"20""x30""",Yes,Montreal,663,3,Free Shipping
+Vincent,Seascape,Surrealism,Charcoal,"18""x24""",No,Los Angeles,868,8,Express
+Leonardo,Seascape,Abstract Expressionism,Acrylic,"30""x40""",Yes,Toronto,771,8,Express
+Liam,Landscape,Abstract Expressionism,Mixed Media,"30""x40""",Yes,Vancouver,459,6,Standard
+Liam,Wildlife,Surrealism,Acrylic,"30""x40""",Yes,Los Angeles,890,3,Express
+Ava,Landscape,Surrealism,Mixed Media,"30""x40""",No,Montreal,965,10,Free Shipping
+Leonardo,Seascape,Abstract Expressionism,Mixed Media,"20""x30""",No,Vancouver,699,10,Express
+Leonardo,Still Life,Impressionism,Charcoal,"20""x30""",No,Chicago,696,10,Standard
+Ava,Seascape,Modern,Oil,"30""x40""",Yes,Vancouver,956,9,Express
+Ava,Abstract,Cubism,Charcoal,"30""x40""",No,Los Angeles,774,4,Free Shipping
+Leonardo,Wildlife,Modern,Watercolor,"16""x20""",Yes,Toronto,956,9,Free Shipping
+Ava,Landscape,Cubism,Acrylic,"20""x30""",No,Miami,707,7,Standard
+Frida,Abstract,Surrealism,Oil,"24""x36""",No,Toronto,794,3,Free Shipping
+Vincent,Seascape,Surrealism,Mixed Media,"24""x36""",Yes,Miami,707,9,Standard
+Claude,Seascape,Abstract Expressionism,Oil,"16""x20""",Yes,Calgary,731,8,Free Shipping
+Liam,Abstract,Realism,Mixed Media,"30""x40""",No,Chicago,782,4,Express
+Jija,Still Life,Surrealism,Watercolor,"16""x20""",Yes,Montreal,231,3,Free Shipping
+Ava,Fantasy,Surrealism,Watercolor,"24""x36""",No,New York,272,4,Free Shipping
+Olivia,Wildlife,Impressionism,Oil,"24""x36""",No,Montreal,348,6,Standard
+Pablo,Still Life,Abstract Expressionism,Watercolor,"30""x40""",Yes,New York,171,7,Free Shipping
+Liam,Wildlife,Realism,Mixed Media,"18""x24""",No,Toronto,404,7,Free Shipping
+Emma,Landscape,Realism,Oil,"18""x24""",No,Los Angeles,918,6,Express
+Olivia,Abstract,Surrealism,Oil,"18""x24""",Yes,Montreal,212,9,Standard
+Ava,Seascape,Surrealism,Acrylic,"24""x36""",No,Miami,149,3,Free Shipping
+Olivia,Wildlife,Impressionism,Watercolor,"18""x24""",No,Los Angeles,794,8,Free Shipping
+Liam,Fantasy,Abstract Expressionism,Mixed Media,"30""x40""",No,Toronto,848,3,Express
+Pablo,Still Life,Impressionism,Mixed Media,"20""x30""",No,Montreal,352,8,Free Shipping
+Vincent,Abstract,Realism,Acrylic,"18""x24""",No,Vancouver,245,7,Express
+Ava,Seascape,Abstract Expressionism,Watercolor,"18""x24""",Yes,Chicago,840,5,Free Shipping
+Claude,Landscape,Modern,Watercolor,"24""x36""",Yes,Montreal,909,3,Express
+Olivia,Wildlife,Surrealism,Acrylic,"16""x20""",Yes,Miami,477,4,Standard
+Ava,Abstract,Cubism,Oil,"24""x36""",No,Chicago,956,4,Free Shipping
+Vincent,Still Life,Realism,Acrylic,"18""x24""",Yes,Los Angeles,913,7,Free Shipping
+Olivia,Landscape,Impressionism,Watercolor,"18""x24""",Yes,New York,581,3,Standard
+Vincent,Fantasy,Abstract Expressionism,Oil,"18""x24""",No,Miami,825,3,Express
+Leonardo,Still Life,Realism,Watercolor,"16""x20""",Yes,Montreal,657,8,Standard
+Vincent,Still Life,Modern,Mixed Media,"24""x36""",Yes,Calgary,853,4,Free Shipping
+Frida,Fantasy,Cubism,Oil,"30""x40""",Yes,Chicago,857,10,Express
+Jija,Abstract,Abstract Expressionism,Watercolor,"16""x20""",No,Montreal,857,4,Free Shipping
+Jija,Fantasy,Realism,Watercolor,"24""x36""",Yes,Montreal,683,3,Free Shipping
+Jija,Abstract,Cubism,Watercolor,"30""x40""",Yes,Montreal,938,3,Free Shipping
+Ava,Wildlife,Impressionism,Oil,"24""x36""",No,Toronto,933,6,Express
+Liam,Seascape,Realism,Watercolor,"24""x36""",No,New York,746,6,Free Shipping
+Noah,Portrait,Abstract Expressionism,Oil,"24""x36""",Yes,Los Angeles,943,9,Express
+Jija,Still Life,Realism,Watercolor,"16""x20""",No,Montreal,657,10,Standard
+Liam,Seascape,Realism,Oil,"24""x36""",Yes,Montreal,975,3,Express
+Pablo,Still Life,Abstract Expressionism,Acrylic,"24""x36""",Yes,Calgary,516,5,Standard
+Pablo,Wildlife,Cubism,Oil,"16""x20""",Yes,Miami,127,8,Express
+Pablo,Abstract,Modern,Mixed Media,"16""x20""",Yes,Chicago,640,7,Express
+Olivia,Abstract,Impressionism,Watercolor,"20""x30""",Yes,Montreal,404,7,Free Shipping
+Jija,Seascape,Cubism,Watercolor,"20""x30""",No,Montreal,384,9,Free Shipping
+Noah,Portrait,Abstract Expressionism,Mixed Media,"30""x40""",Yes,Montreal,891,5,Standard
+Claude,Fantasy,Abstract Expressionism,Oil,"16""x20""",No,Montreal,715,4,Express
+Emma,Still Life,Modern,Watercolor,"18""x24""",No,Los Angeles,368,3,Express
+Emma,Fantasy,Impressionism,Charcoal,"20""x30""",No,Miami,649,6,Express
+Pablo,Fantasy,Cubism,Oil,"16""x20""",Yes,Los Angeles,924,3,Standard
+Noah,Fantasy,Realism,Mixed Media,"24""x36""",No,Toronto,197,3,Free Shipping
+Leonardo,Fantasy,Realism,Watercolor,"30""x40""",No,Los Angeles,965,10,Free Shipping
+Frida,Seascape,Surrealism,Oil,"30""x40""",No,Calgary,179,6,Free Shipping
+Liam,Landscape,Realism,Mixed Media,"18""x24""",Yes,Chicago,396,10,Express
+Claude,Still Life,Abstract Expressionism,Watercolor,"16""x20""",No,Montreal,891,8,Standard
+Noah,Landscape,Abstract Expressionism,Mixed Media,"30""x40""",Yes,Chicago,157,8,Express
+Ava,Landscape,Surrealism,Mixed Media,"20""x30""",No,Vancouver,528,7,Free Shipping
+Noah,Fantasy,Modern,Acrylic,"16""x20""",No,New York,918,5,Standard
+Pablo,Landscape,Impressionism,Acrylic,"18""x24""",No,Chicago,459,7,Express
+Frida,Abstract,Impressionism,Charcoal,"30""x40""",No,Toronto,508,10,Free Shipping
+Liam,Abstract,Abstract Expressionism,Mixed Media,"18""x24""",Yes,Los Angeles,234,10,Free Shipping
+Jija,Landscape,Abstract Expressionism,Watercolor,"18""x24""",No,Montreal,868,4,Free Shipping
+Jija,Seascape,Abstract Expressionism,Watercolor,"20""x30""",No,Montreal,161,4,Free Shipping
+Frida,Landscape,Realism,Charcoal,"30""x40""",No,Calgary,348,10,Free Shipping
+Vincent,Portrait,Realism,Charcoal,"30""x40""",No,Los Angeles,149,9,Standard
+Noah,Still Life,Realism,Charcoal,"16""x20""",No,Toronto,868,3,Standard
+Frida,Seascape,Cubism,Charcoal,"30""x40""",Yes,Calgary,938,5,Free Shipping
+Pablo,Fantasy,Surrealism,Mixed Media,"18""x24""",No,Chicago,965,6,Free Shipping
+Vincent,Landscape,Modern,Acrylic,"24""x36""",Yes,New York,339,3,Standard
+Jija,Fantasy,Impressionism,Watercolor,"18""x24""",Yes,Montreal,581,3,Free Shipping
+Vincent,Abstract,Realism,Oil,"30""x40""",No,New York,924,8,Free Shipping
+Emma,Seascape,Abstract Expressionism,Oil,"20""x30""",Yes,Miami,212,4,Express
+Noah,Fantasy,Impressionism,Watercolor,"18""x24""",No,Montreal,265,9,Standard
+Vincent,Landscape,Surrealism,Watercolor,"16""x20""",Yes,Vancouver,774,3,Free Shipping
+Ava,Still Life,Abstract Expressionism,Watercolor,"30""x40""",No,New York,197,7,Free Shipping
+Claude,Wildlife,Abstract Expressionism,Oil,"20""x30""",No,Calgary,975,8,Express
+Jija,Abstract,Modern,Watercolor,"20""x30""",Yes,Montreal,222,10,Standard
+Olivia,Still Life,Cubism,Mixed Media,"20""x30""",Yes,Los Angeles,299,5,Express
+Pablo,Wildlife,Surrealism,Charcoal,"24""x36""",No,Miami,161,4,Standard
+Pablo,Abstract,Abstract Expressionism,Watercolor,"30""x40""",No,Los Angeles,879,5,Standard
+Ava,Still Life,Modern,Acrylic,"20""x30""",Yes,Miami,727,4,Standard
+Leonardo,Fantasy,Realism,Watercolor,"18""x24""",No,Calgary,352,10,Free Shipping
+Ava,Seascape,Realism,Charcoal,"18""x24""",No,Montreal,704,7,Free Shipping
+Jija,Still Life,Surrealism,Watercolor,"18""x24""",Yes,Montreal,558,9,Express
+Frida,Fantasy,Abstract Expressionism,Oil,"30""x40""",No,Calgary,774,3,Express
+Ava,Portrait,Cubism,Oil,"18""x24""",No,Chicago,680,5,Standard
+Olivia,Landscape,Realism,Charcoal,"16""x20""",Yes,Los Angeles,794,5,Express
+Vincent,Wildlife,Modern,Oil,"30""x40""",Yes,Miami,290,9,Free Shipping
+Jija,Portrait,Abstract Expressionism,Watercolor,"20""x30""",No,Montreal,605,3,Standard
+Claude,Landscape,Modern,Oil,"16""x20""",No,Vancouver,157,9,Standard
+Vincent,Wildlife,Realism,Oil,"30""x40""",Yes,Los Angeles,450,6,Free Shipping
+Pablo,Abstract,Impressionism,Watercolor,"30""x40""",No,Montreal,640,4,Free Shipping
+Ava,Still Life,Surrealism,Watercolor,"20""x30""",Yes,Chicago,715,3,Standard
+Jija,Still Life,Realism,Watercolor,"30""x40""",No,Montreal,938,4,Standard
+Jija,Portrait,Impressionism,Watercolor,"16""x20""",No,Montreal,245,10,Standard
+Claude,Fantasy,Abstract Expressionism,Watercolor,"16""x20""",No,Chicago,727,3,Express
+Noah,Portrait,Surrealism,Acrylic,"20""x30""",Yes,Vancouver,644,10,Standard
+Olivia,Wildlife,Impressionism,Acrylic,"24""x36""",Yes,Chicago,704,6,Express
+Noah,Portrait,Cubism,Acrylic,"30""x40""",No,Toronto,707,5,Free Shipping
+Liam,Fantasy,Modern,Watercolor,"16""x20""",No,Calgary,879,4,Express
+Liam,Portrait,Modern,Watercolor,"18""x24""",Yes,Los Angeles,539,5,Standard
+Jija,Wildlife,Surrealism,Watercolor,"24""x36""",Yes,Montreal,515,6,Free Shipping
+Liam,Landscape,Surrealism,Mixed Media,"30""x40""",No,Miami,456,4,Express
+Noah,Fantasy,Realism,Acrylic,"20""x30""",No,Los Angeles,157,3,Free Shipping
+Jija,Landscape,Impressionism,Watercolor,"24""x36""",No,Montreal,469,6,Standard
+Olivia,Portrait,Modern,Acrylic,"18""x24""",No,Calgary,623,8,Express
+Ava,Still Life,Surrealism,Oil,"16""x20""",No,Calgary,505,7,Express
+Emma,Fantasy,Abstract Expressionism,Charcoal,"16""x20""",No,Miami,265,7,Express
+Jija,Wildlife,Abstract Expressionism,Watercolor,"16""x20""",No,Montreal,813,10,Free Shipping
+Jija,Wildlife,Surrealism,Watercolor,"16""x20""",No,Montreal,171,6,Free Shipping
+Vincent,Wildlife,Modern,Mixed Media,"18""x24""",Yes,Vancouver,515,9,Express
+Liam,Abstract,Surrealism,Mixed Media,"18""x24""",Yes,Calgary,771,8,Standard
+Liam,Abstract,Realism,Watercolor,"20""x30""",Yes,Los Angeles,734,8,Standard
+Leonardo,Wildlife,Impressionism,Mixed Media,"24""x36""",Yes,Montreal,413,8,Standard
+Noah,Fantasy,Realism,Mixed Media,"18""x24""",No,Miami,505,6,Free Shipping
+Vincent,Still Life,Cubism,Charcoal,"20""x30""",No,New York,290,8,Express
+Jija,Wildlife,Impressionism,Watercolor,"30""x40""",Yes,Montreal,299,4,Express
+Claude,Fantasy,Modern,Watercolor,"20""x30""",No,Montreal,161,7,Free Shipping
+Olivia,Portrait,Realism,Watercolor,"20""x30""",Yes,Chicago,875,7,Free Shipping
+Claude,Fantasy,Realism,Charcoal,"18""x24""",Yes,Montreal,539,6,Free Shipping
+Vincent,Wildlife,Impressionism,Mixed Media,"16""x20""",Yes,New York,161,4,Express
+Pablo,Seascape,Modern,Charcoal,"18""x24""",Yes,Los Angeles,469,4,Standard
+Pablo,Fantasy,Abstract Expressionism,Oil,"30""x40""",No,Toronto,879,6,Free Shipping
+Noah,Fantasy,Abstract Expressionism,Watercolor,"30""x40""",No,Vancouver,924,3,Free Shipping
+Olivia,Portrait,Abstract Expressionism,Charcoal,"24""x36""",No,Vancouver,334,6,Free Shipping
+Olivia,Landscape,Impressionism,Charcoal,"16""x20""",Yes,Miami,699,4,Express
+Liam,Wildlife,Impressionism,Mixed Media,"20""x30""",Yes,Chicago,774,7,Express
+Ava,Fantasy,Modern,Charcoal,"18""x24""",Yes,Chicago,171,4,Express
+Olivia,Still Life,Modern,Watercolor,"20""x30""",No,Miami,452,3,Standard
+Liam,Wildlife,Impressionism,Watercolor,"30""x40""",No,Montreal,499,5,Express
+Frida,Fantasy,Modern,Mixed Media,"16""x20""",No,New York,221,10,Express
+Olivia,Still Life,Abstract Expressionism,Charcoal,"16""x20""",Yes,New York,581,10,Standard
+Ava,Still Life,Realism,Oil,"18""x24""",Yes,Calgary,965,8,Express
+Jija,Abstract,Surrealism,Watercolor,"24""x36""",No,Montreal,938,9,Express
+Leonardo,Portrait,Surrealism,Watercolor,"30""x40""",No,Miami,469,3,Standard
+Ava,Abstract,Surrealism,Charcoal,"20""x30""",No,Miami,649,4,Standard
+Liam,Seascape,Cubism,Charcoal,"24""x36""",Yes,Chicago,785,9,Standard
+Vincent,Landscape,Cubism,Watercolor,"18""x24""",No,Los Angeles,715,9,Express
+Jija,Portrait,Modern,Watercolor,"20""x30""",No,Montreal,272,7,Free Shipping
+Leonardo,Still Life,Impressionism,Charcoal,"18""x24""",Yes,Montreal,699,6,Standard
+Ava,Seascape,Surrealism,Oil,"30""x40""",No,Toronto,965,6,Express
+Vincent,Wildlife,Cubism,Mixed Media,"16""x20""",Yes,Miami,848,10,Standard
+Noah,Abstract,Realism,Acrylic,"30""x40""",No,Los Angeles,516,4,Standard
+Emma,Abstract,Modern,Oil,"16""x20""",Yes,Chicago,161,4,Free Shipping
+Olivia,Abstract,Abstract Expressionism,Watercolor,"24""x36""",No,Vancouver,924,9,Express
+Emma,Still Life,Cubism,Acrylic,"16""x20""",No,New York,771,10,Standard
+Liam,Fantasy,Abstract Expressionism,Acrylic,"18""x24""",Yes,Los Angeles,771,4,Free Shipping
+Pablo,Fantasy,Realism,Mixed Media,"16""x20""",No,Toronto,339,9,Standard
+Liam,Landscape,Surrealism,Mixed Media,"16""x20""",No,Los Angeles,683,6,Free Shipping
+Olivia,Portrait,Cubism,Acrylic,"30""x40""",No,Los Angeles,212,6,Free Shipping
+Liam,Landscape,Modern,Charcoal,"18""x24""",Yes,Toronto,699,9,Free Shipping
+Noah,Abstract,Surrealism,Watercolor,"24""x36""",Yes,Los Angeles,825,3,Free Shipping
+Liam,Wildlife,Abstract Expressionism,Acrylic,"24""x36""",No,New York,854,10,Free Shipping
+Olivia,Wildlife,Impressionism,Acrylic,"16""x20""",Yes,New York,848,9,Standard
+Olivia,Still Life,Impressionism,Charcoal,"16""x20""",No,Toronto,640,6,Express
+Leonardo,Wildlife,Modern,Charcoal,"24""x36""",No,New York,746,3,Free Shipping
+Emma,Still Life,Impressionism,Charcoal,"30""x40""",No,Chicago,290,4,Free Shipping
+Olivia,Landscape,Impressionism,Mixed Media,"30""x40""",No,Vancouver,221,3,Express
+Frida,Still Life,Surrealism,Charcoal,"18""x24""",No,Chicago,794,6,Standard
+Pablo,Landscape,Abstract Expressionism,Mixed Media,"24""x36""",No,Miami,413,10,Standard
+Frida,Seascape,Surrealism,Charcoal,"16""x20""",No,Chicago,339,8,Standard
+Emma,Portrait,Modern,Oil,"24""x36""",No,Los Angeles,469,5,Free Shipping
+Claude,Still Life,Surrealism,Charcoal,"24""x36""",No,New York,975,9,Standard
+Vincent,Landscape,Impressionism,Oil,"16""x20""",No,Chicago,516,7,Standard
+Leonardo,Seascape,Modern,Acrylic,"20""x30""",Yes,Toronto,965,9,Standard
+Leonardo,Landscape,Surrealism,Charcoal,"16""x20""",No,New York,528,3,Standard
+Liam,Wildlife,Realism,Charcoal,"30""x40""",Yes,Los Angeles,130,9,Standard
+Vincent,Landscape,Abstract Expressionism,Charcoal,"30""x40""",No,Montreal,456,4,Free Shipping
+Ava,Seascape,Impressionism,Watercolor,"18""x24""",Yes,New York,943,6,Express
+Jija,Abstract,Cubism,Watercolor,"18""x24""",Yes,Montreal,683,7,Standard
+Jija,Fantasy,Abstract Expressionism,Watercolor,"20""x30""",No,Montreal,813,5,Express
+Claude,Still Life,Abstract Expressionism,Acrylic,"30""x40""",No,Calgary,149,8,Free Shipping
+Emma,Portrait,Realism,Oil,"20""x30""",No,Chicago,130,6,Standard
+Jija,Portrait,Cubism,Watercolor,"24""x36""",Yes,Montreal,640,10,Standard
+Pablo,Fantasy,Abstract Expressionism,Acrylic,"20""x30""",Yes,Toronto,205,7,Free Shipping
+Noah,Landscape,Abstract Expressionism,Charcoal,"16""x20""",No,Vancouver,663,8,Express
+Emma,Abstract,Modern,Acrylic,"20""x30""",No,New York,657,9,Free Shipping
+Olivia,Wildlife,Modern,Charcoal,"16""x20""",Yes,Toronto,854,9,Express
+Olivia,Still Life,Impressionism,Watercolor,"30""x40""",No,Toronto,516,6,Standard
+Olivia,Seascape,Surrealism,Mixed Media,"30""x40""",No,New York,644,4,Free Shipping
+Pablo,Landscape,Modern,Oil,"24""x36""",Yes,Toronto,558,5,Standard
+Liam,Abstract,Impressionism,Oil,"24""x36""",No,New York,734,6,Free Shipping
+Vincent,Abstract,Cubism,Oil,"24""x36""",No,Chicago,868,9,Standard
+Pablo,Portrait,Abstract Expressionism,Mixed Media,"16""x20""",Yes,Miami,891,8,Standard
+Olivia,Still Life,Impressionism,Mixed Media,"20""x30""",Yes,Calgary,334,7,Standard
+Olivia,Wildlife,Surrealism,Acrylic,"20""x30""",No,Toronto,933,7,Free Shipping
+Emma,Portrait,Cubism,Mixed Media,"16""x20""",No,Toronto,508,9,Free Shipping
+Pablo,Seascape,Surrealism,Acrylic,"16""x20""",No,Calgary,719,7,Free Shipping
+Olivia,Still Life,Realism,Acrylic,"24""x36""",Yes,Calgary,334,7,Standard
+Ava,Abstract,Abstract Expressionism,Charcoal,"20""x30""",Yes,Toronto,680,6,Express
+Noah,Fantasy,Impressionism,Charcoal,"18""x24""",No,Montreal,352,10,Standard
+Olivia,Wildlife,Surrealism,Oil,"16""x20""",No,Vancouver,205,9,Free Shipping
+Emma,Abstract,Surrealism,Watercolor,"20""x30""",Yes,Chicago,558,5,Free Shipping
+Noah,Fantasy,Modern,Acrylic,"30""x40""",Yes,New York,499,7,Standard
+Emma,Fantasy,Impressionism,Oil,"24""x36""",No,Vancouver,663,10,Standard
+Ava,Abstract,Surrealism,Acrylic,"16""x20""",No,Vancouver,290,4,Standard
+Frida,Still Life,Realism,Watercolor,"24""x36""",No,Los Angeles,528,7,Standard
+Frida,Landscape,Modern,Mixed Media,"18""x24""",Yes,New York,683,4,Express
+Vincent,Abstract,Cubism,Charcoal,"16""x20""",No,New York,680,4,Express
+Pablo,Still Life,Abstract Expressionism,Watercolor,"30""x40""",No,New York,623,3,Express
+Emma,Fantasy,Surrealism,Oil,"18""x24""",No,New York,452,3,Express
+Vincent,Still Life,Realism,Mixed Media,"20""x30""",Yes,Miami,853,7,Standard
+Noah,Portrait,Cubism,Oil,"20""x30""",No,Los Angeles,771,6,Standard
+Ava,Abstract,Cubism,Oil,"20""x30""",No,Vancouver,272,9,Free Shipping
+Vincent,Wildlife,Realism,Watercolor,"20""x30""",Yes,Montreal,508,9,Free Shipping
+Pablo,Wildlife,Realism,Acrylic,"24""x36""",Yes,Los Angeles,516,7,Free Shipping
+Noah,Fantasy,Modern,Acrylic,"20""x30""",Yes,Chicago,918,7,Free Shipping
+Noah,Portrait,Impressionism,Acrylic,"24""x36""",Yes,Calgary,771,9,Free Shipping
+Olivia,Fantasy,Surrealism,Watercolor,"30""x40""",No,Chicago,707,10,Standard
+Noah,Still Life,Surrealism,Mixed Media,"20""x30""",Yes,Los Angeles,505,3,Free Shipping
+Leonardo,Seascape,Cubism,Charcoal,"16""x20""",Yes,Calgary,161,3,Express
+Pablo,Still Life,Modern,Mixed Media,"30""x40""",Yes,Montreal,499,6,Free Shipping
+Olivia,Landscape,Impressionism,Oil,"16""x20""",Yes,Toronto,605,9,Standard
+Olivia,Wildlife,Abstract Expressionism,Watercolor,"16""x20""",No,Chicago,879,3,Free Shipping
+Leonardo,Portrait,Cubism,Charcoal,"20""x30""",No,Calgary,683,4,Free Shipping
+Claude,Seascape,Impressionism,Mixed Media,"16""x20""",Yes,Los Angeles,127,9,Express
+Emma,Seascape,Surrealism,Charcoal,"20""x30""",Yes,Toronto,649,9,Standard
+Noah,Seascape,Modern,Mixed Media,"18""x24""",Yes,New York,909,6,Standard
+Pablo,Still Life,Modern,Acrylic,"16""x20""",Yes,Vancouver,938,8,Free Shipping
+Pablo,Still Life,Abstract Expressionism,Acrylic,"18""x24""",Yes,Toronto,384,10,Standard
+Vincent,Seascape,Impressionism,Oil,"18""x24""",No,Montreal,785,6,Express
+Ava,Landscape,Surrealism,Charcoal,"20""x30""",No,Toronto,909,10,Standard
+Liam,Portrait,Realism,Mixed Media,"16""x20""",No,Miami,477,7,Express
+Olivia,Portrait,Impressionism,Charcoal,"20""x30""",No,Vancouver,746,4,Free Shipping
+Leonardo,Seascape,Impressionism,Oil,"16""x20""",Yes,Los Angeles,339,3,Free Shipping
+Leonardo,Portrait,Realism,Charcoal,"20""x30""",No,Chicago,348,7,Free Shipping
+Emma,Seascape,Abstract Expressionism,Oil,"30""x40""",Yes,Montreal,477,3,Free Shipping
+Noah,Still Life,Realism,Acrylic,"24""x36""",No,Miami,975,8,Express
+Jija,Fantasy,Cubism,Watercolor,"24""x36""",Yes,Montreal,334,8,Express
+Emma,Fantasy,Impressionism,Acrylic,"16""x20""",No,Vancouver,452,3,Express
+Jija,Portrait,Surrealism,Watercolor,"30""x40""",No,Montreal,840,4,Free Shipping
+Noah,Fantasy,Modern,Watercolor,"30""x40""",Yes,Los Angeles,352,9,Free Shipping
+Leonardo,Landscape,Realism,Watercolor,"18""x24""",No,New York,212,9,Standard
+Emma,Portrait,Cubism,Charcoal,"20""x30""",No,Vancouver,348,7,Express
+Vincent,Abstract,Abstract Expressionism,Oil,"20""x30""",No,Vancouver,149,9,Standard
+Noah,Portrait,Modern,Mixed Media,"24""x36""",Yes,Toronto,265,4,Standard
+Pablo,Still Life,Modern,Oil,"24""x36""",Yes,Vancouver,231,8,Express
+Pablo,Abstract,Cubism,Acrylic,"20""x30""",Yes,Los Angeles,956,4,Express
+Olivia,Wildlife,Abstract Expressionism,Acrylic,"20""x30""",No,Montreal,352,3,Express
+Vincent,Portrait,Realism,Acrylic,"16""x20""",Yes,New York,197,6,Express
+Ava,Landscape,Cubism,Oil,"18""x24""",Yes,Vancouver,127,9,Free Shipping
+Vincent,Wildlife,Abstract Expressionism,Mixed Media,"16""x20""",Yes,Miami,581,9,Express
+Noah,Landscape,Cubism,Oil,"18""x24""",Yes,New York,179,5,Express
+Noah,Portrait,Modern,Oil,"16""x20""",No,Calgary,505,7,Free Shipping
+Emma,Portrait,Cubism,Oil,"24""x36""",No,Los Angeles,344,6,Free Shipping
+Frida,Portrait,Modern,Mixed Media,"18""x24""",No,Toronto,516,3,Express
+Olivia,Landscape,Impressionism,Charcoal,"18""x24""",Yes,Calgary,854,8,Express
+Jija,Abstract,Surrealism,Watercolor,"20""x30""",Yes,Montreal,975,7,Free Shipping
+Emma,Seascape,Cubism,Acrylic,"18""x24""",Yes,Chicago,699,10,Express
+Pablo,Wildlife,Cubism,Oil,"18""x24""",No,Calgary,308,6,Free Shipping
+Ava,Seascape,Abstract Expressionism,Acrylic,"30""x40""",Yes,Montreal,649,8,Free Shipping
+Noah,Wildlife,Abstract Expressionism,Oil,"18""x24""",No,Vancouver,452,4,Free Shipping
+Claude,Landscape,Realism,Oil,"20""x30""",No,Montreal,384,3,Standard
+Frida,Landscape,Modern,Acrylic,"30""x40""",No,Montreal,231,10,Standard
+Liam,Seascape,Abstract Expressionism,Charcoal,"30""x40""",No,Los Angeles,734,7,Free Shipping
+Ava,Abstract,Realism,Watercolor,"18""x24""",Yes,Calgary,171,8,Express
+Frida,Wildlife,Cubism,Charcoal,"24""x36""",No,Miami,456,8,Standard
+Jija,Wildlife,Modern,Watercolor,"18""x24""",No,Montreal,515,3,Free Shipping
+Emma,Seascape,Cubism,Watercolor,"16""x20""",No,New York,212,4,Standard
+Noah,Abstract,Impressionism,Acrylic,"18""x24""",Yes,New York,683,9,Standard
+Leonardo,Seascape,Surrealism,Charcoal,"16""x20""",Yes,Chicago,707,4,Express
+Claude,Still Life,Abstract Expressionism,Oil,"24""x36""",No,Toronto,715,7,Free Shipping
+Jija,Fantasy,Modern,Watercolor,"20""x30""",Yes,Montreal,734,9,Express
+Jija,Wildlife,Abstract Expressionism,Watercolor,"30""x40""",Yes,Montreal,222,9,Standard
+Ava,Portrait,Realism,Oil,"20""x30""",Yes,New York,640,4,Express
+Ava,Still Life,Realism,Mixed Media,"30""x40""",Yes,Toronto,516,6,Standard
+Emma,Seascape,Abstract Expressionism,Oil,"20""x30""",Yes,Chicago,450,6,Standard
+Vincent,Wildlife,Modern,Oil,"30""x40""",Yes,Vancouver,352,3,Express
+Jija,Fantasy,Modern,Watercolor,"20""x30""",No,Montreal,623,10,Standard
+Pablo,Wildlife,Cubism,Watercolor,"16""x20""",Yes,Toronto,404,5,Express
+Pablo,Seascape,Modern,Watercolor,"30""x40""",Yes,New York,816,3,Free Shipping
+Jija,Abstract,Modern,Watercolor,"30""x40""",Yes,Montreal,197,9,Express
+Olivia,Fantasy,Modern,Acrylic,"16""x20""",No,New York,294,5,Standard
+Emma,Portrait,Abstract Expressionism,Charcoal,"18""x24""",No,Toronto,771,6,Standard
+Jija,Portrait,Abstract Expressionism,Watercolor,"16""x20""",No,Montreal,539,5,Free Shipping
+Ava,Abstract,Abstract Expressionism,Oil,"20""x30""",Yes,New York,813,3,Express
+Ava,Wildlife,Surrealism,Mixed Media,"24""x36""",Yes,Calgary,290,6,Free Shipping
+Olivia,Portrait,Modern,Oil,"16""x20""",No,Toronto,352,4,Standard
+Liam,Abstract,Cubism,Watercolor,"16""x20""",Yes,Montreal,924,7,Express
+Ava,Seascape,Surrealism,Mixed Media,"18""x24""",Yes,Calgary,368,8,Standard
+Ava,Abstract,Impressionism,Oil,"30""x40""",No,Chicago,290,8,Free Shipping
+Pablo,Abstract,Surrealism,Oil,"20""x30""",Yes,Montreal,644,7,Free Shipping
+Ava,Still Life,Abstract Expressionism,Watercolor,"18""x24""",No,Los Angeles,663,4,Free Shipping
+Jija,Landscape,Cubism,Watercolor,"18""x24""",Yes,Montreal,696,7,Free Shipping
+Olivia,Abstract,Cubism,Charcoal,"16""x20""",Yes,Miami,891,6,Free Shipping
+Noah,Portrait,Modern,Mixed Media,"20""x30""",Yes,Calgary,785,4,Free Shipping
+Jija,Fantasy,Modern,Watercolor,"18""x24""",Yes,Montreal,644,4,Express
+Ava,Landscape,Impressionism,Mixed Media,"30""x40""",No,Los Angeles,825,7,Express
+Leonardo,Abstract,Modern,Acrylic,"16""x20""",No,Chicago,825,8,Standard
+Olivia,Landscape,Abstract Expressionism,Oil,"20""x30""",No,Los Angeles,671,9,Express
+Leonardo,Abstract,Cubism,Acrylic,"16""x20""",Yes,Chicago,294,10,Express
+Noah,Abstract,Surrealism,Acrylic,"16""x20""",Yes,Los Angeles,704,3,Standard
+Ava,Still Life,Abstract Expressionism,Watercolor,"30""x40""",No,Toronto,265,3,Free Shipping
+Olivia,Abstract,Impressionism,Charcoal,"30""x40""",Yes,New York,671,10,Free Shipping
+Noah,Fantasy,Realism,Mixed Media,"18""x24""",No,Montreal,528,3,Express
+Jija,Still Life,Cubism,Watercolor,"16""x20""",Yes,Montreal,774,8,Free Shipping
+Olivia,Still Life,Modern,Watercolor,"20""x30""",Yes,Calgary,205,4,Free Shipping
+Frida,Still Life,Surrealism,Oil,"16""x20""",Yes,Calgary,680,8,Express
+Ava,Seascape,Impressionism,Acrylic,"24""x36""",Yes,New York,649,6,Free Shipping
+Claude,Wildlife,Realism,Acrylic,"20""x30""",No,Toronto,508,5,Free Shipping
+Frida,Fantasy,Abstract Expressionism,Acrylic,"20""x30""",No,New York,696,10,Express
+Jija,Wildlife,Cubism,Watercolor,"16""x20""",No,Montreal,734,6,Standard
+Claude,Abstract,Realism,Oil,"20""x30""",Yes,Calgary,857,5,Free Shipping
+Vincent,Wildlife,Surrealism,Charcoal,"16""x20""",Yes,Vancouver,221,5,Free Shipping
+Frida,Wildlife,Surrealism,Oil,"24""x36""",Yes,Los Angeles,368,3,Express
+Noah,Landscape,Impressionism,Watercolor,"16""x20""",No,Calgary,212,6,Standard
+Pablo,Fantasy,Realism,Oil,"16""x20""",No,Vancouver,719,5,Free Shipping
+Ava,Fantasy,Modern,Acrylic,"18""x24""",No,Chicago,774,4,Standard
+Liam,Landscape,Abstract Expressionism,Mixed Media,"30""x40""",No,Calgary,774,6,Express
+Pablo,Wildlife,Modern,Charcoal,"16""x20""",No,Vancouver,161,9,Standard
+Pablo,Abstract,Abstract Expressionism,Charcoal,"16""x20""",Yes,Vancouver,907,8,Express
+Emma,Abstract,Impressionism,Oil,"30""x40""",No,Los Angeles,290,8,Standard
+Pablo,Still Life,Abstract Expressionism,Mixed Media,"20""x30""",No,Toronto,179,7,Standard
+Leonardo,Wildlife,Surrealism,Mixed Media,"20""x30""",No,Montreal,404,6,Free Shipping
+Emma,Portrait,Impressionism,Charcoal,"30""x40""",Yes,New York,671,3,Standard
+Claude,Still Life,Modern,Acrylic,"30""x40""",No,Chicago,221,5,Express
+Ava,Portrait,Impressionism,Mixed Media,"20""x30""",No,Vancouver,683,9,Free Shipping
+Claude,Landscape,Modern,Mixed Media,"24""x36""",Yes,Vancouver,499,9,Express
+Jija,Still Life,Surrealism,Watercolor,"30""x40""",Yes,Montreal,558,6,Free Shipping
+Olivia,Wildlife,Realism,Watercolor,"18""x24""",Yes,Miami,943,7,Free Shipping
+Liam,Seascape,Cubism,Watercolor,"18""x24""",No,Montreal,794,7,Standard
+Olivia,Seascape,Modern,Watercolor,"20""x30""",Yes,Calgary,231,9,Standard
+Olivia,Still Life,Cubism,Charcoal,"16""x20""",No,Miami,368,4,Standard
+Liam,Fantasy,Realism,Mixed Media,"24""x36""",Yes,Vancouver,933,3,Express
+Olivia,Still Life,Realism,Mixed Media,"16""x20""",No,Chicago,680,4,Free Shipping
+Jija,Seascape,Realism,Watercolor,"20""x30""",No,Montreal,130,4,Free Shipping
+Olivia,Landscape,Realism,Mixed Media,"16""x20""",No,Toronto,245,6,Free Shipping
+Jija,Portrait,Surrealism,Watercolor,"16""x20""",Yes,Montreal,813,9,Express
+Jija,Portrait,Realism,Watercolor,"20""x30""",No,Montreal,605,6,Free Shipping
+Pablo,Still Life,Cubism,Charcoal,"18""x24""",No,New York,294,7,Free Shipping
+Liam,Wildlife,Surrealism,Mixed Media,"24""x36""",Yes,Vancouver,294,7,Free Shipping
+Liam,Portrait,Realism,Watercolor,"20""x30""",No,New York,452,7,Free Shipping
+Noah,Fantasy,Abstract Expressionism,Charcoal,"24""x36""",Yes,Calgary,813,4,Express
+Jija,Still Life,Cubism,Watercolor,"16""x20""",No,Montreal,205,8,Standard
+Liam,Abstract,Impressionism,Mixed Media,"30""x40""",No,Chicago,459,5,Free Shipping
+Jija,Landscape,Modern,Watercolor,"18""x24""",Yes,Montreal,657,6,Free Shipping
+Ava,Still Life,Modern,Mixed Media,"18""x24""",Yes,Toronto,746,7,Express
+Jija,Still Life,Realism,Watercolor,"24""x36""",Yes,Montreal,707,9,Standard
+Vincent,Abstract,Surrealism,Charcoal,"16""x20""",Yes,Miami,907,6,Standard
+Noah,Abstract,Impressionism,Mixed Media,"20""x30""",No,Toronto,605,3,Free Shipping
+Frida,Still Life,Cubism,Acrylic,"30""x40""",Yes,Miami,879,7,Free Shipping
+Claude,Abstract,Cubism,Watercolor,"30""x40""",Yes,Toronto,680,7,Standard
+Olivia,Wildlife,Impressionism,Acrylic,"24""x36""",Yes,New York,782,7,Express
+Leonardo,Landscape,Abstract Expressionism,Watercolor,"30""x40""",No,New York,782,4,Free Shipping
+Olivia,Abstract,Impressionism,Acrylic,"24""x36""",No,Calgary,272,4,Express
+Emma,Wildlife,Cubism,Mixed Media,"20""x30""",No,Calgary,782,7,Express
+Ava,Abstract,Abstract Expressionism,Mixed Media,"30""x40""",No,Montreal,816,9,Standard
+Ava,Fantasy,Surrealism,Acrylic,"30""x40""",Yes,Miami,339,9,Standard
+Jija,Still Life,Realism,Watercolor,"24""x36""",Yes,Montreal,663,8,Standard
+Claude,Abstract,Impressionism,Watercolor,"18""x24""",No,Vancouver,272,9,Standard
+Ava,Fantasy,Cubism,Watercolor,"18""x24""",Yes,Calgary,171,4,Free Shipping
+Vincent,Wildlife,Abstract Expressionism,Watercolor,"24""x36""",Yes,Montreal,848,7,Free Shipping
+Leonardo,Still Life,Modern,Charcoal,"16""x20""",No,New York,225,10,Standard
+Liam,Seascape,Impressionism,Charcoal,"24""x36""",Yes,Vancouver,505,8,Express
+Olivia,Seascape,Modern,Watercolor,"24""x36""",No,Calgary,727,7,Standard
+Olivia,Landscape,Realism,Charcoal,"30""x40""",No,Los Angeles,469,10,Express
+Ava,Fantasy,Modern,Oil,"20""x30""",No,Montreal,469,4,Express
+Pablo,Abstract,Impressionism,Oil,"18""x24""",No,Vancouver,477,10,Express
+Jija,Fantasy,Abstract Expressionism,Watercolor,"20""x30""",No,Montreal,508,3,Express
+Claude,Landscape,Cubism,Watercolor,"16""x20""",Yes,New York,272,7,Express
+Noah,Landscape,Cubism,Oil,"16""x20""",No,Montreal,715,4,Standard
+Emma,Portrait,Cubism,Mixed Media,"20""x30""",Yes,Toronto,909,4,Free Shipping
+Noah,Abstract,Impressionism,Acrylic,"20""x30""",Yes,Chicago,339,10,Standard
+Vincent,Portrait,Surrealism,Oil,"24""x36""",Yes,New York,339,4,Standard
+Olivia,Still Life,Impressionism,Mixed Media,"16""x20""",Yes,Chicago,918,10,Express
+Ava,Wildlife,Modern,Mixed Media,"18""x24""",Yes,Calgary,396,4,Express
+Emma,Fantasy,Realism,Oil,"30""x40""",No,Los Angeles,734,4,Standard
+Liam,Wildlife,Abstract Expressionism,Oil,"18""x24""",No,Toronto,924,7,Free Shipping
+Emma,Abstract,Impressionism,Mixed Media,"20""x30""",No,Miami,938,6,Free Shipping
+Liam,Fantasy,Cubism,Acrylic,"24""x36""",No,Chicago,853,3,Free Shipping
+Frida,Still Life,Surrealism,Watercolor,"24""x36""",No,New York,707,10,Free Shipping
+Noah,Fantasy,Cubism,Charcoal,"24""x36""",No,Toronto,956,10,Express
+Liam,Fantasy,Surrealism,Mixed Media,"30""x40""",No,Calgary,731,5,Express
+Claude,Seascape,Realism,Mixed Media,"16""x20""",Yes,Vancouver,344,7,Express
+Liam,Landscape,Modern,Watercolor,"16""x20""",No,Toronto,857,5,Standard
+Liam,Still Life,Modern,Watercolor,"30""x40""",No,New York,924,3,Free Shipping
+Emma,Still Life,Impressionism,Acrylic,"24""x36""",No,Toronto,516,3,Free Shipping
+Emma,Seascape,Realism,Oil,"16""x20""",Yes,New York,413,8,Free Shipping
+Emma,Seascape,Abstract Expressionism,Acrylic,"20""x30""",No,Toronto,879,4,Standard
+Claude,Landscape,Modern,Watercolor,"18""x24""",No,Los Angeles,558,7,Express
+Olivia,Portrait,Surrealism,Watercolor,"30""x40""",No,New York,127,9,Free Shipping
+Pablo,Seascape,Surrealism,Mixed Media,"24""x36""",Yes,Miami,857,3,Free Shipping
+Frida,Abstract,Realism,Oil,"30""x40""",No,Toronto,581,6,Standard
+Pablo,Landscape,Cubism,Oil,"30""x40""",No,Los Angeles,450,7,Express
+Frida,Abstract,Impressionism,Oil,"16""x20""",No,Miami,715,6,Free Shipping
+Claude,Fantasy,Cubism,Watercolor,"20""x30""",No,Vancouver,924,4,Free Shipping
+Leonardo,Fantasy,Abstract Expressionism,Watercolor,"30""x40""",No,Toronto,452,4,Express
+Noah,Portrait,Modern,Oil,"20""x30""",No,Montreal,731,9,Standard
+Pablo,Seascape,Cubism,Oil,"24""x36""",Yes,Chicago,294,3,Free Shipping
+Vincent,Landscape,Cubism,Charcoal,"24""x36""",Yes,Vancouver,477,6,Express
+Jija,Wildlife,Surrealism,Watercolor,"18""x24""",No,Montreal,816,9,Standard
+Claude,Portrait,Surrealism,Acrylic,"20""x30""",No,Miami,299,3,Express
+Jija,Portrait,Surrealism,Watercolor,"16""x20""",No,Montreal,505,8,Express
+Noah,Landscape,Cubism,Mixed Media,"24""x36""",Yes,Toronto,794,6,Express
+Vincent,Wildlife,Cubism,Charcoal,"18""x24""",No,Miami,368,3,Express
+Pablo,Abstract,Impressionism,Watercolor,"24""x36""",No,Calgary,130,7,Free Shipping
+Liam,Abstract,Surrealism,Mixed Media,"30""x40""",No,Calgary,459,7,Free Shipping
+Ava,Portrait,Abstract Expressionism,Mixed Media,"30""x40""",Yes,New York,924,8,Standard
+Emma,Still Life,Cubism,Mixed Media,"30""x40""",Yes,Calgary,294,3,Standard
+Leonardo,Fantasy,Realism,Oil,"16""x20""",Yes,New York,696,3,Express
+Jija,Landscape,Abstract Expressionism,Watercolor,"24""x36""",Yes,Montreal,404,3,Express
+Olivia,Landscape,Impressionism,Acrylic,"30""x40""",Yes,Chicago,794,7,Free Shipping
+Claude,Seascape,Cubism,Mixed Media,"16""x20""",Yes,Chicago,413,9,Standard
+Jija,Abstract,Modern,Watercolor,"20""x30""",Yes,Montreal,265,4,Standard
+Jija,Wildlife,Modern,Watercolor,"20""x30""",No,Montreal,499,6,Free Shipping
+Liam,Seascape,Cubism,Acrylic,"16""x20""",Yes,Miami,459,5,Express
+Jija,Abstract,Abstract Expressionism,Watercolor,"30""x40""",No,Montreal,413,3,Free Shipping
+Vincent,Landscape,Realism,Watercolor,"24""x36""",No,New York,344,6,Express
+Pablo,Landscape,Modern,Oil,"20""x30""",No,Montreal,272,4,Free Shipping
+Claude,Portrait,Surrealism,Watercolor,"24""x36""",Yes,Chicago,782,4,Standard
+Jija,Still Life,Cubism,Watercolor,"20""x30""",No,Montreal,699,5,Free Shipping
+Olivia,Abstract,Cubism,Acrylic,"30""x40""",Yes,Chicago,825,3,Standard
+Liam,Portrait,Cubism,Charcoal,"18""x24""",Yes,Calgary,854,4,Express
+Leonardo,Still Life,Impressionism,Acrylic,"16""x20""",No,Los Angeles,918,7,Standard
+Leonardo,Landscape,Abstract Expressionism,Oil,"24""x36""",No,Chicago,907,7,Standard
+Olivia,Seascape,Abstract Expressionism,Watercolor,"24""x36""",No,New York,368,9,Free Shipping
+Leonardo,Landscape,Impressionism,Watercolor,"20""x30""",No,Montreal,868,10,Express
+Liam,Landscape,Surrealism,Mixed Media,"30""x40""",No,Toronto,875,8,Standard
+Emma,Wildlife,Surrealism,Charcoal,"24""x36""",No,Toronto,924,8,Free Shipping
+Ava,Seascape,Cubism,Charcoal,"18""x24""",No,Calgary,290,5,Free Shipping
+Ava,Wildlife,Impressionism,Acrylic,"20""x30""",No,Toronto,539,9,Free Shipping
+Leonardo,Wildlife,Cubism,Acrylic,"18""x24""",No,Calgary,913,3,Standard
+Olivia,Abstract,Impressionism,Mixed Media,"20""x30""",No,Toronto,205,5,Free Shipping
+Noah,Wildlife,Abstract Expressionism,Oil,"18""x24""",No,Los Angeles,404,4,Standard
+Liam,Portrait,Modern,Mixed Media,"20""x30""",No,Toronto,171,4,Free Shipping
+Vincent,Landscape,Surrealism,Oil,"16""x20""",Yes,Calgary,505,8,Express
+Leonardo,Abstract,Abstract Expressionism,Mixed Media,"20""x30""",Yes,Montreal,913,10,Standard
+Jija,Portrait,Abstract Expressionism,Watercolor,"16""x20""",Yes,Montreal,879,8,Standard
+Vincent,Landscape,Realism,Mixed Media,"16""x20""",No,Toronto,290,8,Standard
+Noah,Portrait,Impressionism,Watercolor,"16""x20""",No,Calgary,782,7,Express
+Emma,Landscape,Abstract Expressionism,Charcoal,"30""x40""",Yes,Miami,731,8,Express
+Noah,Still Life,Realism,Acrylic,"18""x24""",Yes,Montreal,649,3,Free Shipping
+Jija,Still Life,Abstract Expressionism,Watercolor,"30""x40""",Yes,Montreal,907,7,Express
+Claude,Seascape,Cubism,Watercolor,"18""x24""",Yes,Toronto,924,4,Express
+Noah,Wildlife,Modern,Acrylic,"24""x36""",No,Montreal,344,8,Free Shipping
+Jija,Abstract,Abstract Expressionism,Watercolor,"24""x36""",No,Montreal,734,7,Free Shipping
+Olivia,Wildlife,Impressionism,Charcoal,"18""x24""",Yes,Calgary,299,8,Express
+Olivia,Wildlife,Realism,Oil,"16""x20""",Yes,Miami,857,3,Free Shipping
+Leonardo,Wildlife,Cubism,Mixed Media,"18""x24""",No,Chicago,671,6,Free Shipping
+Ava,Abstract,Cubism,Oil,"20""x30""",No,Montreal,515,5,Standard
+Liam,Portrait,Modern,Oil,"16""x20""",Yes,Miami,605,6,Standard
+Ava,Wildlife,Surrealism,Watercolor,"30""x40""",No,Vancouver,404,6,Express
+Jija,Fantasy,Cubism,Watercolor,"24""x36""",No,Montreal,456,5,Free Shipping
+Pablo,Seascape,Realism,Mixed Media,"16""x20""",Yes,Calgary,879,7,Free Shipping
+Noah,Seascape,Surrealism,Acrylic,"24""x36""",No,Los Angeles,663,4,Express
+Emma,Seascape,Abstract Expressionism,Charcoal,"20""x30""",No,Los Angeles,558,7,Free Shipping
+Vincent,Seascape,Abstract Expressionism,Watercolor,"18""x24""",No,New York,221,7,Standard
+Liam,Seascape,Cubism,Oil,"24""x36""",Yes,New York,234,9,Standard
+Claude,Abstract,Cubism,Mixed Media,"18""x24""",No,Miami,456,7,Free Shipping
+Olivia,Portrait,Cubism,Mixed Media,"30""x40""",No,Chicago,663,9,Express
+Claude,Fantasy,Modern,Charcoal,"18""x24""",Yes,New York,515,7,Express
+Leonardo,Still Life,Impressionism,Watercolor,"24""x36""",No,Vancouver,505,9,Express
+Emma,Still Life,Abstract Expressionism,Charcoal,"24""x36""",Yes,Vancouver,222,3,Free Shipping
+Emma,Still Life,Realism,Charcoal,"30""x40""",Yes,Calgary,231,10,Free Shipping
+Jija,Abstract,Abstract Expressionism,Watercolor,"24""x36""",No,Montreal,965,4,Express
+Noah,Fantasy,Realism,Watercolor,"30""x40""",No,Vancouver,339,9,Free Shipping
+Emma,Seascape,Modern,Acrylic,"20""x30""",No,Vancouver,352,10,Free Shipping
+Leonardo,Fantasy,Realism,Charcoal,"24""x36""",Yes,Toronto,477,8,Express
+Liam,Still Life,Realism,Acrylic,"20""x30""",Yes,Los Angeles,816,5,Standard
+Noah,Landscape,Realism,Watercolor,"30""x40""",Yes,New York,308,3,Free Shipping
+Jija,Portrait,Abstract Expressionism,Watercolor,"30""x40""",Yes,Montreal,205,6,Standard
+Emma,Wildlife,Impressionism,Oil,"16""x20""",Yes,Montreal,663,7,Standard
+Vincent,Still Life,Cubism,Oil,"18""x24""",No,Miami,943,10,Standard
+Leonardo,Wildlife,Impressionism,Charcoal,"16""x20""",Yes,Calgary,707,5,Express
+Vincent,Still Life,Surrealism,Watercolor,"20""x30""",No,Chicago,774,5,Express
+Leonardo,Seascape,Impressionism,Watercolor,"20""x30""",Yes,Toronto,699,10,Express
+Vincent,Abstract,Abstract Expressionism,Oil,"30""x40""",Yes,Vancouver,913,3,Express
+Emma,Wildlife,Surrealism,Oil,"20""x30""",Yes,Toronto,384,3,Express
+Pablo,Abstract,Surrealism,Watercolor,"24""x36""",Yes,Calgary,663,8,Free Shipping
+Vincent,Fantasy,Realism,Watercolor,"30""x40""",Yes,Toronto,505,4,Standard
+Pablo,Seascape,Impressionism,Mixed Media,"16""x20""",No,Los Angeles,848,4,Free Shipping
+Claude,Wildlife,Realism,Acrylic,"18""x24""",No,Montreal,785,9,Standard
+Noah,Seascape,Impressionism,Acrylic,"18""x24""",Yes,Los Angeles,704,9,Free Shipping
+Liam,Landscape,Abstract Expressionism,Charcoal,"18""x24""",No,Los Angeles,130,5,Express
+Liam,Portrait,Modern,Charcoal,"18""x24""",Yes,Calgary,890,6,Standard
+Claude,Still Life,Abstract Expressionism,Acrylic,"24""x36""",No,Chicago,933,5,Standard
+Emma,Wildlife,Realism,Watercolor,"30""x40""",Yes,Miami,727,4,Free Shipping
+Emma,Landscape,Realism,Oil,"18""x24""",No,Vancouver,344,9,Free Shipping
+Emma,Still Life,Modern,Mixed Media,"20""x30""",No,Montreal,918,3,Free Shipping
+Olivia,Landscape,Surrealism,Watercolor,"18""x24""",Yes,Miami,875,10,Express
+Olivia,Seascape,Surrealism,Acrylic,"20""x30""",Yes,Vancouver,924,5,Express
+Olivia,Wildlife,Realism,Mixed Media,"30""x40""",Yes,Los Angeles,848,9,Free Shipping
+Vincent,Seascape,Modern,Mixed Media,"24""x36""",Yes,Los Angeles,344,7,Standard
+Vincent,Abstract,Abstract Expressionism,Charcoal,"30""x40""",No,Vancouver,933,6,Express
+Noah,Seascape,Realism,Acrylic,"18""x24""",Yes,Calgary,854,7,Express
+Claude,Abstract,Abstract Expressionism,Charcoal,"30""x40""",Yes,New York,731,9,Express
+Vincent,Abstract,Impressionism,Charcoal,"20""x30""",Yes,Los Angeles,528,3,Standard
+Liam,Seascape,Impressionism,Charcoal,"20""x30""",Yes,Montreal,368,10,Free Shipping
+Noah,Landscape,Impressionism,Charcoal,"24""x36""",Yes,New York,774,4,Standard
+Noah,Wildlife,Abstract Expressionism,Charcoal,"18""x24""",Yes,Chicago,339,5,Free Shipping
+Leonardo,Abstract,Modern,Watercolor,"20""x30""",No,Chicago,782,10,Standard
+Olivia,Portrait,Realism,Oil,"18""x24""",No,Toronto,907,6,Free Shipping
+Frida,Seascape,Impressionism,Mixed Media,"20""x30""",Yes,Chicago,290,9,Express
+Emma,Portrait,Abstract Expressionism,Acrylic,"24""x36""",No,Montreal,891,4,Standard
+Jija,Seascape,Realism,Watercolor,"20""x30""",No,Montreal,413,6,Express
+Leonardo,Portrait,Abstract Expressionism,Watercolor,"24""x36""",No,Toronto,794,5,Free Shipping
+Noah,Abstract,Realism,Charcoal,"24""x36""",No,Vancouver,965,10,Standard
+Noah,Still Life,Modern,Charcoal,"24""x36""",No,Chicago,231,7,Free Shipping
+Jija,Portrait,Impressionism,Watercolor,"24""x36""",No,Montreal,727,3,Express
+Leonardo,Seascape,Abstract Expressionism,Mixed Media,"24""x36""",No,Los Angeles,221,10,Free Shipping
+Vincent,Wildlife,Cubism,Watercolor,"30""x40""",No,Montreal,171,5,Standard
+Pablo,Portrait,Surrealism,Oil,"30""x40""",No,Toronto,907,9,Express
+Noah,Landscape,Modern,Charcoal,"30""x40""",No,Calgary,469,7,Express
+Jija,Still Life,Surrealism,Watercolor,"20""x30""",No,Montreal,657,5,Standard
+Claude,Seascape,Cubism,Watercolor,"24""x36""",Yes,Calgary,734,6,Express
+Pablo,Fantasy,Realism,Watercolor,"20""x30""",Yes,Calgary,715,6,Standard
+Claude,Seascape,Realism,Acrylic,"20""x30""",Yes,Calgary,868,4,Express
+Vincent,Landscape,Surrealism,Charcoal,"16""x20""",No,Calgary,528,9,Standard
+Emma,Fantasy,Impressionism,Acrylic,"16""x20""",No,Miami,450,4,Free Shipping
+Noah,Fantasy,Impressionism,Acrylic,"30""x40""",No,Los Angeles,581,10,Standard
+Ava,Wildlife,Surrealism,Watercolor,"20""x30""",Yes,Los Angeles,149,4,Express
+Leonardo,Abstract,Realism,Mixed Media,"18""x24""",No,Montreal,680,7,Standard
+Olivia,Wildlife,Impressionism,Charcoal,"20""x30""",No,Montreal,179,7,Express
+Emma,Seascape,Abstract Expressionism,Oil,"16""x20""",No,New York,657,8,Express
+Pablo,Wildlife,Modern,Charcoal,"24""x36""",Yes,Los Angeles,508,8,Express
+Frida,Portrait,Surrealism,Charcoal,"24""x36""",Yes,Calgary,508,9,Standard
+Liam,Landscape,Surrealism,Acrylic,"16""x20""",Yes,Calgary,854,5,Free Shipping
+Ava,Still Life,Cubism,Watercolor,"24""x36""",No,New York,774,7,Standard
+Frida,Landscape,Surrealism,Mixed Media,"30""x40""",Yes,Calgary,205,6,Free Shipping
+Olivia,Fantasy,Surrealism,Mixed Media,"30""x40""",No,Chicago,197,4,Express
+Emma,Portrait,Impressionism,Acrylic,"20""x30""",Yes,Miami,212,7,Free Shipping
+Olivia,Portrait,Abstract Expressionism,Oil,"20""x30""",Yes,New York,857,5,Free Shipping
+Pablo,Still Life,Surrealism,Charcoal,"18""x24""",Yes,Vancouver,657,5,Standard
+Olivia,Seascape,Surrealism,Watercolor,"20""x30""",Yes,Los Angeles,918,7,Standard
+Vincent,Still Life,Abstract Expressionism,Mixed Media,"18""x24""",No,Vancouver,671,4,Standard
+Emma,Seascape,Modern,Charcoal,"30""x40""",No,Los Angeles,225,10,Free Shipping
+Jija,Seascape,Impressionism,Watercolor,"18""x24""",No,Montreal,875,9,Express
+Jija,Abstract,Impressionism,Watercolor,"24""x36""",No,Montreal,671,10,Express
+Jija,Fantasy,Surrealism,Watercolor,"16""x20""",Yes,Montreal,816,7,Standard
+Claude,Still Life,Cubism,Charcoal,"16""x20""",No,Miami,649,7,Express
+Noah,Wildlife,Impressionism,Watercolor,"18""x24""",Yes,Calgary,699,3,Express
+Claude,Fantasy,Realism,Acrylic,"16""x20""",No,Vancouver,234,7,Express
+Pablo,Landscape,Realism,Mixed Media,"30""x40""",No,Chicago,785,3,Standard
+Jija,Abstract,Cubism,Watercolor,"30""x40""",Yes,Montreal,581,10,Express
+Claude,Wildlife,Realism,Oil,"24""x36""",No,Toronto,657,7,Express
+Emma,Landscape,Surrealism,Mixed Media,"30""x40""",No,New York,299,8,Express
+Olivia,Landscape,Surrealism,Oil,"20""x30""",Yes,Calgary,452,6,Standard
+Noah,Seascape,Modern,Acrylic,"16""x20""",Yes,Chicago,707,9,Free Shipping
+Noah,Seascape,Impressionism,Watercolor,"24""x36""",Yes,Toronto,384,6,Free Shipping
+Leonardo,Landscape,Realism,Acrylic,"18""x24""",No,Miami,171,9,Standard
+Jija,Abstract,Abstract Expressionism,Watercolor,"16""x20""",Yes,Montreal,813,3,Express
+Noah,Portrait,Surrealism,Watercolor,"24""x36""",No,New York,127,6,Express
+Leonardo,Abstract,Abstract Expressionism,Oil,"20""x30""",Yes,Montreal,161,7,Free Shipping
+Pablo,Abstract,Abstract Expressionism,Acrylic,"20""x30""",No,Calgary,452,6,Free Shipping
+Olivia,Wildlife,Modern,Charcoal,"24""x36""",No,Calgary,272,7,Free Shipping
+Liam,Still Life,Abstract Expressionism,Acrylic,"18""x24""",Yes,Los Angeles,840,6,Free Shipping
+Pablo,Portrait,Impressionism,Charcoal,"16""x20""",No,Los Angeles,225,8,Free Shipping
+Liam,Abstract,Abstract Expressionism,Charcoal,"24""x36""",Yes,Los Angeles,539,9,Standard
+Jija,Seascape,Abstract Expressionism,Watercolor,"16""x20""",Yes,Montreal,450,3,Express
+Emma,Abstract,Cubism,Mixed Media,"30""x40""",No,Los Angeles,452,10,Express
+Frida,Fantasy,Abstract Expressionism,Watercolor,"30""x40""",Yes,Vancouver,853,6,Standard
+Liam,Landscape,Modern,Watercolor,"18""x24""",Yes,Los Angeles,508,9,Express
+Claude,Abstract,Abstract Expressionism,Acrylic,"24""x36""",Yes,New York,657,6,Free Shipping
+Leonardo,Landscape,Modern,Acrylic,"30""x40""",No,Vancouver,130,3,Express
+Frida,Fantasy,Modern,Oil,"18""x24""",Yes,Los Angeles,785,4,Standard
+Jija,Portrait,Impressionism,Watercolor,"16""x20""",No,Montreal,943,10,Free Shipping
+Leonardo,Landscape,Cubism,Watercolor,"24""x36""",Yes,Chicago,868,4,Express
+Jija,Fantasy,Abstract Expressionism,Watercolor,"18""x24""",No,Montreal,452,9,Standard
+Noah,Wildlife,Surrealism,Mixed Media,"20""x30""",Yes,Calgary,272,3,Free Shipping
+Vincent,Landscape,Modern,Watercolor,"20""x30""",Yes,Chicago,918,8,Free Shipping
+Emma,Landscape,Abstract Expressionism,Charcoal,"20""x30""",Yes,Miami,581,3,Standard
+Claude,Still Life,Realism,Oil,"20""x30""",Yes,Calgary,161,6,Free Shipping
+Emma,Wildlife,Cubism,Mixed Media,"18""x24""",Yes,Montreal,212,10,Standard
+Leonardo,Abstract,Cubism,Mixed Media,"30""x40""",No,Los Angeles,875,8,Standard
+Frida,Landscape,Surrealism,Charcoal,"18""x24""",No,Vancouver,840,7,Express
+Olivia,Abstract,Modern,Charcoal,"20""x30""",No,Toronto,157,9,Standard
+Vincent,Wildlife,Surrealism,Watercolor,"16""x20""",Yes,Miami,956,8,Standard
+Emma,Seascape,Realism,Acrylic,"18""x24""",Yes,Vancouver,212,8,Standard
+Pablo,Still Life,Realism,Charcoal,"18""x24""",Yes,Los Angeles,875,3,Express
+Jija,Landscape,Realism,Watercolor,"16""x20""",No,Montreal,404,10,Free Shipping
+Olivia,Portrait,Cubism,Acrylic,"16""x20""",No,Los Angeles,352,4,Express
+Claude,Fantasy,Realism,Charcoal,"16""x20""",Yes,Toronto,231,10,Free Shipping
+Jija,Wildlife,Modern,Watercolor,"18""x24""",No,Montreal,508,3,Standard
+Noah,Fantasy,Realism,Oil,"30""x40""",Yes,Los Angeles,352,5,Standard
+Olivia,Abstract,Surrealism,Mixed Media,"16""x20""",Yes,Toronto,222,7,Standard
+Jija,Landscape,Impressionism,Watercolor,"18""x24""",Yes,Montreal,956,10,Free Shipping
+Pablo,Seascape,Abstract Expressionism,Charcoal,"30""x40""",Yes,Vancouver,344,3,Express
+Olivia,Still Life,Abstract Expressionism,Watercolor,"20""x30""",No,Montreal,640,9,Express
+Liam,Abstract,Abstract Expressionism,Oil,"24""x36""",No,New York,965,10,Standard
+Frida,Still Life,Realism,Mixed Media,"24""x36""",No,Los Angeles,965,4,Standard
+Frida,Fantasy,Abstract Expressionism,Watercolor,"30""x40""",No,Toronto,515,10,Free Shipping
+Vincent,Landscape,Abstract Expressionism,Charcoal,"16""x20""",No,Montreal,265,7,Express
+Vincent,Abstract,Realism,Watercolor,"16""x20""",Yes,Miami,857,10,Express
+Jija,Wildlife,Cubism,Watercolor,"20""x30""",Yes,Montreal,696,9,Free Shipping
+Liam,Still Life,Surrealism,Watercolor,"24""x36""",Yes,New York,909,7,Express
+Jija,Portrait,Realism,Watercolor,"24""x36""",Yes,Montreal,225,4,Standard
+Vincent,Still Life,Realism,Acrylic,"16""x20""",No,Los Angeles,528,10,Express
+Frida,Fantasy,Abstract Expressionism,Watercolor,"18""x24""",Yes,Calgary,879,4,Express
+Frida,Wildlife,Surrealism,Oil,"20""x30""",No,Miami,707,3,Free Shipping
+Leonardo,Seascape,Modern,Watercolor,"16""x20""",No,Chicago,179,3,Express
+Pablo,Still Life,Abstract Expressionism,Mixed Media,"20""x30""",Yes,Montreal,774,10,Free Shipping
+Vincent,Fantasy,Surrealism,Acrylic,"16""x20""",No,Montreal,907,9,Standard
+Olivia,Fantasy,Surrealism,Mixed Media,"20""x30""",Yes,Vancouver,719,9,Free Shipping
+Frida,Abstract,Modern,Mixed Media,"16""x20""",No,Montreal,157,4,Express
+Vincent,Abstract,Cubism,Oil,"20""x30""",No,Vancouver,179,10,Free Shipping
+Claude,Fantasy,Surrealism,Oil,"18""x24""",No,Los Angeles,222,6,Standard
+Leonardo,Still Life,Realism,Acrylic,"18""x24""",No,New York,225,6,Express
+Leonardo,Fantasy,Abstract Expressionism,Oil,"30""x40""",Yes,Montreal,348,8,Express
+Emma,Landscape,Abstract Expressionism,Acrylic,"18""x24""",Yes,Montreal,149,4,Standard
+Noah,Wildlife,Cubism,Acrylic,"20""x30""",No,Miami,771,7,Free Shipping
+Vincent,Still Life,Modern,Watercolor,"24""x36""",No,Vancouver,516,7,Standard
+Olivia,Portrait,Abstract Expressionism,Oil,"16""x20""",Yes,Miami,450,7,Standard
+Claude,Still Life,Abstract Expressionism,Acrylic,"24""x36""",Yes,Los Angeles,640,7,Express
+Frida,Landscape,Modern,Mixed Media,"16""x20""",Yes,Toronto,704,9,Express
+Emma,Wildlife,Realism,Oil,"16""x20""",Yes,Montreal,696,4,Free Shipping
+Pablo,Abstract,Cubism,Mixed Media,"24""x36""",Yes,Miami,657,8,Standard
+Vincent,Still Life,Impressionism,Mixed Media,"20""x30""",No,Los Angeles,225,6,Free Shipping
+Ava,Wildlife,Surrealism,Charcoal,"16""x20""",Yes,Chicago,734,9,Standard
+Noah,Seascape,Modern,Charcoal,"30""x40""",Yes,Chicago,924,7,Express
+Pablo,Fantasy,Surrealism,Charcoal,"16""x20""",Yes,Chicago,581,6,Express
+Jija,Still Life,Realism,Watercolor,"20""x30""",No,Montreal,644,7,Free Shipping
+Noah,Fantasy,Cubism,Oil,"18""x24""",Yes,Miami,179,4,Express
+Ava,Landscape,Modern,Charcoal,"24""x36""",No,Calgary,640,6,Express
+Emma,Still Life,Realism,Acrylic,"20""x30""",No,Montreal,956,3,Free Shipping
+Olivia,Wildlife,Realism,Acrylic,"18""x24""",No,New York,640,7,Free Shipping
+Leonardo,Portrait,Realism,Oil,"16""x20""",No,Chicago,348,7,Free Shipping
+Claude,Wildlife,Surrealism,Mixed Media,"16""x20""",No,Miami,477,9,Free Shipping
+Ava,Abstract,Modern,Acrylic,"30""x40""",No,Toronto,715,3,Free Shipping
+Emma,Fantasy,Impressionism,Acrylic,"16""x20""",Yes,Toronto,868,7,Free Shipping
+Noah,Fantasy,Abstract Expressionism,Charcoal,"24""x36""",No,Los Angeles,605,7,Express
+Noah,Fantasy,Impressionism,Charcoal,"20""x30""",No,Calgary,890,3,Free Shipping
+Frida,Landscape,Abstract Expressionism,Charcoal,"24""x36""",No,Montreal,499,3,Free Shipping
+Jija,Wildlife,Modern,Watercolor,"18""x24""",Yes,Montreal,231,8,Free Shipping
+Frida,Abstract,Modern,Watercolor,"18""x24""",No,Vancouver,813,4,Free Shipping
+Pablo,Still Life,Surrealism,Acrylic,"24""x36""",Yes,Chicago,469,10,Free Shipping
+Ava,Portrait,Surrealism,Acrylic,"24""x36""",Yes,Los Angeles,221,9,Free Shipping
+Leonardo,Seascape,Surrealism,Charcoal,"30""x40""",No,Miami,161,10,Standard
+Ava,Fantasy,Impressionism,Mixed Media,"30""x40""",Yes,Vancouver,699,8,Free Shipping
+Ava,Abstract,Surrealism,Mixed Media,"20""x30""",No,Miami,161,7,Free Shipping
+Liam,Still Life,Surrealism,Charcoal,"16""x20""",Yes,Los Angeles,825,7,Standard
+Vincent,Still Life,Cubism,Oil,"18""x24""",Yes,Toronto,384,3,Standard
+Emma,Abstract,Realism,Mixed Media,"24""x36""",Yes,Los Angeles,352,9,Express
+Olivia,Still Life,Impressionism,Charcoal,"30""x40""",No,New York,334,6,Express
+Liam,Wildlife,Surrealism,Acrylic,"20""x30""",Yes,Los Angeles,508,9,Free Shipping
+Frida,Fantasy,Cubism,Charcoal,"24""x36""",Yes,Vancouver,179,6,Express
+Noah,Landscape,Modern,Mixed Media,"16""x20""",Yes,Montreal,528,10,Express
+Pablo,Seascape,Realism,Charcoal,"16""x20""",No,Los Angeles,130,7,Standard
+Liam,Fantasy,Abstract Expressionism,Oil,"20""x30""",No,Calgary,339,9,Express
+Liam,Still Life,Realism,Mixed Media,"16""x20""",Yes,Calgary,857,10,Express
+Liam,Fantasy,Realism,Charcoal,"16""x20""",Yes,Los Angeles,975,10,Standard
+Jija,Wildlife,Impressionism,Watercolor,"16""x20""",Yes,Montreal,469,8,Free Shipping
+Noah,Still Life,Impressionism,Charcoal,"20""x30""",No,New York,956,7,Express
+Ava,Abstract,Realism,Watercolor,"16""x20""",No,Toronto,130,9,Express
+Ava,Abstract,Impressionism,Mixed Media,"18""x24""",No,Calgary,909,6,Standard
+Leonardo,Portrait,Modern,Acrylic,"16""x20""",No,Vancouver,339,10,Express
+Olivia,Abstract,Impressionism,Charcoal,"16""x20""",Yes,New York,909,4,Express
+Olivia,Portrait,Abstract Expressionism,Charcoal,"30""x40""",No,Calgary,853,5,Free Shipping
+Jija,Seascape,Surrealism,Watercolor,"24""x36""",Yes,Montreal,515,4,Express
+Frida,Seascape,Modern,Mixed Media,"18""x24""",Yes,Miami,938,10,Express
+Frida,Fantasy,Modern,Acrylic,"24""x36""",Yes,Montreal,157,4,Express
+Ava,Abstract,Realism,Watercolor,"16""x20""",Yes,Miami,719,8,Free Shipping
+Noah,Abstract,Realism,Charcoal,"18""x24""",No,Los Angeles,368,5,Standard
+Emma,Portrait,Modern,Watercolor,"30""x40""",No,Los Angeles,956,4,Express
+Liam,Portrait,Abstract Expressionism,Watercolor,"24""x36""",No,Chicago,853,10,Express
+Claude,Abstract,Modern,Acrylic,"30""x40""",No,Vancouver,875,4,Express
+Claude,Fantasy,Realism,Charcoal,"18""x24""",Yes,Chicago,813,4,Standard
+Leonardo,Abstract,Modern,Acrylic,"20""x30""",Yes,Calgary,212,6,Express
+Claude,Abstract,Realism,Acrylic,"18""x24""",No,Toronto,848,9,Free Shipping
+Olivia,Seascape,Cubism,Mixed Media,"30""x40""",Yes,Calgary,339,4,Standard
+Liam,Fantasy,Modern,Acrylic,"18""x24""",No,Los Angeles,671,10,Standard
+Emma,Seascape,Modern,Watercolor,"18""x24""",No,New York,875,9,Standard
+Noah,Fantasy,Realism,Oil,"24""x36""",Yes,Toronto,221,6,Free Shipping
+Pablo,Seascape,Surrealism,Mixed Media,"16""x20""",No,Toronto,663,5,Standard
+Leonardo,Seascape,Cubism,Mixed Media,"18""x24""",Yes,Chicago,840,10,Free Shipping
+Vincent,Abstract,Cubism,Mixed Media,"30""x40""",Yes,Chicago,221,4,Standard
+Olivia,Wildlife,Impressionism,Mixed Media,"24""x36""",Yes,New York,352,6,Free Shipping
+Leonardo,Abstract,Surrealism,Charcoal,"16""x20""",Yes,Calgary,840,10,Free Shipping
+Pablo,Landscape,Modern,Oil,"30""x40""",Yes,Vancouver,605,4,Express
+Pablo,Abstract,Surrealism,Acrylic,"16""x20""",Yes,Montreal,731,10,Free Shipping
+Leonardo,Wildlife,Surrealism,Charcoal,"18""x24""",No,Calgary,680,7,Express
+Olivia,Abstract,Surrealism,Oil,"16""x20""",No,Los Angeles,396,3,Express
+Jija,Abstract,Abstract Expressionism,Watercolor,"18""x24""",Yes,Montreal,924,7,Free Shipping
+Leonardo,Abstract,Realism,Mixed Media,"20""x30""",Yes,Chicago,879,5,Standard
+Olivia,Fantasy,Modern,Watercolor,"20""x30""",No,Montreal,680,9,Express
+Olivia,Wildlife,Abstract Expressionism,Oil,"20""x30""",No,Montreal,294,3,Standard
+Liam,Abstract,Abstract Expressionism,Oil,"30""x40""",Yes,Chicago,891,4,Free Shipping
+Jija,Seascape,Abstract Expressionism,Watercolor,"16""x20""",No,Montreal,171,8,Free Shipping
+Leonardo,Abstract,Abstract Expressionism,Watercolor,"20""x30""",No,Chicago,558,4,Free Shipping
+Pablo,Seascape,Modern,Mixed Media,"24""x36""",No,New York,868,6,Standard
+Emma,Landscape,Realism,Acrylic,"16""x20""",Yes,New York,396,6,Standard
+Jija,Wildlife,Surrealism,Watercolor,"30""x40""",No,Montreal,854,7,Free Shipping
+Jija,Abstract,Abstract Expressionism,Watercolor,"18""x24""",No,Montreal,221,8,Standard
+Emma,Portrait,Impressionism,Watercolor,"30""x40""",Yes,Montreal,879,6,Express
+Olivia,Seascape,Modern,Acrylic,"16""x20""",Yes,Montreal,657,4,Express
+Olivia,Landscape,Impressionism,Mixed Media,"20""x30""",Yes,Toronto,938,9,Standard
+Vincent,Still Life,Modern,Oil,"20""x30""",No,New York,746,10,Standard
+Noah,Abstract,Cubism,Acrylic,"30""x40""",Yes,Chicago,704,6,Express
+Emma,Seascape,Cubism,Acrylic,"16""x20""",No,Los Angeles,891,4,Express
+Olivia,Fantasy,Cubism,Watercolor,"24""x36""",Yes,Vancouver,680,4,Standard
+Jija,Abstract,Surrealism,Watercolor,"30""x40""",Yes,Montreal,854,7,Standard
+Leonardo,Wildlife,Realism,Watercolor,"18""x24""",Yes,Chicago,683,5,Express
+Noah,Portrait,Realism,Oil,"18""x24""",No,Miami,933,4,Express
+Leonardo,Seascape,Cubism,Acrylic,"20""x30""",No,Miami,308,4,Standard
+Jija,Fantasy,Abstract Expressionism,Watercolor,"18""x24""",Yes,Montreal,334,6,Standard
+Noah,Seascape,Surrealism,Mixed Media,"24""x36""",Yes,Vancouver,231,8,Express
+Liam,Still Life,Impressionism,Charcoal,"24""x36""",Yes,Chicago,205,7,Free Shipping
+Liam,Fantasy,Impressionism,Oil,"30""x40""",Yes,Miami,746,6,Free Shipping
+Liam,Landscape,Surrealism,Acrylic,"24""x36""",No,Vancouver,746,5,Free Shipping
+Liam,Portrait,Impressionism,Watercolor,"20""x30""",No,Miami,581,10,Standard
+Frida,Portrait,Abstract Expressionism,Charcoal,"30""x40""",No,Vancouver,344,6,Free Shipping
+Emma,Seascape,Surrealism,Watercolor,"18""x24""",Yes,Vancouver,965,7,Express
+Claude,Wildlife,Abstract Expressionism,Acrylic,"30""x40""",Yes,Calgary,234,8,Express
+Leonardo,Seascape,Realism,Watercolor,"18""x24""",No,Toronto,179,4,Standard
+Pablo,Wildlife,Abstract Expressionism,Charcoal,"18""x24""",Yes,Toronto,605,7,Free Shipping
+Vincent,Fantasy,Modern,Watercolor,"30""x40""",Yes,Calgary,938,5,Free Shipping
+Claude,Landscape,Surrealism,Watercolor,"30""x40""",Yes,Los Angeles,157,7,Free Shipping
+Jija,Wildlife,Modern,Watercolor,"20""x30""",No,Montreal,499,9,Standard
+Frida,Abstract,Modern,Mixed Media,"16""x20""",No,Los Angeles,581,4,Standard
+Jija,Landscape,Modern,Watercolor,"30""x40""",Yes,Montreal,644,4,Standard
+Olivia,Wildlife,Cubism,Watercolor,"24""x36""",No,New York,171,4,Free Shipping
+Noah,Fantasy,Modern,Mixed Media,"20""x30""",No,Toronto,212,7,Standard
+Noah,Wildlife,Surrealism,Mixed Media,"30""x40""",Yes,Vancouver,161,10,Standard
+Claude,Still Life,Cubism,Oil,"18""x24""",Yes,Miami,576,4,Express
+Noah,Fantasy,Cubism,Acrylic,"18""x24""",Yes,Calgary,171,8,Standard
+Leonardo,Portrait,Cubism,Mixed Media,"20""x30""",No,Los Angeles,734,9,Free Shipping
+Olivia,Fantasy,Realism,Oil,"24""x36""",Yes,Toronto,508,7,Free Shipping
+Leonardo,Landscape,Cubism,Watercolor,"24""x36""",Yes,Los Angeles,290,7,Free Shipping
+Jija,Still Life,Realism,Watercolor,"24""x36""",Yes,Montreal,794,6,Free Shipping
+Claude,Fantasy,Surrealism,Acrylic,"20""x30""",No,New York,943,7,Free Shipping
+Noah,Abstract,Cubism,Acrylic,"24""x36""",No,Chicago,245,7,Express
+Claude,Still Life,Impressionism,Acrylic,"20""x30""",No,Toronto,197,9,Express
+Jija,Portrait,Realism,Watercolor,"24""x36""",No,Montreal,704,3,Standard
+Liam,Landscape,Modern,Acrylic,"18""x24""",No,Miami,840,4,Standard
+Vincent,Fantasy,Modern,Watercolor,"16""x20""",Yes,Miami,891,6,Free Shipping
+Claude,Landscape,Impressionism,Mixed Media,"20""x30""",No,Toronto,149,6,Express
+Ava,Wildlife,Cubism,Watercolor,"20""x30""",No,Miami,157,8,Express
+Claude,Still Life,Impressionism,Oil,"16""x20""",No,Toronto,469,10,Free Shipping
+Jija,Still Life,Impressionism,Watercolor,"24""x36""",No,Montreal,508,10,Express
+Pablo,Abstract,Realism,Watercolor,"16""x20""",No,Toronto,505,5,Free Shipping
+Leonardo,Wildlife,Abstract Expressionism,Acrylic,"24""x36""",No,Los Angeles,222,10,Express
+Liam,Abstract,Impressionism,Charcoal,"18""x24""",Yes,Toronto,640,5,Express
+Liam,Landscape,Cubism,Oil,"20""x30""",No,Calgary,368,3,Express
+Frida,Abstract,Abstract Expressionism,Oil,"18""x24""",Yes,Toronto,505,6,Standard
+Jija,Abstract,Abstract Expressionism,Watercolor,"16""x20""",No,Montreal,161,6,Standard
+Vincent,Abstract,Surrealism,Mixed Media,"24""x36""",Yes,Montreal,459,8,Free Shipping
+Ava,Seascape,Surrealism,Watercolor,"20""x30""",Yes,Toronto,840,7,Standard
+Liam,Portrait,Surrealism,Watercolor,"24""x36""",No,Calgary,868,8,Free Shipping
+Noah,Portrait,Impressionism,Watercolor,"20""x30""",No,Calgary,719,5,Express
+Olivia,Wildlife,Modern,Mixed Media,"24""x36""",No,Calgary,231,9,Free Shipping
+Jija,Fantasy,Realism,Watercolor,"16""x20""",Yes,Montreal,413,3,Express
+Emma,Wildlife,Abstract Expressionism,Acrylic,"18""x24""",No,New York,127,9,Express
+Frida,Portrait,Impressionism,Mixed Media,"24""x36""",No,Calgary,508,5,Express
+Liam,Portrait,Realism,Acrylic,"20""x30""",No,Toronto,171,10,Standard
+Emma,Abstract,Realism,Mixed Media,"24""x36""",No,Montreal,649,6,Express
+Jija,Portrait,Modern,Watercolor,"16""x20""",No,Montreal,339,3,Free Shipping
+Vincent,Landscape,Surrealism,Charcoal,"30""x40""",No,Chicago,605,6,Standard
+Pablo,Still Life,Impressionism,Oil,"16""x20""",Yes,New York,539,6,Free Shipping
+Frida,Wildlife,Impressionism,Watercolor,"24""x36""",No,Los Angeles,938,7,Express
+Frida,Still Life,Realism,Mixed Media,"16""x20""",Yes,Miami,813,9,Standard
+Claude,Abstract,Abstract Expressionism,Mixed Media,"18""x24""",No,Miami,127,8,Express
+Leonardo,Still Life,Realism,Charcoal,"24""x36""",No,Montreal,857,6,Express
+Liam,Still Life,Cubism,Acrylic,"30""x40""",Yes,Vancouver,179,5,Free Shipping
+Noah,Landscape,Modern,Charcoal,"24""x36""",Yes,Vancouver,782,9,Free Shipping
+Ava,Portrait,Abstract Expressionism,Oil,"24""x36""",Yes,Calgary,782,10,Express
+Claude,Landscape,Cubism,Mixed Media,"16""x20""",No,Los Angeles,785,7,Standard
+Noah,Abstract,Cubism,Charcoal,"24""x36""",No,Vancouver,715,6,Express
+Claude,Portrait,Realism,Charcoal,"18""x24""",Yes,Montreal,825,6,Free Shipping
+Liam,Abstract,Realism,Mixed Media,"24""x36""",No,Montreal,508,10,Free Shipping
+Noah,Seascape,Realism,Acrylic,"16""x20""",No,Los Angeles,334,6,Express
+Ava,Still Life,Realism,Oil,"24""x36""",Yes,Vancouver,413,9,Free Shipping
+Liam,Wildlife,Impressionism,Oil,"20""x30""",No,Chicago,539,10,Express
+Claude,Abstract,Abstract Expressionism,Charcoal,"20""x30""",No,Miami,975,9,Free Shipping
+Vincent,Seascape,Modern,Watercolor,"18""x24""",No,Los Angeles,774,8,Free Shipping
+Emma,Portrait,Impressionism,Watercolor,"30""x40""",Yes,Chicago,727,6,Express
+Olivia,Landscape,Impressionism,Mixed Media,"20""x30""",No,New York,771,10,Standard
+Claude,Wildlife,Abstract Expressionism,Watercolor,"18""x24""",No,Miami,245,3,Express
+Emma,Fantasy,Surrealism,Charcoal,"24""x36""",Yes,Vancouver,234,7,Express
+Olivia,Still Life,Cubism,Oil,"24""x36""",No,Los Angeles,663,6,Standard
+Jija,Seascape,Realism,Watercolor,"24""x36""",Yes,Montreal,334,6,Express
+Jija,Fantasy,Modern,Watercolor,"24""x36""",Yes,Montreal,384,6,Free Shipping
+Liam,Still Life,Modern,Charcoal,"24""x36""",Yes,Toronto,913,3,Standard
+Leonardo,Landscape,Abstract Expressionism,Acrylic,"18""x24""",Yes,Los Angeles,157,8,Standard
+Emma,Landscape,Modern,Mixed Media,"24""x36""",Yes,Chicago,924,7,Free Shipping
+Frida,Still Life,Modern,Watercolor,"24""x36""",Yes,Los Angeles,294,3,Standard
+Leonardo,Portrait,Realism,Oil,"18""x24""",Yes,Toronto,450,10,Express
+Ava,Seascape,Realism,Oil,"18""x24""",No,Calgary,344,6,Standard
+Claude,Portrait,Modern,Oil,"16""x20""",Yes,Montreal,308,5,Free Shipping
+Ava,Still Life,Cubism,Charcoal,"24""x36""",Yes,Calgary,746,4,Express
+Pablo,Fantasy,Realism,Acrylic,"24""x36""",Yes,New York,396,7,Free Shipping
+Vincent,Landscape,Abstract Expressionism,Acrylic,"20""x30""",No,Montreal,452,8,Standard
+Ava,Abstract,Abstract Expressionism,Acrylic,"24""x36""",Yes,Miami,516,9,Express
+Pablo,Seascape,Modern,Acrylic,"20""x30""",Yes,Los Angeles,623,7,Standard
+Jija,Wildlife,Abstract Expressionism,Watercolor,"30""x40""",No,Montreal,404,7,Express
+Pablo,Fantasy,Surrealism,Oil,"16""x20""",No,Calgary,933,4,Free Shipping
+Leonardo,Abstract,Modern,Charcoal,"16""x20""",No,Miami,825,9,Free Shipping
+Olivia,Still Life,Realism,Acrylic,"18""x24""",Yes,Montreal,938,4,Standard
+Liam,Portrait,Realism,Acrylic,"30""x40""",No,Montreal,450,5,Standard
+Vincent,Wildlife,Impressionism,Mixed Media,"16""x20""",Yes,Toronto,854,7,Free Shipping
+Pablo,Still Life,Surrealism,Charcoal,"30""x40""",No,Calgary,623,9,Standard
+Olivia,Seascape,Modern,Charcoal,"24""x36""",No,Calgary,644,3,Free Shipping
+Ava,Portrait,Surrealism,Oil,"20""x30""",Yes,Miami,840,9,Free Shipping
+Frida,Seascape,Realism,Acrylic,"20""x30""",Yes,Calgary,816,9,Standard
+Ava,Fantasy,Realism,Charcoal,"30""x40""",Yes,Vancouver,918,6,Free Shipping
+Leonardo,Still Life,Impressionism,Acrylic,"20""x30""",No,Calgary,868,7,Express
+Ava,Fantasy,Cubism,Mixed Media,"24""x36""",No,Montreal,528,9,Standard
+Liam,Portrait,Impressionism,Charcoal,"16""x20""",Yes,Toronto,879,7,Express
+Claude,Still Life,Cubism,Mixed Media,"24""x36""",Yes,New York,161,9,Free Shipping
+Emma,Fantasy,Surrealism,Charcoal,"20""x30""",Yes,Toronto,868,5,Standard
+Ava,Still Life,Modern,Mixed Media,"30""x40""",No,Toronto,290,10,Free Shipping
+Olivia,Portrait,Realism,Watercolor,"30""x40""",No,Los Angeles,813,6,Standard
+Leonardo,Landscape,Modern,Mixed Media,"20""x30""",No,Toronto,719,4,Free Shipping
+Pablo,Still Life,Cubism,Oil,"30""x40""",No,Montreal,704,8,Standard
+Pablo,Fantasy,Modern,Charcoal,"18""x24""",No,Toronto,127,10,Standard
+Ava,Landscape,Abstract Expressionism,Mixed Media,"30""x40""",Yes,New York,857,3,Express
+Vincent,Landscape,Realism,Charcoal,"24""x36""",No,Miami,222,3,Free Shipping
+Vincent,Seascape,Modern,Charcoal,"30""x40""",Yes,Chicago,558,6,Express
+Olivia,Seascape,Abstract Expressionism,Charcoal,"16""x20""",No,Calgary,956,6,Standard
+Pablo,Abstract,Abstract Expressionism,Charcoal,"18""x24""",Yes,New York,727,6,Standard
+Vincent,Landscape,Abstract Expressionism,Mixed Media,"24""x36""",No,Toronto,848,7,Standard
+Emma,Abstract,Abstract Expressionism,Oil,"16""x20""",Yes,New York,696,6,Free Shipping
+Olivia,Wildlife,Surrealism,Mixed Media,"16""x20""",No,Miami,205,3,Free Shipping
+Liam,Wildlife,Surrealism,Acrylic,"16""x20""",Yes,New York,477,10,Standard
+Olivia,Still Life,Abstract Expressionism,Oil,"24""x36""",Yes,Toronto,663,5,Free Shipping
+Frida,Still Life,Cubism,Watercolor,"30""x40""",No,Los Angeles,234,7,Free Shipping
+Pablo,Wildlife,Modern,Oil,"24""x36""",No,Chicago,413,6,Standard
+Emma,Fantasy,Surrealism,Watercolor,"30""x40""",Yes,Chicago,699,4,Standard
+Leonardo,Abstract,Cubism,Mixed Media,"16""x20""",No,Miami,640,3,Express
+Noah,Still Life,Impressionism,Charcoal,"20""x30""",No,Calgary,671,4,Free Shipping
+Vincent,Portrait,Impressionism,Oil,"24""x36""",No,Calgary,245,9,Standard
+Leonardo,Seascape,Surrealism,Watercolor,"20""x30""",Yes,Calgary,272,10,Express
+Vincent,Portrait,Surrealism,Watercolor,"20""x30""",No,Calgary,539,10,Standard
+Claude,Seascape,Realism,Watercolor,"20""x30""",No,Chicago,161,3,Free Shipping
+Frida,Abstract,Modern,Watercolor,"16""x20""",Yes,Chicago,671,6,Standard
+Emma,Portrait,Surrealism,Oil,"30""x40""",No,Toronto,890,5,Standard
+Leonardo,Portrait,Realism,Charcoal,"18""x24""",Yes,Calgary,225,4,Free Shipping
+Ava,Landscape,Surrealism,Watercolor,"30""x40""",Yes,Miami,197,3,Express
+Leonardo,Fantasy,Impressionism,Acrylic,"24""x36""",Yes,Los Angeles,683,3,Free Shipping
+Claude,Wildlife,Cubism,Acrylic,"16""x20""",No,Calgary,161,4,Free Shipping
+Emma,Abstract,Abstract Expressionism,Mixed Media,"30""x40""",Yes,Calgary,707,10,Standard
+Vincent,Seascape,Modern,Charcoal,"30""x40""",Yes,Toronto,640,9,Express
+Claude,Still Life,Modern,Mixed Media,"20""x30""",No,Toronto,456,8,Standard
+Claude,Abstract,Realism,Mixed Media,"20""x30""",Yes,Chicago,719,5,Standard
+Jija,Seascape,Surrealism,Watercolor,"24""x36""",No,Montreal,404,9,Standard
+Jija,Wildlife,Surrealism,Watercolor,"18""x24""",Yes,Montreal,515,7,Express
+Claude,Portrait,Surrealism,Charcoal,"30""x40""",No,Vancouver,516,8,Standard
+Jija,Portrait,Modern,Watercolor,"16""x20""",Yes,Montreal,715,9,Free Shipping
+Vincent,Still Life,Modern,Oil,"30""x40""",No,Toronto,890,7,Standard
+Vincent,Fantasy,Modern,Watercolor,"30""x40""",No,Chicago,272,9,Express
+Emma,Portrait,Modern,Mixed Media,"20""x30""",No,New York,918,10,Express
+Emma,Landscape,Realism,Charcoal,"18""x24""",Yes,Montreal,719,3,Free Shipping
+Liam,Landscape,Surrealism,Acrylic,"24""x36""",No,Calgary,657,8,Standard
+Ava,Abstract,Surrealism,Mixed Media,"18""x24""",Yes,Vancouver,663,7,Express
+Vincent,Fantasy,Realism,Oil,"16""x20""",No,Los Angeles,696,7,Standard
+Vincent,Landscape,Surrealism,Acrylic,"30""x40""",Yes,Los Angeles,384,4,Express
+Jija,Still Life,Realism,Watercolor,"30""x40""",No,Montreal,785,10,Standard
+Emma,Landscape,Modern,Oil,"16""x20""",No,Los Angeles,171,4,Standard
+Pablo,Wildlife,Cubism,Watercolor,"20""x30""",Yes,Calgary,746,3,Standard
+Noah,Still Life,Cubism,Charcoal,"24""x36""",No,Montreal,352,3,Express
+Claude,Landscape,Realism,Acrylic,"30""x40""",Yes,Chicago,680,3,Free Shipping
+Ava,Seascape,Abstract Expressionism,Acrylic,"16""x20""",No,Chicago,848,3,Standard
+Olivia,Fantasy,Surrealism,Acrylic,"24""x36""",No,Calgary,265,9,Free Shipping
+Liam,Wildlife,Impressionism,Charcoal,"18""x24""",No,Chicago,384,7,Standard
+Vincent,Seascape,Impressionism,Charcoal,"16""x20""",Yes,Vancouver,452,6,Free Shipping
+Pablo,Fantasy,Surrealism,Watercolor,"20""x30""",Yes,Calgary,623,6,Express
+Jija,Portrait,Modern,Watercolor,"24""x36""",No,Montreal,890,10,Express
+Frida,Fantasy,Realism,Watercolor,"20""x30""",No,Toronto,794,5,Express
+Pablo,Wildlife,Modern,Oil,"18""x24""",No,Vancouver,868,6,Standard
+Pablo,Fantasy,Impressionism,Mixed Media,"16""x20""",No,Chicago,715,9,Standard
+Jija,Seascape,Impressionism,Watercolor,"30""x40""",No,Montreal,746,7,Standard
+Emma,Seascape,Realism,Oil,"18""x24""",Yes,New York,245,3,Standard
+Emma,Fantasy,Abstract Expressionism,Oil,"20""x30""",No,Toronto,130,5,Express
+Liam,Fantasy,Cubism,Oil,"18""x24""",Yes,Los Angeles,875,3,Free Shipping
+Ava,Landscape,Impressionism,Mixed Media,"24""x36""",Yes,Montreal,558,10,Express
+Leonardo,Landscape,Cubism,Mixed Media,"24""x36""",Yes,New York,794,4,Express
+Olivia,Still Life,Cubism,Mixed Media,"24""x36""",No,Vancouver,965,3,Free Shipping
+Liam,Still Life,Impressionism,Charcoal,"18""x24""",No,Chicago,909,8,Express
+Frida,Wildlife,Surrealism,Charcoal,"24""x36""",No,Montreal,875,4,Express
+Ava,Fantasy,Surrealism,Oil,"30""x40""",No,Los Angeles,528,7,Express
+Noah,Wildlife,Modern,Oil,"30""x40""",No,New York,339,8,Standard
+Emma,Seascape,Surrealism,Acrylic,"18""x24""",Yes,Calgary,868,6,Standard
+Claude,Seascape,Modern,Mixed Media,"16""x20""",No,Chicago,605,9,Express
+Jija,Seascape,Modern,Watercolor,"18""x24""",Yes,Montreal,853,4,Express
+Pablo,Landscape,Surrealism,Watercolor,"30""x40""",No,New York,225,5,Free Shipping
+Frida,Still Life,Surrealism,Watercolor,"20""x30""",No,Vancouver,649,4,Free Shipping
+Jija,Fantasy,Surrealism,Watercolor,"18""x24""",No,Montreal,539,7,Express
+Pablo,Fantasy,Modern,Charcoal,"16""x20""",No,Los Angeles,825,4,Standard
+Noah,Abstract,Realism,Acrylic,"16""x20""",Yes,Miami,516,10,Express
+Olivia,Fantasy,Impressionism,Charcoal,"24""x36""",Yes,Chicago,868,3,Free Shipping
+Liam,Abstract,Cubism,Oil,"24""x36""",Yes,Vancouver,704,5,Free Shipping
+Claude,Seascape,Surrealism,Mixed Media,"30""x40""",No,Chicago,734,9,Free Shipping
+Emma,Abstract,Surrealism,Watercolor,"24""x36""",No,New York,197,4,Express
+Frida,Fantasy,Abstract Expressionism,Acrylic,"24""x36""",Yes,Miami,581,8,Express
+Jija,Landscape,Realism,Watercolor,"30""x40""",No,Montreal,683,10,Standard
+Pablo,Seascape,Cubism,Mixed Media,"24""x36""",Yes,Toronto,450,7,Free Shipping
+Jija,Landscape,Cubism,Watercolor,"20""x30""",Yes,Montreal,663,8,Express
+Claude,Landscape,Cubism,Acrylic,"30""x40""",No,Miami,680,9,Free Shipping
+Emma,Seascape,Abstract Expressionism,Charcoal,"18""x24""",Yes,Vancouver,853,5,Express
+Leonardo,Fantasy,Cubism,Charcoal,"30""x40""",Yes,Chicago,197,8,Standard
+Emma,Fantasy,Cubism,Mixed Media,"24""x36""",Yes,Los Angeles,965,9,Standard
+Claude,Portrait,Cubism,Acrylic,"24""x36""",No,Montreal,868,9,Standard
+Claude,Seascape,Impressionism,Watercolor,"16""x20""",No,Toronto,413,7,Express
+Olivia,Seascape,Impressionism,Oil,"16""x20""",No,Montreal,918,3,Free Shipping
+Frida,Fantasy,Cubism,Charcoal,"16""x20""",No,Miami,671,4,Free Shipping
+Noah,Abstract,Impressionism,Oil,"30""x40""",Yes,Vancouver,272,4,Free Shipping
+Ava,Wildlife,Cubism,Mixed Media,"30""x40""",Yes,New York,404,5,Free Shipping
+Noah,Abstract,Cubism,Charcoal,"24""x36""",No,Chicago,671,4,Express
+Olivia,Wildlife,Modern,Mixed Media,"16""x20""",Yes,Montreal,157,3,Express
+Noah,Landscape,Realism,Watercolor,"30""x40""",Yes,Chicago,707,8,Express
+Olivia,Landscape,Abstract Expressionism,Acrylic,"18""x24""",No,Vancouver,558,7,Standard
+Vincent,Portrait,Realism,Charcoal,"16""x20""",Yes,New York,840,4,Free Shipping
+Leonardo,Abstract,Realism,Watercolor,"18""x24""",No,Chicago,840,3,Free Shipping
+Ava,Wildlife,Cubism,Acrylic,"20""x30""",Yes,Chicago,938,8,Standard
+Olivia,Fantasy,Impressionism,Charcoal,"30""x40""",Yes,Calgary,774,10,Express
+Olivia,Portrait,Abstract Expressionism,Watercolor,"20""x30""",Yes,Montreal,179,9,Express
+Claude,Still Life,Surrealism,Acrylic,"16""x20""",No,New York,221,6,Standard
+Olivia,Landscape,Abstract Expressionism,Charcoal,"24""x36""",No,Toronto,499,4,Free Shipping
+Ava,Fantasy,Cubism,Acrylic,"20""x30""",Yes,New York,294,6,Standard
+Frida,Abstract,Cubism,Oil,"20""x30""",Yes,Vancouver,853,3,Express
+Liam,Seascape,Modern,Oil,"16""x20""",No,Vancouver,516,9,Standard
+Pablo,Seascape,Cubism,Acrylic,"16""x20""",No,Chicago,499,6,Free Shipping
+Emma,Seascape,Realism,Mixed Media,"30""x40""",No,Calgary,719,5,Free Shipping
+Jija,Wildlife,Realism,Watercolor,"30""x40""",Yes,Montreal,404,6,Free Shipping
+Ava,Portrait,Modern,Watercolor,"18""x24""",No,Calgary,649,5,Standard
+Liam,Wildlife,Abstract Expressionism,Charcoal,"18""x24""",Yes,Montreal,272,3,Free Shipping
+Olivia,Still Life,Cubism,Charcoal,"16""x20""",Yes,Miami,272,6,Standard
+Pablo,Landscape,Modern,Charcoal,"16""x20""",No,Calgary,499,4,Express
+Leonardo,Seascape,Surrealism,Oil,"30""x40""",No,Vancouver,956,9,Standard
+Leonardo,Portrait,Modern,Oil,"24""x36""",No,New York,649,9,Express
+Emma,Seascape,Impressionism,Oil,"24""x36""",Yes,Chicago,197,3,Express
+Liam,Seascape,Modern,Oil,"16""x20""",Yes,New York,933,7,Free Shipping
+Noah,Still Life,Surrealism,Oil,"20""x30""",No,Montreal,715,10,Express
+Jija,Landscape,Abstract Expressionism,Watercolor,"24""x36""",No,Montreal,231,7,Standard
+Emma,Portrait,Surrealism,Acrylic,"20""x30""",Yes,New York,782,9,Standard
+Jija,Seascape,Impressionism,Watercolor,"16""x20""",Yes,Montreal,157,6,Express
+Olivia,Portrait,Abstract Expressionism,Mixed Media,"24""x36""",Yes,Vancouver,890,6,Free Shipping
+Emma,Still Life,Abstract Expressionism,Oil,"20""x30""",Yes,Calgary,205,5,Free Shipping
+Jija,Portrait,Abstract Expressionism,Watercolor,"18""x24""",Yes,Montreal,272,4,Free Shipping
+Vincent,Still Life,Surrealism,Charcoal,"18""x24""",No,Chicago,891,6,Express
+Pablo,Portrait,Cubism,Oil,"24""x36""",No,Miami,508,8,Free Shipping
+Frida,Abstract,Surrealism,Mixed Media,"20""x30""",No,New York,890,4,Express
+Leonardo,Abstract,Modern,Watercolor,"16""x20""",Yes,Miami,715,7,Free Shipping
+Frida,Abstract,Abstract Expressionism,Oil,"30""x40""",No,Montreal,704,5,Free Shipping
+Liam,Seascape,Cubism,Mixed Media,"24""x36""",No,New York,918,6,Standard
+Ava,Landscape,Realism,Mixed Media,"24""x36""",No,Chicago,396,9,Express
+Emma,Still Life,Abstract Expressionism,Acrylic,"20""x30""",Yes,New York,197,3,Express
+Frida,Abstract,Impressionism,Acrylic,"24""x36""",Yes,Vancouver,890,9,Standard
+Pablo,Seascape,Impressionism,Watercolor,"20""x30""",No,New York,857,9,Free Shipping
+Ava,Abstract,Realism,Mixed Media,"16""x20""",Yes,Montreal,149,10,Express
+Vincent,Still Life,Realism,Watercolor,"16""x20""",No,Calgary,825,7,Express
+Noah,Seascape,Realism,Oil,"30""x40""",No,Vancouver,731,6,Free Shipping
+Olivia,Portrait,Surrealism,Charcoal,"16""x20""",Yes,Vancouver,404,4,Free Shipping
+Frida,Abstract,Cubism,Watercolor,"16""x20""",Yes,Calgary,396,8,Express
+Liam,Fantasy,Modern,Oil,"18""x24""",No,Montreal,913,3,Express
+Frida,Landscape,Modern,Watercolor,"30""x40""",Yes,Miami,245,5,Express
+Frida,Still Life,Cubism,Acrylic,"24""x36""",No,Calgary,644,6,Standard
+Leonardo,Still Life,Modern,Charcoal,"18""x24""",Yes,New York,704,5,Free Shipping
+Noah,Portrait,Realism,Charcoal,"18""x24""",Yes,Toronto,938,3,Free Shipping
+Jija,Abstract,Surrealism,Watercolor,"30""x40""",No,Montreal,576,9,Express
+Emma,Still Life,Surrealism,Mixed Media,"20""x30""",No,Los Angeles,308,4,Express
+Ava,Portrait,Realism,Mixed Media,"16""x20""",No,Calgary,704,3,Express
+Claude,Still Life,Cubism,Watercolor,"20""x30""",Yes,New York,352,9,Standard
+Claude,Seascape,Surrealism,Watercolor,"30""x40""",No,Montreal,938,7,Standard
+Liam,Still Life,Surrealism,Charcoal,"18""x24""",Yes,Los Angeles,794,6,Free Shipping
+Noah,Portrait,Surrealism,Watercolor,"18""x24""",No,New York,245,7,Standard
+Frida,Wildlife,Abstract Expressionism,Charcoal,"20""x30""",Yes,Los Angeles,623,6,Express
+Claude,Wildlife,Surrealism,Charcoal,"16""x20""",No,Calgary,640,7,Standard
+Liam,Landscape,Cubism,Acrylic,"30""x40""",No,Chicago,640,7,Express
+Olivia,Still Life,Abstract Expressionism,Watercolor,"24""x36""",Yes,Chicago,848,8,Standard
+Liam,Fantasy,Realism,Charcoal,"16""x20""",Yes,Vancouver,581,3,Free Shipping
+Emma,Landscape,Abstract Expressionism,Oil,"30""x40""",No,Calgary,683,5,Express
+Pablo,Fantasy,Realism,Charcoal,"20""x30""",No,Miami,683,7,Standard
+Vincent,Portrait,Cubism,Watercolor,"20""x30""",Yes,New York,657,3,Free Shipping
+Vincent,Landscape,Impressionism,Oil,"20""x30""",No,Miami,857,4,Express
+Pablo,Portrait,Surrealism,Watercolor,"30""x40""",Yes,Montreal,704,8,Standard
+Ava,Wildlife,Abstract Expressionism,Oil,"30""x40""",No,New York,640,9,Express
+Liam,Abstract,Surrealism,Mixed Media,"24""x36""",No,Montreal,505,6,Standard
+Liam,Fantasy,Surrealism,Acrylic,"20""x30""",No,Montreal,127,3,Standard
+Olivia,Landscape,Modern,Mixed Media,"20""x30""",Yes,Los Angeles,891,6,Free Shipping
+Liam,Still Life,Cubism,Acrylic,"24""x36""",No,Vancouver,699,9,Standard
+Frida,Portrait,Modern,Charcoal,"20""x30""",No,Los Angeles,245,9,Express
+Ava,Seascape,Realism,Mixed Media,"30""x40""",No,Miami,469,4,Free Shipping
+Vincent,Landscape,Surrealism,Charcoal,"24""x36""",No,Calgary,231,10,Free Shipping
+Olivia,Seascape,Impressionism,Mixed Media,"24""x36""",No,Toronto,558,7,Standard
+Ava,Portrait,Abstract Expressionism,Acrylic,"16""x20""",Yes,Miami,384,3,Express
+Pablo,Seascape,Modern,Charcoal,"16""x20""",Yes,Toronto,649,6,Free Shipping
+Noah,Still Life,Abstract Expressionism,Mixed Media,"18""x24""",Yes,Montreal,299,4,Express
+Emma,Landscape,Surrealism,Charcoal,"24""x36""",No,Calgary,225,5,Standard
+Jija,Fantasy,Abstract Expressionism,Watercolor,"24""x36""",No,Montreal,469,3,Standard
+Pablo,Seascape,Surrealism,Oil,"18""x24""",No,Toronto,127,10,Free Shipping
+Vincent,Landscape,Modern,Watercolor,"30""x40""",Yes,Miami,848,7,Free Shipping
+Leonardo,Abstract,Realism,Watercolor,"30""x40""",No,Los Angeles,413,3,Express
+Olivia,Wildlife,Abstract Expressionism,Mixed Media,"20""x30""",No,Vancouver,707,5,Standard
+Noah,Portrait,Abstract Expressionism,Watercolor,"20""x30""",No,Vancouver,290,6,Free Shipping
+Vincent,Abstract,Modern,Watercolor,"24""x36""",No,Toronto,649,3,Express
+Olivia,Portrait,Surrealism,Oil,"20""x30""",Yes,Los Angeles,348,7,Standard
+Noah,Abstract,Impressionism,Mixed Media,"20""x30""",No,Calgary,715,4,Express
+Jija,Seascape,Impressionism,Watercolor,"20""x30""",Yes,Montreal,707,8,Free Shipping
+Olivia,Portrait,Cubism,Acrylic,"18""x24""",No,Los Angeles,785,8,Express
+Ava,Portrait,Surrealism,Oil,"20""x30""",No,Calgary,516,3,Standard
+Emma,Seascape,Realism,Charcoal,"30""x40""",No,Vancouver,657,8,Express
+Jija,Abstract,Surrealism,Watercolor,"24""x36""",No,Montreal,794,10,Free Shipping
+Emma,Seascape,Modern,Watercolor,"30""x40""",Yes,Los Angeles,149,6,Standard
+Liam,Portrait,Surrealism,Mixed Media,"20""x30""",No,Vancouver,854,3,Express
+Leonardo,Abstract,Surrealism,Oil,"20""x30""",No,New York,875,8,Standard
+Vincent,Abstract,Modern,Oil,"18""x24""",Yes,Vancouver,459,4,Free Shipping
+Pablo,Landscape,Abstract Expressionism,Oil,"30""x40""",No,New York,657,8,Free Shipping
+Jija,Seascape,Realism,Watercolor,"24""x36""",Yes,Montreal,782,8,Free Shipping
+Noah,Wildlife,Impressionism,Watercolor,"30""x40""",No,Montreal,816,3,Express
+Emma,Fantasy,Surrealism,Watercolor,"20""x30""",No,Calgary,294,3,Express
+Jija,Seascape,Realism,Watercolor,"20""x30""",Yes,Montreal,746,9,Free Shipping
+Olivia,Abstract,Surrealism,Acrylic,"20""x30""",No,New York,231,7,Free Shipping
+Noah,Abstract,Abstract Expressionism,Oil,"30""x40""",Yes,Chicago,909,4,Free Shipping
+Jija,Wildlife,Cubism,Watercolor,"24""x36""",Yes,Montreal,640,7,Standard
+Emma,Seascape,Surrealism,Oil,"20""x30""",No,Los Angeles,746,4,Express
+Ava,Still Life,Realism,Oil,"24""x36""",Yes,Vancouver,348,10,Standard
+Claude,Still Life,Modern,Charcoal,"24""x36""",No,Calgary,875,6,Standard
+Jija,Still Life,Surrealism,Watercolor,"24""x36""",No,Montreal,640,10,Express
+Jija,Seascape,Realism,Watercolor,"24""x36""",No,Montreal,452,4,Standard
+Liam,Fantasy,Modern,Mixed Media,"30""x40""",Yes,Vancouver,157,8,Free Shipping
+Noah,Portrait,Realism,Mixed Media,"30""x40""",Yes,New York,205,10,Free Shipping
+Olivia,Fantasy,Realism,Oil,"16""x20""",Yes,New York,848,7,Express
+Pablo,Fantasy,Cubism,Charcoal,"16""x20""",No,Miami,868,6,Express
+Vincent,Wildlife,Realism,Mixed Media,"24""x36""",No,Calgary,696,7,Express
+Frida,Wildlife,Abstract Expressionism,Mixed Media,"20""x30""",No,Calgary,657,8,Express
+Vincent,Seascape,Modern,Mixed Media,"18""x24""",Yes,Miami,231,4,Standard
+Olivia,Wildlife,Realism,Acrylic,"24""x36""",Yes,Toronto,683,3,Express
+Olivia,Fantasy,Cubism,Watercolor,"30""x40""",No,New York,505,8,Express
+Frida,Abstract,Cubism,Watercolor,"24""x36""",Yes,Miami,179,8,Express
+Liam,Seascape,Abstract Expressionism,Mixed Media,"24""x36""",No,Toronto,794,8,Standard
+Pablo,Still Life,Cubism,Charcoal,"20""x30""",Yes,Montreal,459,6,Express
+Vincent,Seascape,Impressionism,Acrylic,"24""x36""",Yes,Montreal,344,3,Standard
+Pablo,Landscape,Cubism,Oil,"18""x24""",Yes,Toronto,339,4,Express
+Vincent,Landscape,Cubism,Mixed Media,"30""x40""",No,Vancouver,469,4,Express
+Olivia,Landscape,Abstract Expressionism,Acrylic,"18""x24""",Yes,Vancouver,734,10,Standard
+Olivia,Wildlife,Abstract Expressionism,Charcoal,"20""x30""",No,Los Angeles,179,6,Free Shipping
+Olivia,Fantasy,Modern,Watercolor,"16""x20""",No,Toronto,231,9,Express
+Jija,Fantasy,Surrealism,Watercolor,"20""x30""",No,Montreal,396,6,Standard
+Ava,Still Life,Abstract Expressionism,Oil,"18""x24""",Yes,Calgary,384,5,Free Shipping
+Leonardo,Wildlife,Realism,Charcoal,"30""x40""",Yes,Montreal,339,7,Standard
+Leonardo,Fantasy,Abstract Expressionism,Oil,"16""x20""",No,Chicago,452,3,Express
+Olivia,Seascape,Cubism,Acrylic,"24""x36""",No,Montreal,857,7,Free Shipping
+Liam,Seascape,Cubism,Acrylic,"16""x20""",No,Chicago,348,7,Standard
+Liam,Landscape,Realism,Oil,"30""x40""",Yes,Montreal,890,10,Free Shipping
+Noah,Seascape,Impressionism,Watercolor,"30""x40""",Yes,Calgary,469,6,Standard
+Jija,Portrait,Cubism,Watercolor,"30""x40""",Yes,Montreal,528,7,Standard
+Claude,Seascape,Realism,Charcoal,"20""x30""",No,Montreal,657,6,Express
+Leonardo,Abstract,Surrealism,Oil,"24""x36""",Yes,Calgary,130,7,Standard
+Claude,Fantasy,Surrealism,Oil,"24""x36""",Yes,Montreal,368,10,Free Shipping
+Jija,Portrait,Modern,Watercolor,"18""x24""",Yes,Montreal,413,7,Standard
+Noah,Wildlife,Impressionism,Mixed Media,"20""x30""",No,Los Angeles,890,6,Free Shipping
+Frida,Portrait,Abstract Expressionism,Acrylic,"16""x20""",Yes,Miami,149,5,Express
+Leonardo,Landscape,Cubism,Charcoal,"16""x20""",Yes,Los Angeles,404,10,Standard
+Olivia,Fantasy,Impressionism,Charcoal,"18""x24""",No,Calgary,149,3,Standard
+Emma,Landscape,Realism,Acrylic,"18""x24""",No,Chicago,704,7,Standard
+Vincent,Fantasy,Realism,Acrylic,"18""x24""",Yes,Montreal,339,9,Express
+Pablo,Landscape,Impressionism,Oil,"24""x36""",Yes,Chicago,623,10,Express
+Pablo,Landscape,Cubism,Watercolor,"18""x24""",No,Los Angeles,891,9,Standard
+Ava,Wildlife,Modern,Watercolor,"30""x40""",Yes,Calgary,683,5,Free Shipping
+Vincent,Seascape,Realism,Charcoal,"24""x36""",Yes,Calgary,918,5,Express
+Ava,Seascape,Impressionism,Oil,"20""x30""",No,Vancouver,715,7,Express
+Vincent,Landscape,Modern,Oil,"24""x36""",No,Los Angeles,623,4,Express
+Emma,Fantasy,Realism,Mixed Media,"20""x30""",No,Calgary,179,3,Standard
+Leonardo,Abstract,Abstract Expressionism,Watercolor,"16""x20""",Yes,New York,581,4,Express
+Vincent,Seascape,Cubism,Mixed Media,"16""x20""",Yes,New York,212,6,Express
+Frida,Seascape,Surrealism,Charcoal,"24""x36""",No,Calgary,231,10,Free Shipping
+Leonardo,Abstract,Abstract Expressionism,Mixed Media,"24""x36""",No,Vancouver,459,10,Express
+Leonardo,Seascape,Surrealism,Acrylic,"24""x36""",Yes,Montreal,197,3,Free Shipping
+Jija,Wildlife,Impressionism,Watercolor,"16""x20""",Yes,Montreal,640,6,Standard
+Claude,Still Life,Cubism,Watercolor,"18""x24""",No,Vancouver,704,7,Express
+Ava,Abstract,Modern,Oil,"18""x24""",No,Los Angeles,868,7,Express
+Emma,Wildlife,Modern,Acrylic,"30""x40""",No,Montreal,348,4,Express
+Ava,Fantasy,Impressionism,Watercolor,"20""x30""",No,Chicago,452,8,Free Shipping
+Vincent,Seascape,Impressionism,Oil,"24""x36""",Yes,Toronto,715,4,Standard
+Claude,Still Life,Modern,Charcoal,"16""x20""",Yes,Los Angeles,477,10,Standard
+Claude,Still Life,Cubism,Watercolor,"30""x40""",No,Los Angeles,149,10,Free Shipping
+Leonardo,Seascape,Cubism,Acrylic,"30""x40""",No,Calgary,649,6,Standard
+Liam,Wildlife,Abstract Expressionism,Watercolor,"24""x36""",Yes,Chicago,197,4,Free Shipping
+Emma,Wildlife,Cubism,Charcoal,"18""x24""",Yes,Vancouver,875,9,Standard
+Frida,Wildlife,Cubism,Charcoal,"30""x40""",No,Chicago,975,4,Express
+Pablo,Fantasy,Surrealism,Watercolor,"18""x24""",No,New York,290,4,Express
+Jija,Portrait,Surrealism,Watercolor,"18""x24""",No,Montreal,272,3,Standard
+Pablo,Fantasy,Cubism,Watercolor,"24""x36""",No,Miami,225,5,Express
+Claude,Still Life,Realism,Charcoal,"20""x30""",No,Los Angeles,938,4,Express
+Liam,Landscape,Modern,Oil,"16""x20""",No,Calgary,644,6,Standard
+Ava,Seascape,Modern,Watercolor,"30""x40""",Yes,Chicago,334,7,Express
+Jija,Portrait,Surrealism,Watercolor,"30""x40""",No,Montreal,623,3,Free Shipping
+Liam,Abstract,Impressionism,Watercolor,"24""x36""",Yes,Calgary,222,5,Standard
+Liam,Still Life,Realism,Oil,"16""x20""",No,Montreal,308,4,Standard
+Noah,Landscape,Abstract Expressionism,Oil,"20""x30""",Yes,Los Angeles,299,3,Standard
+Liam,Seascape,Abstract Expressionism,Mixed Media,"18""x24""",No,Toronto,290,4,Standard
+Ava,Landscape,Modern,Acrylic,"16""x20""",Yes,Miami,272,6,Standard
+Emma,Wildlife,Impressionism,Charcoal,"18""x24""",Yes,Vancouver,891,7,Express
+Leonardo,Seascape,Realism,Mixed Media,"20""x30""",No,Toronto,368,10,Standard
+Jija,Seascape,Surrealism,Watercolor,"16""x20""",Yes,Montreal,161,6,Free Shipping
+Vincent,Wildlife,Realism,Acrylic,"24""x36""",Yes,Los Angeles,456,7,Express
+Claude,Portrait,Modern,Acrylic,"24""x36""",Yes,Los Angeles,875,3,Free Shipping
+Vincent,Portrait,Modern,Mixed Media,"16""x20""",Yes,Los Angeles,704,5,Express
+Liam,Portrait,Abstract Expressionism,Oil,"20""x30""",No,Montreal,452,3,Express
+Emma,Seascape,Impressionism,Oil,"18""x24""",Yes,Montreal,505,7,Express
+Leonardo,Portrait,Surrealism,Watercolor,"18""x24""",Yes,New York,299,6,Free Shipping
+Liam,Landscape,Surrealism,Watercolor,"24""x36""",Yes,Chicago,649,9,Standard
+Vincent,Landscape,Realism,Mixed Media,"20""x30""",Yes,Los Angeles,469,10,Free Shipping
+Jija,Landscape,Cubism,Watercolor,"24""x36""",Yes,Montreal,771,6,Standard
+Pablo,Wildlife,Modern,Acrylic,"30""x40""",No,Toronto,339,3,Free Shipping
+Claude,Abstract,Surrealism,Oil,"30""x40""",Yes,Chicago,515,9,Standard
+Claude,Portrait,Surrealism,Oil,"16""x20""",Yes,Miami,539,10,Standard
+Emma,Wildlife,Realism,Mixed Media,"18""x24""",No,Toronto,197,6,Free Shipping
+Jija,Still Life,Cubism,Watercolor,"30""x40""",No,Montreal,956,6,Express
+Ava,Portrait,Surrealism,Charcoal,"20""x30""",No,Toronto,715,9,Standard
+Ava,Abstract,Abstract Expressionism,Mixed Media,"24""x36""",No,Montreal,245,3,Express
+Frida,Fantasy,Abstract Expressionism,Charcoal,"30""x40""",Yes,Toronto,907,10,Express
+Vincent,Landscape,Realism,Acrylic,"16""x20""",Yes,Miami,234,9,Express
+Olivia,Landscape,Cubism,Charcoal,"30""x40""",Yes,Chicago,221,4,Free Shipping
+Liam,Wildlife,Surrealism,Mixed Media,"16""x20""",No,New York,840,3,Free Shipping
+Liam,Wildlife,Surrealism,Charcoal,"16""x20""",No,Vancouver,785,10,Free Shipping
+Olivia,Abstract,Impressionism,Oil,"30""x40""",No,New York,456,7,Standard
+Liam,Wildlife,Surrealism,Acrylic,"20""x30""",Yes,Chicago,272,7,Standard
+Emma,Landscape,Surrealism,Watercolor,"18""x24""",No,Chicago,785,4,Express
+Pablo,Landscape,Realism,Watercolor,"18""x24""",No,Los Angeles,771,7,Free Shipping
+Noah,Landscape,Surrealism,Acrylic,"20""x30""",Yes,Vancouver,499,10,Free Shipping
+Liam,Landscape,Abstract Expressionism,Oil,"16""x20""",No,Calgary,975,5,Free Shipping
+Olivia,Seascape,Realism,Oil,"20""x30""",No,Montreal,719,6,Express
+Frida,Landscape,Impressionism,Mixed Media,"18""x24""",Yes,Miami,171,7,Standard
+Emma,Fantasy,Surrealism,Oil,"16""x20""",Yes,Calgary,663,10,Standard
+Pablo,Wildlife,Surrealism,Acrylic,"18""x24""",No,Toronto,339,3,Free Shipping
+Pablo,Abstract,Realism,Mixed Media,"16""x20""",Yes,Los Angeles,290,9,Express
+Pablo,Still Life,Abstract Expressionism,Oil,"20""x30""",Yes,Montreal,212,3,Express
+Olivia,Landscape,Cubism,Oil,"24""x36""",No,Chicago,396,4,Standard
+Emma,Landscape,Cubism,Mixed Media,"30""x40""",Yes,Los Angeles,179,10,Standard
+Jija,Portrait,Impressionism,Watercolor,"24""x36""",Yes,Montreal,245,4,Free Shipping
+Frida,Landscape,Surrealism,Charcoal,"30""x40""",No,Calgary,933,7,Free Shipping
+Olivia,Still Life,Impressionism,Oil,"24""x36""",No,Los Angeles,581,6,Standard
+Claude,Abstract,Modern,Mixed Media,"20""x30""",Yes,New York,857,7,Express
+Ava,Still Life,Abstract Expressionism,Charcoal,"16""x20""",Yes,Los Angeles,956,9,Express
+Liam,Seascape,Realism,Acrylic,"24""x36""",Yes,Chicago,774,5,Standard
+Olivia,Still Life,Realism,Mixed Media,"18""x24""",No,Los Angeles,294,6,Standard
+Jija,Portrait,Abstract Expressionism,Watercolor,"30""x40""",Yes,Montreal,890,5,Express
+Ava,Seascape,Impressionism,Charcoal,"30""x40""",Yes,Los Angeles,413,6,Free Shipping
+Noah,Portrait,Impressionism,Mixed Media,"20""x30""",No,Vancouver,854,10,Standard
+Leonardo,Landscape,Realism,Acrylic,"30""x40""",No,Miami,680,7,Standard
+Leonardo,Landscape,Surrealism,Mixed Media,"20""x30""",No,Vancouver,924,5,Express
+Frida,Still Life,Surrealism,Acrylic,"20""x30""",No,Toronto,404,8,Free Shipping
+Liam,Fantasy,Cubism,Acrylic,"20""x30""",Yes,Montreal,727,8,Free Shipping
+Noah,Landscape,Modern,Acrylic,"20""x30""",No,Montreal,396,7,Standard
+Leonardo,Seascape,Surrealism,Oil,"16""x20""",Yes,Calgary,854,9,Standard
+Pablo,Wildlife,Surrealism,Acrylic,"18""x24""",Yes,Toronto,516,5,Standard
+Ava,Fantasy,Impressionism,Watercolor,"20""x30""",Yes,Los Angeles,813,8,Standard
+Vincent,Still Life,Surrealism,Mixed Media,"16""x20""",Yes,Toronto,499,7,Standard
+Emma,Wildlife,Modern,Oil,"20""x30""",No,Montreal,644,6,Standard
+Pablo,Fantasy,Realism,Charcoal,"20""x30""",Yes,Montreal,868,3,Express
+Noah,Portrait,Realism,Oil,"16""x20""",Yes,Calgary,212,10,Standard
+Claude,Still Life,Realism,Mixed Media,"20""x30""",Yes,Montreal,149,6,Standard
+Frida,Seascape,Impressionism,Mixed Media,"20""x30""",No,Miami,396,9,Standard
+Emma,Portrait,Surrealism,Oil,"18""x24""",No,New York,715,7,Standard
+Pablo,Still Life,Abstract Expressionism,Oil,"18""x24""",No,Miami,245,10,Express
+Jija,Fantasy,Abstract Expressionism,Watercolor,"24""x36""",Yes,Montreal,731,9,Express
+Pablo,Fantasy,Abstract Expressionism,Watercolor,"30""x40""",No,New York,663,6,Standard
+Noah,Portrait,Cubism,Oil,"16""x20""",Yes,Miami,663,5,Express
+Frida,Fantasy,Impressionism,Acrylic,"24""x36""",Yes,Toronto,157,3,Free Shipping
+Vincent,Seascape,Surrealism,Charcoal,"20""x30""",No,Los Angeles,707,6,Standard
+Jija,Wildlife,Cubism,Watercolor,"16""x20""",Yes,Montreal,731,4,Express
+Olivia,Still Life,Surrealism,Oil,"16""x20""",No,Toronto,813,8,Express
+Ava,Abstract,Cubism,Charcoal,"18""x24""",No,Toronto,171,9,Standard
+Claude,Fantasy,Impressionism,Oil,"18""x24""",Yes,New York,528,8,Free Shipping
+Jija,Seascape,Abstract Expressionism,Watercolor,"16""x20""",Yes,Montreal,918,9,Express
+Claude,Fantasy,Surrealism,Oil,"30""x40""",Yes,Los Angeles,933,10,Express
+Ava,Wildlife,Modern,Watercolor,"16""x20""",Yes,Montreal,890,4,Express
+Leonardo,Wildlife,Impressionism,Mixed Media,"24""x36""",Yes,Montreal,857,8,Express
+Liam,Wildlife,Cubism,Acrylic,"30""x40""",Yes,Chicago,299,3,Free Shipping
+Frida,Abstract,Modern,Mixed Media,"30""x40""",No,Miami,890,4,Express
+Jija,Seascape,Abstract Expressionism,Watercolor,"24""x36""",No,Montreal,840,8,Express
+Emma,Abstract,Abstract Expressionism,Mixed Media,"18""x24""",No,Chicago,943,3,Express
+Vincent,Abstract,Surrealism,Oil,"16""x20""",No,Miami,290,9,Express
+Leonardo,Portrait,Surrealism,Acrylic,"18""x24""",Yes,Chicago,933,10,Standard
+Jija,Abstract,Impressionism,Watercolor,"20""x30""",Yes,Montreal,875,7,Free Shipping
+Noah,Landscape,Cubism,Oil,"30""x40""",No,Los Angeles,197,4,Express
+Olivia,Wildlife,Realism,Acrylic,"20""x30""",No,Toronto,975,8,Free Shipping
+Ava,Fantasy,Surrealism,Watercolor,"30""x40""",Yes,Chicago,975,8,Free Shipping
+Frida,Wildlife,Abstract Expressionism,Oil,"16""x20""",Yes,Vancouver,813,7,Free Shipping
+Jija,Landscape,Surrealism,Watercolor,"20""x30""",Yes,Montreal,459,7,Standard
+Ava,Landscape,Modern,Mixed Media,"30""x40""",No,Calgary,875,6,Standard
+Frida,Wildlife,Surrealism,Acrylic,"30""x40""",No,Toronto,605,6,Standard
+Noah,Portrait,Modern,Watercolor,"20""x30""",Yes,Toronto,696,8,Express
+Claude,Portrait,Surrealism,Oil,"24""x36""",Yes,Toronto,272,4,Express
+Olivia,Abstract,Realism,Acrylic,"16""x20""",Yes,New York,924,7,Free Shipping
+Leonardo,Abstract,Modern,Acrylic,"30""x40""",No,Toronto,956,4,Express
+Vincent,Portrait,Realism,Mixed Media,"20""x30""",Yes,Chicago,907,7,Standard
+Olivia,Fantasy,Cubism,Oil,"24""x36""",No,New York,576,9,Express
+Pablo,Wildlife,Abstract Expressionism,Charcoal,"18""x24""",No,Chicago,515,4,Free Shipping
+Liam,Portrait,Impressionism,Acrylic,"18""x24""",No,Miami,368,10,Free Shipping
+Leonardo,Abstract,Modern,Oil,"30""x40""",No,New York,384,9,Free Shipping
+Liam,Abstract,Cubism,Mixed Media,"18""x24""",Yes,Los Angeles,794,5,Standard
+Leonardo,Seascape,Abstract Expressionism,Charcoal,"18""x24""",No,Chicago,396,7,Express
+Olivia,Still Life,Surrealism,Oil,"18""x24""",No,Los Angeles,234,3,Express
+Frida,Seascape,Abstract Expressionism,Watercolor,"16""x20""",No,Toronto,731,3,Free Shipping
+Frida,Abstract,Modern,Watercolor,"24""x36""",Yes,Chicago,907,10,Standard
+Emma,Still Life,Impressionism,Watercolor,"16""x20""",Yes,Toronto,854,7,Standard
+Jija,Fantasy,Abstract Expressionism,Watercolor,"24""x36""",No,Montreal,539,9,Free Shipping
+Emma,Landscape,Realism,Charcoal,"18""x24""",No,Miami,683,4,Standard
+Olivia,Landscape,Cubism,Watercolor,"24""x36""",Yes,New York,825,8,Free Shipping
+Vincent,Abstract,Surrealism,Watercolor,"16""x20""",Yes,Miami,734,7,Standard
+Leonardo,Portrait,Abstract Expressionism,Charcoal,"16""x20""",Yes,Chicago,727,7,Standard
+Leonardo,Abstract,Modern,Mixed Media,"16""x20""",Yes,Los Angeles,891,8,Express
+Claude,Fantasy,Cubism,Oil,"16""x20""",Yes,Chicago,499,8,Express
+Liam,Abstract,Cubism,Mixed Media,"24""x36""",Yes,Montreal,890,3,Express
+Olivia,Seascape,Modern,Mixed Media,"24""x36""",Yes,Toronto,649,9,Express
+Liam,Landscape,Cubism,Charcoal,"16""x20""",Yes,New York,245,4,Free Shipping
+Olivia,Fantasy,Abstract Expressionism,Mixed Media,"16""x20""",Yes,Chicago,516,3,Standard
+Leonardo,Still Life,Cubism,Watercolor,"20""x30""",No,Toronto,528,5,Free Shipping
+Olivia,Wildlife,Abstract Expressionism,Mixed Media,"20""x30""",No,Toronto,469,4,Express
+Pablo,Landscape,Abstract Expressionism,Mixed Media,"16""x20""",No,Calgary,649,3,Free Shipping
+Emma,Landscape,Abstract Expressionism,Acrylic,"30""x40""",No,Montreal,339,4,Standard
+Olivia,Abstract,Abstract Expressionism,Charcoal,"30""x40""",Yes,Los Angeles,197,4,Free Shipping
+Pablo,Wildlife,Cubism,Mixed Media,"20""x30""",Yes,Miami,854,10,Standard
+Pablo,Still Life,Impressionism,Oil,"18""x24""",No,Chicago,913,9,Standard
+Jija,Seascape,Abstract Expressionism,Watercolor,"16""x20""",Yes,Montreal,840,3,Standard
+Frida,Portrait,Modern,Acrylic,"18""x24""",Yes,Montreal,179,10,Standard
+Vincent,Wildlife,Cubism,Oil,"24""x36""",No,Chicago,404,9,Express
+Pablo,Seascape,Realism,Oil,"30""x40""",No,Calgary,965,9,Free Shipping
+Leonardo,Still Life,Cubism,Mixed Media,"18""x24""",Yes,Miami,854,10,Free Shipping
+Olivia,Still Life,Realism,Mixed Media,"16""x20""",Yes,Chicago,450,10,Free Shipping
+Vincent,Abstract,Realism,Mixed Media,"16""x20""",Yes,Calgary,657,3,Express
+Liam,Fantasy,Surrealism,Mixed Media,"16""x20""",No,Vancouver,212,5,Standard
+Emma,Seascape,Cubism,Watercolor,"20""x30""",Yes,Los Angeles,245,7,Standard
+Pablo,Portrait,Surrealism,Charcoal,"30""x40""",Yes,Montreal,663,9,Express
+Claude,Still Life,Impressionism,Oil,"16""x20""",Yes,New York,558,9,Express
+Pablo,Fantasy,Abstract Expressionism,Charcoal,"24""x36""",No,Toronto,605,5,Free Shipping
+Vincent,Wildlife,Impressionism,Acrylic,"20""x30""",Yes,New York,130,8,Standard
+Liam,Portrait,Impressionism,Acrylic,"30""x40""",Yes,Vancouver,149,7,Express
+Liam,Fantasy,Modern,Mixed Media,"30""x40""",No,Montreal,933,3,Express
+Frida,Seascape,Surrealism,Oil,"18""x24""",No,Toronto,558,9,Free Shipping
+Ava,Portrait,Surrealism,Acrylic,"30""x40""",Yes,Calgary,576,3,Express
+Pablo,Still Life,Cubism,Oil,"16""x20""",No,Chicago,657,5,Free Shipping
+Vincent,Landscape,Realism,Charcoal,"18""x24""",No,New York,854,10,Free Shipping
+Liam,Wildlife,Impressionism,Watercolor,"24""x36""",No,Miami,794,6,Free Shipping
+Claude,Wildlife,Impressionism,Acrylic,"30""x40""",Yes,Chicago,707,7,Express
+Ava,Fantasy,Modern,Mixed Media,"16""x20""",Yes,Vancouver,299,6,Express
+Emma,Seascape,Abstract Expressionism,Charcoal,"24""x36""",Yes,Calgary,221,7,Express
+Claude,Abstract,Surrealism,Mixed Media,"16""x20""",Yes,Los Angeles,657,6,Free Shipping
+Jija,Abstract,Modern,Watercolor,"30""x40""",No,Montreal,344,4,Express
+Ava,Portrait,Cubism,Watercolor,"30""x40""",Yes,Los Angeles,868,10,Express
+Ava,Wildlife,Abstract Expressionism,Oil,"24""x36""",Yes,Miami,943,7,Express
+Claude,Still Life,Modern,Oil,"24""x36""",Yes,Miami,696,3,Standard
+Noah,Portrait,Modern,Watercolor,"20""x30""",No,Los Angeles,221,10,Free Shipping
+Leonardo,Wildlife,Impressionism,Watercolor,"30""x40""",Yes,Montreal,344,3,Express
+Frida,Fantasy,Surrealism,Oil,"16""x20""",No,Toronto,368,4,Express
+Jija,Landscape,Abstract Expressionism,Watercolor,"30""x40""",Yes,Montreal,581,8,Free Shipping
+Ava,Portrait,Impressionism,Watercolor,"16""x20""",Yes,New York,734,3,Free Shipping
+Jija,Abstract,Realism,Watercolor,"30""x40""",Yes,Montreal,528,7,Free Shipping
+Pablo,Wildlife,Impressionism,Acrylic,"18""x24""",No,New York,130,4,Express
+Pablo,Landscape,Surrealism,Mixed Media,"16""x20""",No,Vancouver,205,7,Express
+Olivia,Still Life,Realism,Watercolor,"20""x30""",No,Chicago,605,4,Standard
+Ava,Fantasy,Impressionism,Acrylic,"16""x20""",Yes,New York,265,4,Free Shipping
+Jija,Landscape,Impressionism,Watercolor,"24""x36""",No,Montreal,290,9,Standard
+Leonardo,Portrait,Abstract Expressionism,Oil,"18""x24""",No,Montreal,719,10,Express
+Leonardo,Fantasy,Modern,Mixed Media,"18""x24""",Yes,Calgary,924,5,Free Shipping
+Jija,Seascape,Surrealism,Watercolor,"30""x40""",No,Montreal,924,10,Standard
+Noah,Still Life,Modern,Watercolor,"20""x30""",Yes,Calgary,891,3,Free Shipping
+Claude,Portrait,Cubism,Oil,"30""x40""",Yes,Calgary,774,10,Standard
+Noah,Fantasy,Modern,Oil,"24""x36""",Yes,Vancouver,924,6,Free Shipping
+Frida,Seascape,Realism,Charcoal,"16""x20""",No,Vancouver,127,4,Free Shipping
+Noah,Still Life,Cubism,Charcoal,"24""x36""",No,Chicago,663,4,Free Shipping
+Jija,Wildlife,Realism,Watercolor,"24""x36""",No,Montreal,813,3,Free Shipping
+Olivia,Wildlife,Cubism,Acrylic,"24""x36""",No,Calgary,875,4,Standard
+Vincent,Portrait,Abstract Expressionism,Mixed Media,"30""x40""",No,Vancouver,127,5,Standard
+Jija,Abstract,Realism,Watercolor,"20""x30""",No,Montreal,299,4,Free Shipping
+Olivia,Still Life,Abstract Expressionism,Watercolor,"20""x30""",Yes,Vancouver,707,4,Standard
+Leonardo,Wildlife,Abstract Expressionism,Oil,"20""x30""",Yes,Calgary,785,4,Free Shipping
+Claude,Fantasy,Surrealism,Mixed Media,"20""x30""",No,Los Angeles,265,4,Free Shipping
+Frida,Portrait,Modern,Acrylic,"30""x40""",Yes,Chicago,734,3,Standard
+Ava,Portrait,Cubism,Oil,"20""x30""",Yes,New York,965,9,Express
+Claude,Landscape,Surrealism,Acrylic,"20""x30""",No,Calgary,265,4,Express
+Noah,Portrait,Impressionism,Acrylic,"20""x30""",No,Montreal,404,8,Free Shipping
+Noah,Fantasy,Realism,Acrylic,"24""x36""",Yes,Vancouver,671,7,Express
+Emma,Abstract,Surrealism,Charcoal,"24""x36""",No,New York,879,10,Express
+Jija,Fantasy,Realism,Watercolor,"30""x40""",Yes,Montreal,404,9,Free Shipping
+Leonardo,Seascape,Modern,Oil,"20""x30""",No,Miami,605,7,Express
+Leonardo,Landscape,Impressionism,Watercolor,"18""x24""",No,New York,581,9,Free Shipping
+Ava,Abstract,Cubism,Oil,"24""x36""",No,Miami,161,7,Standard
+Liam,Portrait,Realism,Acrylic,"16""x20""",No,New York,558,3,Standard
+Noah,Fantasy,Impressionism,Oil,"24""x36""",No,Calgary,890,3,Free Shipping
+Emma,Still Life,Impressionism,Mixed Media,"18""x24""",No,New York,663,3,Express
+Claude,Abstract,Realism,Mixed Media,"24""x36""",No,Montreal,605,4,Standard
+Pablo,Landscape,Impressionism,Oil,"30""x40""",No,Chicago,171,7,Standard
+Ava,Portrait,Surrealism,Charcoal,"24""x36""",Yes,New York,879,10,Express
+Frida,Portrait,Modern,Acrylic,"20""x30""",Yes,Toronto,477,4,Standard
+Olivia,Portrait,Cubism,Oil,"20""x30""",Yes,Montreal,308,4,Free Shipping
+Claude,Landscape,Impressionism,Mixed Media,"24""x36""",Yes,Los Angeles,581,5,Express
+Jija,Still Life,Abstract Expressionism,Watercolor,"18""x24""",No,Montreal,909,9,Express
+Jija,Landscape,Realism,Watercolor,"24""x36""",Yes,Montreal,231,3,Express
+Jija,Portrait,Impressionism,Watercolor,"18""x24""",No,Montreal,657,9,Standard
+Claude,Landscape,Realism,Oil,"20""x30""",No,Toronto,396,7,Free Shipping
+Pablo,Still Life,Abstract Expressionism,Mixed Media,"30""x40""",No,Chicago,212,6,Standard
+Vincent,Fantasy,Impressionism,Mixed Media,"18""x24""",No,Chicago,384,7,Express
+Vincent,Still Life,Cubism,Mixed Media,"16""x20""",Yes,Chicago,918,6,Standard
+Frida,Still Life,Abstract Expressionism,Charcoal,"30""x40""",No,Vancouver,938,9,Standard
+Ava,Seascape,Modern,Mixed Media,"18""x24""",Yes,Vancouver,956,4,Express
+Vincent,Portrait,Modern,Watercolor,"30""x40""",No,Calgary,924,8,Express
+Ava,Portrait,Modern,Watercolor,"24""x36""",Yes,New York,452,3,Standard
+Leonardo,Portrait,Realism,Watercolor,"16""x20""",Yes,Toronto,848,6,Free Shipping
+Pablo,Still Life,Abstract Expressionism,Charcoal,"20""x30""",Yes,Vancouver,918,4,Express
+Pablo,Wildlife,Realism,Oil,"30""x40""",No,Miami,891,8,Express
+Claude,Abstract,Modern,Acrylic,"30""x40""",Yes,Chicago,157,3,Standard
+Claude,Seascape,Modern,Acrylic,"16""x20""",Yes,Calgary,272,8,Express
+Frida,Abstract,Realism,Watercolor,"18""x24""",No,Chicago,918,4,Free Shipping
+Emma,Landscape,Cubism,Acrylic,"16""x20""",No,Los Angeles,234,4,Express
+Olivia,Seascape,Cubism,Acrylic,"20""x30""",No,Los Angeles,671,3,Free Shipping
+Liam,Abstract,Abstract Expressionism,Mixed Media,"30""x40""",No,Chicago,719,4,Express
+Emma,Seascape,Surrealism,Mixed Media,"20""x30""",No,Los Angeles,640,5,Standard
+Emma,Wildlife,Abstract Expressionism,Charcoal,"20""x30""",Yes,Calgary,508,7,Standard
+Vincent,Abstract,Cubism,Charcoal,"18""x24""",Yes,Los Angeles,848,10,Express
+Frida,Still Life,Modern,Oil,"20""x30""",Yes,Miami,499,7,Express
+Leonardo,Still Life,Surrealism,Mixed Media,"20""x30""",No,New York,505,7,Standard
+Vincent,Seascape,Abstract Expressionism,Charcoal,"18""x24""",No,Vancouver,840,9,Standard
+Noah,Still Life,Cubism,Mixed Media,"30""x40""",No,Toronto,623,9,Free Shipping
+Frida,Wildlife,Impressionism,Oil,"30""x40""",Yes,Vancouver,719,4,Free Shipping
+Vincent,Wildlife,Modern,Watercolor,"18""x24""",Yes,Vancouver,715,3,Standard
+Pablo,Wildlife,Cubism,Charcoal,"30""x40""",No,Toronto,222,9,Standard
+Emma,Wildlife,Realism,Watercolor,"20""x30""",Yes,Montreal,683,4,Standard
+Noah,Wildlife,Modern,Oil,"18""x24""",Yes,Toronto,413,9,Express
+Claude,Still Life,Realism,Mixed Media,"20""x30""",No,New York,644,8,Standard
+Noah,Still Life,Realism,Watercolor,"16""x20""",Yes,Vancouver,704,10,Express
+Frida,Portrait,Cubism,Oil,"18""x24""",No,New York,907,4,Express
+Pablo,Wildlife,Realism,Oil,"24""x36""",Yes,New York,231,6,Free Shipping
+Frida,Fantasy,Surrealism,Oil,"24""x36""",No,New York,348,3,Express
+Noah,Wildlife,Abstract Expressionism,Acrylic,"18""x24""",Yes,Toronto,272,10,Free Shipping
+Pablo,Fantasy,Modern,Mixed Media,"16""x20""",No,Chicago,576,8,Express
+Olivia,Landscape,Impressionism,Acrylic,"18""x24""",Yes,Chicago,868,7,Free Shipping
+Noah,Abstract,Impressionism,Mixed Media,"16""x20""",No,Chicago,605,3,Standard
+Leonardo,Landscape,Realism,Watercolor,"30""x40""",Yes,Calgary,715,6,Free Shipping
+Leonardo,Abstract,Cubism,Acrylic,"18""x24""",No,Montreal,308,7,Free Shipping
+Frida,Wildlife,Abstract Expressionism,Charcoal,"24""x36""",No,Toronto,127,6,Express
+Jija,Portrait,Impressionism,Watercolor,"30""x40""",No,Montreal,848,3,Express
+Olivia,Wildlife,Modern,Watercolor,"18""x24""",No,Miami,890,3,Standard
+Frida,Wildlife,Cubism,Mixed Media,"24""x36""",Yes,Montreal,774,4,Free Shipping
+Olivia,Portrait,Surrealism,Mixed Media,"24""x36""",Yes,Vancouver,816,7,Standard
+Olivia,Wildlife,Abstract Expressionism,Oil,"20""x30""",Yes,Los Angeles,907,8,Standard
+Leonardo,Wildlife,Modern,Acrylic,"24""x36""",Yes,Montreal,623,9,Express
+Noah,Still Life,Modern,Watercolor,"30""x40""",Yes,Miami,130,7,Express
+Pablo,Still Life,Modern,Mixed Media,"16""x20""",Yes,Miami,605,7,Standard
+Jija,Portrait,Impressionism,Watercolor,"18""x24""",Yes,Montreal,348,8,Express
+Leonardo,Portrait,Surrealism,Oil,"30""x40""",No,Montreal,913,4,Express
+Claude,Abstract,Cubism,Oil,"18""x24""",No,New York,197,10,Express
+Noah,Fantasy,Impressionism,Charcoal,"20""x30""",No,New York,161,5,Express
+Claude,Fantasy,Realism,Acrylic,"16""x20""",No,Miami,581,9,Standard
+Leonardo,Portrait,Modern,Acrylic,"20""x30""",Yes,Toronto,913,3,Standard
+Pablo,Abstract,Cubism,Oil,"24""x36""",No,Montreal,245,8,Express
+Liam,Landscape,Impressionism,Charcoal,"16""x20""",No,Chicago,696,9,Standard
+Pablo,Fantasy,Cubism,Charcoal,"20""x30""",No,New York,605,10,Free Shipping
+Ava,Fantasy,Modern,Charcoal,"24""x36""",Yes,Los Angeles,704,7,Express
+Ava,Still Life,Abstract Expressionism,Mixed Media,"30""x40""",Yes,Vancouver,581,7,Free Shipping
+Vincent,Landscape,Abstract Expressionism,Mixed Media,"18""x24""",Yes,Calgary,171,7,Free Shipping
+Olivia,Fantasy,Modern,Mixed Media,"30""x40""",Yes,Miami,840,6,Express
+Ava,Still Life,Modern,Acrylic,"16""x20""",No,Miami,581,6,Standard
+Frida,Seascape,Impressionism,Watercolor,"18""x24""",Yes,Calgary,558,4,Standard
+Pablo,Abstract,Cubism,Charcoal,"18""x24""",No,Vancouver,719,8,Free Shipping
+Emma,Portrait,Impressionism,Charcoal,"24""x36""",No,Montreal,558,6,Free Shipping
+Claude,Landscape,Abstract Expressionism,Mixed Media,"18""x24""",Yes,Montreal,171,8,Express
+Olivia,Still Life,Abstract Expressionism,Oil,"30""x40""",Yes,Los Angeles,774,8,Standard
+Noah,Abstract,Abstract Expressionism,Charcoal,"18""x24""",No,Vancouver,157,5,Free Shipping
+Emma,Seascape,Abstract Expressionism,Mixed Media,"20""x30""",No,Montreal,348,3,Standard
+Frida,Seascape,Impressionism,Watercolor,"16""x20""",No,Miami,171,9,Express
+Pablo,Seascape,Impressionism,Acrylic,"30""x40""",No,Montreal,127,10,Free Shipping
+Frida,Wildlife,Surrealism,Oil,"18""x24""",No,New York,265,6,Free Shipping
+Olivia,Wildlife,Cubism,Charcoal,"16""x20""",Yes,Los Angeles,727,3,Express
+Ava,Portrait,Cubism,Oil,"24""x36""",Yes,Montreal,771,9,Free Shipping
+Claude,Landscape,Realism,Watercolor,"20""x30""",Yes,Miami,558,4,Free Shipping
+Pablo,Still Life,Impressionism,Watercolor,"24""x36""",No,Vancouver,918,4,Free Shipping
+Pablo,Seascape,Surrealism,Acrylic,"16""x20""",Yes,Montreal,965,4,Free Shipping
+Noah,Abstract,Modern,Acrylic,"20""x30""",Yes,New York,854,9,Standard
+Claude,Landscape,Modern,Oil,"24""x36""",Yes,Vancouver,825,10,Standard
+Leonardo,Portrait,Realism,Charcoal,"30""x40""",No,Calgary,225,8,Standard
+Jija,Fantasy,Surrealism,Watercolor,"18""x24""",No,Montreal,265,8,Free Shipping
+Vincent,Fantasy,Abstract Expressionism,Watercolor,"20""x30""",No,New York,265,4,Free Shipping
+Leonardo,Still Life,Realism,Oil,"16""x20""",No,Toronto,933,8,Express
+Pablo,Wildlife,Impressionism,Mixed Media,"20""x30""",No,Chicago,731,3,Standard
+Emma,Abstract,Abstract Expressionism,Watercolor,"24""x36""",Yes,Vancouver,785,9,Free Shipping
+Claude,Wildlife,Realism,Acrylic,"20""x30""",Yes,New York,938,7,Standard
+Vincent,Landscape,Cubism,Oil,"16""x20""",No,Calgary,890,7,Express
+Pablo,Landscape,Abstract Expressionism,Oil,"18""x24""",No,Toronto,680,9,Express
+Noah,Abstract,Modern,Oil,"20""x30""",No,New York,576,8,Express
+Leonardo,Wildlife,Cubism,Oil,"24""x36""",No,Vancouver,909,7,Standard
+Noah,Abstract,Impressionism,Oil,"16""x20""",No,Miami,924,3,Free Shipping
+Liam,Wildlife,Realism,Watercolor,"30""x40""",Yes,Vancouver,890,9,Free Shipping
+Vincent,Portrait,Impressionism,Charcoal,"16""x20""",No,Calgary,581,9,Express
+Liam,Abstract,Modern,Watercolor,"18""x24""",Yes,Montreal,161,4,Free Shipping
+Ava,Portrait,Cubism,Acrylic,"24""x36""",Yes,New York,452,6,Express
+Vincent,Abstract,Cubism,Watercolor,"30""x40""",No,Calgary,813,8,Express
+Emma,Portrait,Abstract Expressionism,Charcoal,"30""x40""",No,Montreal,933,9,Express
+Leonardo,Still Life,Surrealism,Charcoal,"16""x20""",No,Chicago,816,3,Free Shipping
+Frida,Seascape,Cubism,Watercolor,"20""x30""",No,Miami,605,8,Free Shipping
+Vincent,Wildlife,Cubism,Watercolor,"24""x36""",Yes,Calgary,231,4,Standard
+Ava,Seascape,Abstract Expressionism,Oil,"16""x20""",Yes,Calgary,943,7,Free Shipping
+Pablo,Wildlife,Realism,Mixed Media,"24""x36""",Yes,Los Angeles,918,6,Free Shipping
+Jija,Seascape,Modern,Watercolor,"24""x36""",No,Montreal,699,10,Express
+Pablo,Seascape,Realism,Mixed Media,"16""x20""",Yes,Vancouver,157,3,Standard
+Claude,Seascape,Abstract Expressionism,Watercolor,"24""x36""",No,Chicago,975,6,Express
+Noah,Still Life,Cubism,Oil,"30""x40""",No,Montreal,508,8,Standard
+Vincent,Portrait,Surrealism,Oil,"30""x40""",Yes,Toronto,127,5,Express
+Frida,Portrait,Surrealism,Mixed Media,"18""x24""",No,Montreal,272,10,Standard
+Olivia,Fantasy,Cubism,Mixed Media,"30""x40""",No,Montreal,508,3,Free Shipping
+Jija,Fantasy,Modern,Watercolor,"16""x20""",No,Montreal,746,8,Express
+Noah,Portrait,Surrealism,Oil,"24""x36""",No,Vancouver,825,6,Free Shipping
+Liam,Seascape,Surrealism,Mixed Media,"20""x30""",No,New York,813,9,Express
+Emma,Portrait,Cubism,Acrylic,"20""x30""",Yes,New York,505,4,Express
+Emma,Wildlife,Surrealism,Charcoal,"24""x36""",Yes,New York,933,4,Free Shipping
+Liam,Abstract,Modern,Mixed Media,"20""x30""",Yes,Montreal,222,7,Free Shipping
+Emma,Seascape,Cubism,Acrylic,"24""x36""",No,Toronto,225,10,Free Shipping
+Claude,Still Life,Cubism,Oil,"16""x20""",No,Los Angeles,868,8,Free Shipping
+Frida,Fantasy,Realism,Mixed Media,"18""x24""",No,Miami,623,3,Free Shipping
+Liam,Portrait,Realism,Oil,"20""x30""",No,Miami,924,6,Free Shipping
+Emma,Fantasy,Impressionism,Watercolor,"20""x30""",Yes,Calgary,816,4,Free Shipping
+Ava,Seascape,Cubism,Acrylic,"24""x36""",Yes,Calgary,396,5,Express
+Olivia,Portrait,Modern,Mixed Media,"20""x30""",No,Chicago,734,9,Standard
+Emma,Portrait,Realism,Acrylic,"20""x30""",No,Chicago,212,10,Express
+Olivia,Wildlife,Realism,Mixed Media,"24""x36""",No,Miami,875,9,Standard
+Vincent,Seascape,Surrealism,Oil,"16""x20""",Yes,Montreal,161,8,Free Shipping
+Liam,Abstract,Abstract Expressionism,Oil,"18""x24""",No,Vancouver,413,9,Standard
+Leonardo,Landscape,Modern,Oil,"16""x20""",Yes,Calgary,581,10,Free Shipping
+Frida,Wildlife,Modern,Watercolor,"24""x36""",Yes,Los Angeles,245,5,Free Shipping
+Emma,Landscape,Cubism,Charcoal,"24""x36""",No,Los Angeles,231,7,Standard
+Vincent,Portrait,Surrealism,Charcoal,"18""x24""",No,Los Angeles,157,10,Express
+Claude,Portrait,Abstract Expressionism,Acrylic,"18""x24""",Yes,Montreal,265,10,Express
+Noah,Abstract,Realism,Acrylic,"24""x36""",Yes,Miami,734,4,Standard
+Ava,Portrait,Abstract Expressionism,Oil,"18""x24""",No,Toronto,707,5,Express
+Emma,Portrait,Modern,Mixed Media,"20""x30""",No,Miami,671,3,Express
+Olivia,Landscape,Realism,Mixed Media,"24""x36""",No,Montreal,875,7,Standard
+Olivia,Portrait,Modern,Oil,"16""x20""",No,Miami,891,6,Standard
+Liam,Wildlife,Realism,Oil,"30""x40""",No,Los Angeles,515,8,Standard
+Liam,Landscape,Realism,Acrylic,"18""x24""",Yes,Chicago,657,9,Free Shipping
+Pablo,Still Life,Abstract Expressionism,Watercolor,"20""x30""",Yes,Chicago,707,5,Standard
+Claude,Landscape,Surrealism,Mixed Media,"18""x24""",No,Calgary,671,10,Express
+Olivia,Still Life,Abstract Expressionism,Acrylic,"16""x20""",No,Calgary,943,7,Free Shipping
+Leonardo,Fantasy,Surrealism,Mixed Media,"18""x24""",No,Chicago,234,8,Free Shipping
+Emma,Still Life,Cubism,Watercolor,"30""x40""",Yes,Toronto,938,10,Express
+Liam,Landscape,Surrealism,Oil,"24""x36""",No,New York,404,6,Standard
+Liam,Seascape,Cubism,Mixed Media,"20""x30""",No,Calgary,868,9,Standard
+Liam,Wildlife,Cubism,Acrylic,"30""x40""",Yes,Chicago,515,8,Standard
+Olivia,Wildlife,Impressionism,Charcoal,"16""x20""",No,Toronto,221,3,Standard
+Liam,Fantasy,Surrealism,Charcoal,"16""x20""",Yes,Toronto,907,7,Free Shipping
+Pablo,Abstract,Abstract Expressionism,Watercolor,"16""x20""",No,Los Angeles,539,7,Free Shipping
+Frida,Abstract,Modern,Watercolor,"18""x24""",No,Chicago,918,5,Standard
+Ava,Landscape,Impressionism,Oil,"16""x20""",No,Montreal,294,7,Express
+Liam,Wildlife,Cubism,Watercolor,"24""x36""",No,Chicago,938,8,Standard
+Emma,Landscape,Cubism,Mixed Media,"18""x24""",No,Chicago,663,5,Express
+Liam,Abstract,Impressionism,Oil,"24""x36""",Yes,Toronto,794,7,Express
+Jija,Still Life,Abstract Expressionism,Watercolor,"24""x36""",Yes,Montreal,623,3,Express
+Olivia,Seascape,Modern,Acrylic,"16""x20""",No,Calgary,539,8,Express
+Ava,Fantasy,Realism,Oil,"18""x24""",No,New York,956,3,Standard
+Frida,Abstract,Modern,Charcoal,"30""x40""",No,Calgary,734,4,Standard
+Olivia,Still Life,Surrealism,Charcoal,"30""x40""",Yes,Montreal,515,6,Free Shipping
+Frida,Seascape,Realism,Watercolor,"30""x40""",No,Chicago,157,7,Express
+Pablo,Portrait,Modern,Charcoal,"24""x36""",No,Los Angeles,794,10,Free Shipping
+Olivia,Wildlife,Abstract Expressionism,Watercolor,"16""x20""",No,Montreal,339,7,Standard
+Pablo,Fantasy,Abstract Expressionism,Mixed Media,"16""x20""",No,Miami,943,6,Standard
+Leonardo,Portrait,Modern,Oil,"18""x24""",Yes,Vancouver,868,9,Standard
+Leonardo,Portrait,Abstract Expressionism,Oil,"30""x40""",No,Vancouver,413,9,Standard
+Ava,Landscape,Cubism,Oil,"24""x36""",Yes,Los Angeles,644,3,Standard
+Liam,Landscape,Abstract Expressionism,Mixed Media,"24""x36""",Yes,Los Angeles,469,7,Standard
+Vincent,Portrait,Impressionism,Acrylic,"18""x24""",Yes,New York,965,3,Standard
+Frida,Still Life,Realism,Oil,"16""x20""",Yes,Vancouver,683,7,Express
+Frida,Portrait,Abstract Expressionism,Mixed Media,"16""x20""",Yes,Los Angeles,965,9,Standard
+Olivia,Portrait,Abstract Expressionism,Mixed Media,"24""x36""",No,Vancouver,671,6,Standard
+Noah,Abstract,Surrealism,Mixed Media,"20""x30""",No,Montreal,727,9,Standard
+Jija,Abstract,Abstract Expressionism,Watercolor,"18""x24""",Yes,Montreal,879,10,Standard
+Claude,Still Life,Cubism,Mixed Media,"20""x30""",No,Montreal,222,6,Standard
+Leonardo,Abstract,Abstract Expressionism,Oil,"20""x30""",Yes,Toronto,704,6,Standard
+Emma,Wildlife,Abstract Expressionism,Oil,"18""x24""",No,Miami,623,5,Standard
+Olivia,Wildlife,Cubism,Mixed Media,"20""x30""",Yes,Miami,127,3,Express
+Pablo,Landscape,Modern,Mixed Media,"20""x30""",Yes,New York,683,5,Standard
+Frida,Seascape,Cubism,Watercolor,"30""x40""",No,Calgary,605,6,Express
+Leonardo,Seascape,Impressionism,Acrylic,"20""x30""",Yes,Miami,528,9,Free Shipping
+Ava,Abstract,Abstract Expressionism,Charcoal,"20""x30""",Yes,Toronto,127,5,Free Shipping
+Pablo,Abstract,Modern,Acrylic,"24""x36""",Yes,Los Angeles,339,3,Express
+Claude,Wildlife,Abstract Expressionism,Watercolor,"16""x20""",No,Montreal,515,9,Standard
+Ava,Wildlife,Modern,Watercolor,"20""x30""",No,Toronto,657,7,Express
+Frida,Wildlife,Impressionism,Watercolor,"16""x20""",No,Chicago,825,6,Standard
+Claude,Seascape,Cubism,Acrylic,"20""x30""",Yes,Calgary,719,6,Standard
+Frida,Fantasy,Modern,Watercolor,"30""x40""",No,Toronto,581,4,Standard
+Frida,Wildlife,Surrealism,Watercolor,"30""x40""",Yes,Chicago,663,6,Express
+Vincent,Seascape,Modern,Watercolor,"30""x40""",Yes,Montreal,352,7,Free Shipping
+Olivia,Abstract,Impressionism,Oil,"24""x36""",Yes,Chicago,505,9,Express
+Vincent,Fantasy,Impressionism,Oil,"16""x20""",Yes,Miami,696,8,Express
+Pablo,Landscape,Surrealism,Mixed Media,"18""x24""",No,Vancouver,913,3,Express
+Pablo,Wildlife,Cubism,Acrylic,"24""x36""",No,Miami,875,7,Free Shipping
+Liam,Abstract,Impressionism,Watercolor,"20""x30""",Yes,Montreal,719,9,Standard
+Olivia,Seascape,Cubism,Charcoal,"18""x24""",Yes,Montreal,334,8,Standard
+Pablo,Portrait,Realism,Charcoal,"18""x24""",Yes,Vancouver,891,6,Express
+Vincent,Landscape,Abstract Expressionism,Oil,"16""x20""",No,Miami,516,3,Express
+Olivia,Landscape,Realism,Charcoal,"24""x36""",Yes,Toronto,157,8,Standard
+Ava,Abstract,Realism,Charcoal,"30""x40""",No,Montreal,774,8,Standard
+Vincent,Still Life,Realism,Watercolor,"18""x24""",No,Miami,452,8,Standard
+Noah,Landscape,Impressionism,Oil,"30""x40""",Yes,Los Angeles,404,7,Standard
+Frida,Portrait,Realism,Watercolor,"18""x24""",No,New York,719,9,Free Shipping
+Noah,Wildlife,Abstract Expressionism,Oil,"30""x40""",No,Chicago,352,4,Free Shipping
+Leonardo,Wildlife,Cubism,Charcoal,"18""x24""",Yes,Toronto,649,10,Express
+Claude,Portrait,Modern,Mixed Media,"18""x24""",No,Calgary,456,10,Express
+Vincent,Still Life,Abstract Expressionism,Acrylic,"20""x30""",Yes,Los Angeles,663,8,Standard
+Liam,Abstract,Impressionism,Oil,"18""x24""",No,Chicago,683,4,Express
+Liam,Wildlife,Impressionism,Oil,"18""x24""",No,Montreal,384,3,Express
+Leonardo,Landscape,Modern,Watercolor,"16""x20""",Yes,Chicago,368,3,Express
+Olivia,Landscape,Impressionism,Mixed Media,"20""x30""",No,Montreal,680,9,Standard
+Emma,Wildlife,Realism,Oil,"30""x40""",No,Toronto,505,4,Express
+Liam,Portrait,Surrealism,Oil,"16""x20""",No,Calgary,352,8,Standard
+Leonardo,Wildlife,Surrealism,Oil,"16""x20""",No,New York,384,7,Express
+Vincent,Wildlife,Surrealism,Mixed Media,"24""x36""",Yes,Miami,657,9,Free Shipping
+Leonardo,Landscape,Cubism,Charcoal,"16""x20""",No,Montreal,933,9,Standard
+Vincent,Wildlife,Cubism,Charcoal,"30""x40""",No,Miami,719,10,Free Shipping
+Noah,Still Life,Surrealism,Mixed Media,"16""x20""",Yes,Calgary,231,7,Free Shipping
+Emma,Still Life,Modern,Watercolor,"24""x36""",Yes,Los Angeles,516,10,Free Shipping
+Noah,Portrait,Modern,Charcoal,"30""x40""",Yes,Vancouver,909,5,Standard
+Frida,Abstract,Cubism,Charcoal,"16""x20""",No,Calgary,352,7,Standard
+Claude,Portrait,Abstract Expressionism,Acrylic,"16""x20""",No,Los Angeles,171,3,Free Shipping
+Noah,Still Life,Surrealism,Charcoal,"20""x30""",Yes,Calgary,290,3,Standard
+Pablo,Portrait,Impressionism,Acrylic,"30""x40""",Yes,Chicago,450,6,Free Shipping
+Vincent,Abstract,Realism,Charcoal,"30""x40""",Yes,New York,857,7,Express
+Frida,Landscape,Abstract Expressionism,Mixed Media,"18""x24""",Yes,Montreal,339,8,Free Shipping
+Frida,Still Life,Abstract Expressionism,Watercolor,"18""x24""",Yes,New York,657,9,Free Shipping
+Ava,Wildlife,Modern,Charcoal,"20""x30""",Yes,New York,558,10,Express
+Olivia,Seascape,Impressionism,Acrylic,"30""x40""",Yes,Toronto,459,3,Express
+Jija,Wildlife,Cubism,Watercolor,"18""x24""",Yes,Montreal,657,8,Express
+Olivia,Landscape,Cubism,Mixed Media,"16""x20""",No,Chicago,499,9,Standard
+Ava,Seascape,Surrealism,Oil,"24""x36""",No,Calgary,848,10,Express
+Claude,Landscape,Cubism,Mixed Media,"24""x36""",Yes,Calgary,848,4,Free Shipping
+Pablo,Still Life,Realism,Mixed Media,"18""x24""",No,Los Angeles,212,8,Free Shipping
+Noah,Landscape,Surrealism,Watercolor,"16""x20""",Yes,Toronto,469,6,Express
+Vincent,Abstract,Abstract Expressionism,Oil,"16""x20""",No,New York,774,4,Express
+Vincent,Fantasy,Surrealism,Oil,"18""x24""",Yes,Los Angeles,683,9,Free Shipping
+Pablo,Fantasy,Cubism,Acrylic,"16""x20""",Yes,New York,212,7,Standard
+Ava,Fantasy,Cubism,Charcoal,"30""x40""",Yes,New York,149,10,Standard
+Liam,Seascape,Modern,Mixed Media,"30""x40""",Yes,Chicago,308,4,Free Shipping
+Olivia,Seascape,Modern,Acrylic,"20""x30""",No,Miami,469,7,Free Shipping
+Jija,Wildlife,Impressionism,Watercolor,"16""x20""",No,Montreal,528,6,Express
+Liam,Wildlife,Abstract Expressionism,Mixed Media,"16""x20""",Yes,Toronto,704,5,Express
+Frida,Still Life,Modern,Charcoal,"18""x24""",No,Miami,907,10,Free Shipping
+Emma,Portrait,Surrealism,Acrylic,"18""x24""",No,Calgary,222,7,Free Shipping
+Liam,Seascape,Surrealism,Acrylic,"20""x30""",No,Miami,909,10,Standard
+Leonardo,Seascape,Surrealism,Mixed Media,"16""x20""",Yes,Chicago,913,10,Express
+Pablo,Fantasy,Realism,Oil,"20""x30""",Yes,New York,704,5,Standard
+Liam,Seascape,Surrealism,Mixed Media,"30""x40""",Yes,Calgary,197,9,Express
+Leonardo,Seascape,Abstract Expressionism,Charcoal,"30""x40""",Yes,Miami,221,10,Standard
+Pablo,Seascape,Cubism,Oil,"24""x36""",Yes,Toronto,265,9,Express
+Claude,Seascape,Surrealism,Acrylic,"16""x20""",Yes,Miami,221,3,Standard
+Emma,Abstract,Cubism,Mixed Media,"24""x36""",No,Vancouver,774,8,Express
+Vincent,Still Life,Surrealism,Charcoal,"16""x20""",No,Calgary,127,7,Free Shipping
+Emma,Landscape,Surrealism,Charcoal,"18""x24""",Yes,Montreal,225,8,Free Shipping
+Ava,Abstract,Cubism,Acrylic,"18""x24""",No,Toronto,794,4,Free Shipping
+Olivia,Still Life,Cubism,Charcoal,"16""x20""",No,Montreal,853,5,Express
+Jija,Landscape,Impressionism,Watercolor,"18""x24""",Yes,Montreal,130,5,Express
+Liam,Fantasy,Modern,Watercolor,"30""x40""",Yes,New York,339,8,Free Shipping
+Leonardo,Landscape,Realism,Mixed Media,"18""x24""",No,Calgary,663,8,Standard
+Leonardo,Portrait,Modern,Watercolor,"18""x24""",Yes,Toronto,699,7,Express
+Leonardo,Landscape,Impressionism,Mixed Media,"24""x36""",No,Toronto,731,3,Express
+Emma,Seascape,Cubism,Charcoal,"24""x36""",Yes,Chicago,505,6,Free Shipping
+Noah,Portrait,Realism,Mixed Media,"24""x36""",No,Vancouver,854,7,Free Shipping
+Claude,Wildlife,Surrealism,Mixed Media,"24""x36""",No,Montreal,127,8,Standard
+Claude,Fantasy,Cubism,Watercolor,"24""x36""",No,Vancouver,528,7,Standard
+Olivia,Wildlife,Surrealism,Charcoal,"24""x36""",No,Chicago,657,9,Express
+Pablo,Portrait,Surrealism,Mixed Media,"30""x40""",Yes,Miami,161,5,Free Shipping
+Frida,Abstract,Impressionism,Oil,"20""x30""",Yes,New York,452,6,Free Shipping
+Jija,Seascape,Realism,Watercolor,"20""x30""",Yes,Montreal,933,7,Standard
+Emma,Landscape,Impressionism,Acrylic,"16""x20""",Yes,New York,450,3,Free Shipping
+Ava,Landscape,Surrealism,Oil,"20""x30""",Yes,Calgary,699,8,Free Shipping
+Frida,Still Life,Cubism,Mixed Media,"18""x24""",Yes,Toronto,294,6,Standard
+Leonardo,Wildlife,Cubism,Mixed Media,"30""x40""",Yes,Los Angeles,938,5,Express
+Leonardo,Still Life,Cubism,Oil,"16""x20""",Yes,Calgary,680,7,Standard
+Frida,Abstract,Surrealism,Acrylic,"30""x40""",Yes,Montreal,212,3,Express
+Noah,Landscape,Realism,Acrylic,"30""x40""",Yes,Toronto,727,4,Express
+Leonardo,Fantasy,Abstract Expressionism,Oil,"16""x20""",Yes,New York,854,9,Standard
+Olivia,Fantasy,Cubism,Acrylic,"20""x30""",No,Los Angeles,854,10,Standard
+Olivia,Wildlife,Cubism,Watercolor,"16""x20""",No,Los Angeles,813,8,Express
+Pablo,Portrait,Abstract Expressionism,Watercolor,"20""x30""",Yes,Chicago,825,4,Standard
+Ava,Portrait,Abstract Expressionism,Oil,"18""x24""",Yes,Chicago,774,4,Express
+Noah,Abstract,Surrealism,Watercolor,"18""x24""",Yes,Los Angeles,205,4,Express
+Frida,Landscape,Modern,Acrylic,"16""x20""",No,Calgary,671,7,Free Shipping
+Noah,Still Life,Surrealism,Watercolor,"24""x36""",No,Calgary,558,4,Free Shipping
+Emma,Fantasy,Surrealism,Mixed Media,"20""x30""",No,Los Angeles,671,6,Standard
+Vincent,Still Life,Abstract Expressionism,Charcoal,"16""x20""",Yes,Montreal,384,8,Standard
+Noah,Still Life,Cubism,Acrylic,"30""x40""",Yes,Los Angeles,840,9,Free Shipping
+Leonardo,Abstract,Impressionism,Mixed Media,"18""x24""",Yes,Calgary,272,6,Free Shipping
+Ava,Still Life,Impressionism,Charcoal,"24""x36""",No,Montreal,339,7,Standard
+Liam,Still Life,Cubism,Acrylic,"16""x20""",No,Los Angeles,734,3,Standard
+Leonardo,Seascape,Surrealism,Mixed Media,"24""x36""",No,Chicago,715,5,Free Shipping
+Noah,Portrait,Cubism,Oil,"24""x36""",No,Vancouver,334,10,Standard
+Vincent,Abstract,Abstract Expressionism,Watercolor,"16""x20""",Yes,Vancouver,171,3,Express
+Noah,Portrait,Cubism,Mixed Media,"18""x24""",Yes,Montreal,699,7,Free Shipping
+Noah,Wildlife,Impressionism,Charcoal,"30""x40""",Yes,Miami,452,4,Express
+Frida,Portrait,Surrealism,Watercolor,"16""x20""",Yes,Miami,782,4,Express
+Frida,Abstract,Surrealism,Acrylic,"30""x40""",No,Vancouver,212,10,Standard
+Leonardo,Portrait,Modern,Oil,"30""x40""",Yes,Calgary,339,9,Express
+Vincent,Portrait,Surrealism,Acrylic,"20""x30""",No,New York,290,5,Free Shipping
+Noah,Seascape,Cubism,Watercolor,"20""x30""",No,Montreal,352,4,Express
+Leonardo,Abstract,Abstract Expressionism,Watercolor,"24""x36""",Yes,Calgary,825,6,Standard
+Leonardo,Wildlife,Modern,Oil,"16""x20""",No,Toronto,782,4,Free Shipping
+Emma,Wildlife,Modern,Acrylic,"18""x24""",No,Miami,774,6,Free Shipping
+Leonardo,Fantasy,Realism,Acrylic,"30""x40""",No,Chicago,853,7,Free Shipping
+Olivia,Seascape,Modern,Acrylic,"24""x36""",Yes,Toronto,683,6,Standard
+Jija,Wildlife,Impressionism,Watercolor,"16""x20""",Yes,Montreal,825,8,Express
+Emma,Still Life,Impressionism,Mixed Media,"24""x36""",Yes,Vancouver,245,8,Free Shipping
+Pablo,Still Life,Surrealism,Mixed Media,"24""x36""",Yes,Los Angeles,231,4,Express
+Emma,Seascape,Modern,Watercolor,"30""x40""",Yes,Chicago,840,7,Express
+Leonardo,Seascape,Abstract Expressionism,Oil,"18""x24""",No,Calgary,623,8,Express
+Frida,Abstract,Surrealism,Charcoal,"16""x20""",No,Montreal,715,7,Express
+Pablo,Seascape,Realism,Watercolor,"20""x30""",No,Chicago,813,7,Express
+Liam,Still Life,Surrealism,Oil,"16""x20""",Yes,Toronto,508,8,Express
+Noah,Abstract,Surrealism,Acrylic,"16""x20""",No,New York,640,3,Standard
+Jija,Wildlife,Cubism,Watercolor,"16""x20""",No,Montreal,663,8,Free Shipping
+Claude,Abstract,Realism,Charcoal,"20""x30""",Yes,Montreal,352,7,Free Shipping
+Emma,Abstract,Realism,Mixed Media,"18""x24""",No,Montreal,265,3,Free Shipping
+Emma,Portrait,Surrealism,Acrylic,"18""x24""",Yes,Chicago,956,3,Standard
+Olivia,Wildlife,Modern,Acrylic,"24""x36""",Yes,Miami,516,4,Express
+Claude,Abstract,Impressionism,Oil,"16""x20""",Yes,Miami,731,10,Free Shipping
+Olivia,Still Life,Impressionism,Acrylic,"20""x30""",Yes,New York,924,10,Standard
+Noah,Landscape,Surrealism,Oil,"30""x40""",Yes,Miami,771,8,Express
+Olivia,Abstract,Impressionism,Charcoal,"24""x36""",No,Los Angeles,868,7,Express
+Emma,Abstract,Modern,Mixed Media,"20""x30""",No,Montreal,907,6,Standard
+Olivia,Abstract,Impressionism,Oil,"24""x36""",Yes,Chicago,816,7,Free Shipping
+Noah,Still Life,Abstract Expressionism,Acrylic,"20""x30""",No,Calgary,938,6,Express
+Claude,Abstract,Modern,Mixed Media,"20""x30""",No,Montreal,707,4,Free Shipping
+Claude,Portrait,Abstract Expressionism,Watercolor,"24""x36""",No,New York,384,3,Express
+Ava,Seascape,Impressionism,Watercolor,"16""x20""",No,New York,671,4,Free Shipping
+Ava,Abstract,Realism,Watercolor,"30""x40""",Yes,Montreal,221,8,Free Shipping
+Vincent,Wildlife,Impressionism,Oil,"20""x30""",No,Los Angeles,265,8,Free Shipping
+Pablo,Landscape,Cubism,Charcoal,"18""x24""",No,Calgary,794,6,Express
+Claude,Portrait,Cubism,Charcoal,"18""x24""",Yes,Los Angeles,221,7,Express
+Vincent,Abstract,Surrealism,Oil,"20""x30""",Yes,Vancouver,875,8,Express
+Claude,Wildlife,Abstract Expressionism,Charcoal,"24""x36""",Yes,Miami,149,10,Standard
+Noah,Landscape,Cubism,Acrylic,"30""x40""",No,Chicago,794,10,Free Shipping
+Olivia,Portrait,Impressionism,Acrylic,"30""x40""",No,Calgary,456,9,Express
+Vincent,Portrait,Impressionism,Charcoal,"30""x40""",No,Los Angeles,699,9,Free Shipping
+Jija,Wildlife,Abstract Expressionism,Watercolor,"30""x40""",No,Montreal,469,3,Standard
+Pablo,Seascape,Cubism,Watercolor,"30""x40""",No,Calgary,825,5,Standard
+Ava,Wildlife,Cubism,Mixed Media,"30""x40""",No,Montreal,197,10,Express
+Liam,Wildlife,Abstract Expressionism,Acrylic,"18""x24""",No,Toronto,272,4,Standard
+Claude,Landscape,Modern,Charcoal,"24""x36""",Yes,Toronto,294,9,Express
+Ava,Fantasy,Impressionism,Watercolor,"24""x36""",No,Chicago,308,7,Express
+Frida,Fantasy,Surrealism,Watercolor,"18""x24""",Yes,Vancouver,943,7,Express
+Emma,Landscape,Realism,Charcoal,"30""x40""",Yes,Chicago,649,10,Standard
+Noah,Portrait,Abstract Expressionism,Oil,"16""x20""",Yes,Calgary,909,8,Standard
+Noah,Wildlife,Modern,Oil,"30""x40""",No,Vancouver,707,9,Express
+Claude,Landscape,Cubism,Oil,"30""x40""",No,New York,663,4,Express
+Pablo,Landscape,Impressionism,Oil,"20""x30""",Yes,Montreal,234,3,Standard
+Ava,Seascape,Surrealism,Charcoal,"30""x40""",No,Los Angeles,368,4,Express
+Noah,Landscape,Abstract Expressionism,Mixed Media,"16""x20""",No,Toronto,581,7,Express
+Leonardo,Seascape,Abstract Expressionism,Mixed Media,"18""x24""",Yes,Calgary,816,9,Free Shipping
+Liam,Landscape,Modern,Charcoal,"30""x40""",No,New York,825,8,Standard
+Ava,Fantasy,Modern,Mixed Media,"18""x24""",No,Los Angeles,149,10,Standard
+Noah,Seascape,Abstract Expressionism,Oil,"20""x30""",Yes,Montreal,848,3,Standard
+Olivia,Landscape,Surrealism,Charcoal,"30""x40""",Yes,Miami,933,4,Free Shipping
+Olivia,Wildlife,Cubism,Oil,"24""x36""",No,Vancouver,715,9,Express
+Noah,Portrait,Cubism,Charcoal,"16""x20""",Yes,Vancouver,840,9,Free Shipping
+Frida,Seascape,Abstract Expressionism,Acrylic,"30""x40""",Yes,New York,890,8,Free Shipping
+Frida,Fantasy,Impressionism,Acrylic,"16""x20""",No,New York,456,6,Standard
+Noah,Abstract,Impressionism,Oil,"18""x24""",Yes,Montreal,539,7,Express
+Jija,Abstract,Cubism,Watercolor,"16""x20""",Yes,Montreal,205,9,Free Shipping
+Frida,Landscape,Cubism,Mixed Media,"20""x30""",No,Miami,857,9,Express
+Olivia,Still Life,Realism,Mixed Media,"16""x20""",No,Montreal,813,7,Express
+Ava,Portrait,Abstract Expressionism,Mixed Media,"20""x30""",Yes,Chicago,348,3,Express
+Leonardo,Seascape,Realism,Charcoal,"20""x30""",Yes,Miami,384,7,Free Shipping
+Claude,Still Life,Surrealism,Mixed Media,"30""x40""",No,Calgary,339,10,Standard
+Ava,Wildlife,Impressionism,Acrylic,"18""x24""",No,Toronto,469,3,Express
+Vincent,Seascape,Realism,Charcoal,"18""x24""",Yes,Toronto,875,9,Free Shipping
+Vincent,Wildlife,Realism,Oil,"20""x30""",Yes,Chicago,149,10,Free Shipping
+Vincent,Wildlife,Modern,Acrylic,"18""x24""",No,Vancouver,771,7,Standard
+Pablo,Landscape,Realism,Watercolor,"30""x40""",Yes,Chicago,719,6,Standard
+Ava,Wildlife,Modern,Charcoal,"30""x40""",Yes,Chicago,891,8,Express
+Emma,Abstract,Realism,Watercolor,"16""x20""",No,New York,245,5,Express
+Jija,Portrait,Realism,Watercolor,"18""x24""",No,Montreal,924,6,Express
+Jija,Wildlife,Surrealism,Watercolor,"18""x24""",No,Montreal,891,10,Standard
+Frida,Landscape,Surrealism,Charcoal,"18""x24""",Yes,Vancouver,933,5,Standard
+Frida,Portrait,Impressionism,Acrylic,"30""x40""",Yes,Los Angeles,891,7,Free Shipping
+Leonardo,Abstract,Realism,Oil,"18""x24""",Yes,New York,715,4,Express
+Claude,Abstract,Modern,Acrylic,"20""x30""",Yes,Chicago,938,3,Free Shipping
+Jija,Portrait,Realism,Watercolor,"16""x20""",No,Montreal,696,6,Standard
+Emma,Fantasy,Impressionism,Watercolor,"18""x24""",Yes,New York,368,9,Express
+Olivia,Landscape,Surrealism,Oil,"24""x36""",No,Chicago,528,10,Free Shipping
+Ava,Portrait,Cubism,Charcoal,"16""x20""",Yes,Vancouver,704,4,Standard
+Claude,Wildlife,Realism,Watercolor,"24""x36""",Yes,Calgary,657,9,Standard
+Vincent,Seascape,Abstract Expressionism,Oil,"18""x24""",Yes,New York,907,7,Express
+Claude,Fantasy,Modern,Charcoal,"16""x20""",No,Chicago,272,7,Standard
+Emma,Landscape,Cubism,Watercolor,"20""x30""",No,Los Angeles,404,9,Standard
+Ava,Wildlife,Cubism,Charcoal,"20""x30""",Yes,New York,161,7,Express
+Leonardo,Still Life,Abstract Expressionism,Oil,"24""x36""",Yes,Montreal,348,4,Express
+Pablo,Fantasy,Modern,Charcoal,"18""x24""",No,Toronto,879,5,Free Shipping
+Claude,Portrait,Realism,Watercolor,"30""x40""",Yes,Toronto,699,3,Free Shipping
+Vincent,Wildlife,Abstract Expressionism,Mixed Media,"24""x36""",No,Vancouver,508,9,Express
+Frida,Portrait,Surrealism,Oil,"20""x30""",Yes,Montreal,205,9,Free Shipping
+Claude,Abstract,Abstract Expressionism,Oil,"20""x30""",No,Montreal,813,4,Free Shipping
+Claude,Still Life,Realism,Watercolor,"18""x24""",No,Miami,171,6,Standard
+Emma,Still Life,Cubism,Watercolor,"18""x24""",No,New York,774,5,Express
+Emma,Still Life,Impressionism,Oil,"30""x40""",No,Miami,774,7,Express
+Jija,Landscape,Abstract Expressionism,Watercolor,"30""x40""",Yes,Montreal,640,10,Standard
+Frida,Landscape,Realism,Acrylic,"30""x40""",No,Chicago,179,9,Standard
+Liam,Seascape,Realism,Acrylic,"16""x20""",Yes,Toronto,918,7,Free Shipping
+Leonardo,Fantasy,Modern,Mixed Media,"30""x40""",Yes,Los Angeles,913,6,Free Shipping
+Claude,Wildlife,Impressionism,Oil,"24""x36""",Yes,Toronto,212,8,Express
+Olivia,Wildlife,Surrealism,Mixed Media,"18""x24""",No,Vancouver,339,6,Free Shipping
+Claude,Wildlife,Cubism,Watercolor,"20""x30""",No,Toronto,459,7,Standard
+Ava,Portrait,Realism,Watercolor,"16""x20""",No,Montreal,499,6,Free Shipping
+Emma,Seascape,Modern,Watercolor,"16""x20""",Yes,Montreal,680,9,Express
+Jija,Wildlife,Impressionism,Watercolor,"18""x24""",Yes,Montreal,222,9,Express
+Pablo,Fantasy,Impressionism,Charcoal,"24""x36""",Yes,Miami,771,3,Standard
+Olivia,Fantasy,Realism,Watercolor,"30""x40""",Yes,Montreal,161,10,Express
+Claude,Fantasy,Cubism,Oil,"16""x20""",Yes,Toronto,719,10,Free Shipping
+Ava,Still Life,Realism,Watercolor,"20""x30""",Yes,Toronto,234,6,Standard
+Frida,Portrait,Surrealism,Mixed Media,"30""x40""",Yes,Chicago,663,6,Express
+Jija,Abstract,Impressionism,Watercolor,"20""x30""",No,Montreal,368,8,Free Shipping
+Frida,Abstract,Abstract Expressionism,Mixed Media,"24""x36""",No,Toronto,516,4,Free Shipping
+Olivia,Landscape,Cubism,Charcoal,"18""x24""",Yes,Toronto,505,4,Standard
+Claude,Seascape,Realism,Oil,"30""x40""",No,Vancouver,924,3,Standard
+Claude,Fantasy,Impressionism,Charcoal,"30""x40""",No,Vancouver,396,10,Standard
+Jija,Seascape,Surrealism,Watercolor,"24""x36""",No,Montreal,734,7,Free Shipping
+Noah,Abstract,Abstract Expressionism,Watercolor,"20""x30""",Yes,Chicago,746,4,Standard
+Jija,Abstract,Abstract Expressionism,Watercolor,"18""x24""",Yes,Montreal,245,7,Free Shipping
+Liam,Wildlife,Cubism,Mixed Media,"16""x20""",No,Vancouver,683,4,Express
+Ava,Fantasy,Impressionism,Oil,"24""x36""",No,Montreal,212,4,Free Shipping
+Ava,Abstract,Modern,Oil,"18""x24""",Yes,Toronto,231,3,Express
+Vincent,Landscape,Surrealism,Watercolor,"16""x20""",Yes,Miami,528,9,Free Shipping
+Ava,Wildlife,Impressionism,Mixed Media,"20""x30""",No,Toronto,924,7,Express
+Noah,Wildlife,Modern,Charcoal,"20""x30""",Yes,Calgary,413,4,Free Shipping
+Claude,Fantasy,Surrealism,Watercolor,"18""x24""",Yes,Miami,339,7,Standard
+Jija,Abstract,Cubism,Watercolor,"16""x20""",Yes,Montreal,623,8,Standard
+Ava,Abstract,Cubism,Oil,"24""x36""",Yes,Los Angeles,640,10,Express
+Ava,Seascape,Impressionism,Watercolor,"24""x36""",No,Montreal,348,7,Express
+Frida,Abstract,Impressionism,Watercolor,"30""x40""",No,Vancouver,707,7,Standard
+Vincent,Seascape,Impressionism,Watercolor,"20""x30""",No,Calgary,854,10,Free Shipping
+Olivia,Fantasy,Realism,Mixed Media,"18""x24""",No,Miami,508,4,Standard
+Liam,Still Life,Impressionism,Watercolor,"30""x40""",No,Vancouver,943,3,Express
+Jija,Wildlife,Cubism,Watercolor,"24""x36""",No,Montreal,179,9,Free Shipping
+Claude,Fantasy,Realism,Acrylic,"24""x36""",No,New York,794,7,Express
+Ava,Abstract,Abstract Expressionism,Mixed Media,"24""x36""",Yes,New York,290,4,Free Shipping
+Vincent,Seascape,Abstract Expressionism,Acrylic,"16""x20""",No,Los Angeles,956,8,Standard
+Ava,Still Life,Realism,Watercolor,"30""x40""",No,Vancouver,854,6,Free Shipping
+Emma,Seascape,Cubism,Mixed Media,"24""x36""",No,Toronto,308,3,Express
+Pablo,Portrait,Modern,Watercolor,"20""x30""",No,Vancouver,515,6,Standard
+Pablo,Still Life,Modern,Charcoal,"30""x40""",Yes,Vancouver,868,8,Standard
+Noah,Seascape,Cubism,Acrylic,"24""x36""",No,Montreal,663,6,Standard
+Claude,Fantasy,Cubism,Oil,"16""x20""",Yes,Toronto,794,6,Free Shipping
+Liam,Landscape,Abstract Expressionism,Charcoal,"20""x30""",No,New York,539,8,Free Shipping
+Jija,Seascape,Cubism,Watercolor,"20""x30""",No,Montreal,879,8,Express
+Noah,Still Life,Realism,Watercolor,"24""x36""",Yes,Toronto,505,7,Standard
+Emma,Seascape,Cubism,Acrylic,"24""x36""",Yes,Calgary,924,7,Standard
+Emma,Abstract,Realism,Watercolor,"18""x24""",Yes,New York,657,3,Free Shipping
+Emma,Fantasy,Impressionism,Acrylic,"20""x30""",Yes,Miami,505,4,Express
+Frida,Still Life,Surrealism,Charcoal,"20""x30""",Yes,Calgary,130,3,Free Shipping
+Claude,Portrait,Modern,Acrylic,"16""x20""",Yes,Los Angeles,197,8,Standard
+Pablo,Portrait,Impressionism,Oil,"30""x40""",Yes,Vancouver,384,7,Free Shipping
+Frida,Landscape,Cubism,Oil,"18""x24""",Yes,New York,975,9,Standard
+Jija,Fantasy,Surrealism,Watercolor,"16""x20""",Yes,Montreal,699,7,Express
+Noah,Abstract,Modern,Watercolor,"18""x24""",Yes,New York,657,10,Standard
+Frida,Landscape,Realism,Acrylic,"30""x40""",No,Calgary,965,10,Free Shipping
+Noah,Seascape,Impressionism,Charcoal,"24""x36""",Yes,Calgary,205,9,Free Shipping
+Olivia,Still Life,Cubism,Acrylic,"20""x30""",Yes,Montreal,854,6,Standard
+Leonardo,Portrait,Realism,Acrylic,"16""x20""",Yes,Montreal,265,4,Free Shipping
+Pablo,Abstract,Cubism,Charcoal,"16""x20""",Yes,Chicago,840,7,Standard
+Noah,Fantasy,Abstract Expressionism,Acrylic,"30""x40""",No,Montreal,816,8,Express
+Frida,Abstract,Abstract Expressionism,Oil,"18""x24""",No,Montreal,308,5,Express
+Jija,Portrait,Impressionism,Watercolor,"24""x36""",No,Montreal,127,7,Express
+Frida,Still Life,Modern,Acrylic,"16""x20""",Yes,Chicago,774,4,Express
+Liam,Landscape,Surrealism,Mixed Media,"30""x40""",Yes,Miami,890,3,Standard
+Noah,Still Life,Realism,Acrylic,"18""x24""",No,Los Angeles,879,6,Standard
+Vincent,Fantasy,Cubism,Charcoal,"24""x36""",No,Montreal,339,6,Express
+Ava,Still Life,Modern,Watercolor,"30""x40""",No,Calgary,299,5,Free Shipping
+Olivia,Seascape,Cubism,Charcoal,"16""x20""",Yes,Toronto,938,7,Standard
+Noah,Seascape,Impressionism,Mixed Media,"24""x36""",No,Miami,515,5,Express
+Pablo,Seascape,Surrealism,Watercolor,"30""x40""",Yes,New York,348,4,Express
+Noah,Abstract,Modern,Mixed Media,"16""x20""",No,Montreal,413,4,Express
+Liam,Abstract,Surrealism,Watercolor,"16""x20""",Yes,Calgary,715,7,Express
+Leonardo,Fantasy,Realism,Oil,"20""x30""",No,New York,913,9,Express
+Claude,Wildlife,Modern,Acrylic,"24""x36""",Yes,New York,731,9,Free Shipping
+Leonardo,Wildlife,Impressionism,Acrylic,"18""x24""",No,Montreal,413,7,Free Shipping
+Ava,Portrait,Impressionism,Acrylic,"20""x30""",Yes,Miami,794,8,Free Shipping
+Claude,Landscape,Abstract Expressionism,Acrylic,"20""x30""",Yes,Los Angeles,774,9,Free Shipping
+Jija,Still Life,Surrealism,Watercolor,"16""x20""",No,Montreal,508,10,Express
+Vincent,Fantasy,Cubism,Acrylic,"20""x30""",Yes,Chicago,157,7,Standard
+Pablo,Wildlife,Impressionism,Mixed Media,"24""x36""",No,Calgary,853,10,Free Shipping
+Olivia,Seascape,Impressionism,Acrylic,"30""x40""",No,Vancouver,771,10,Free Shipping
+Pablo,Still Life,Modern,Acrylic,"18""x24""",No,Los Angeles,344,6,Standard
+Jija,Landscape,Abstract Expressionism,Watercolor,"20""x30""",No,Montreal,477,3,Express
+Noah,Portrait,Realism,Acrylic,"16""x20""",No,Miami,704,7,Express
+Vincent,Landscape,Abstract Expressionism,Watercolor,"20""x30""",No,Vancouver,413,3,Free Shipping
+Leonardo,Fantasy,Abstract Expressionism,Oil,"20""x30""",Yes,Vancouver,469,7,Express
+Pablo,Portrait,Surrealism,Watercolor,"30""x40""",Yes,Calgary,205,6,Free Shipping
+Olivia,Wildlife,Modern,Acrylic,"16""x20""",Yes,Chicago,413,10,Express
+Vincent,Seascape,Realism,Acrylic,"18""x24""",No,Chicago,857,5,Free Shipping
+Claude,Wildlife,Realism,Oil,"18""x24""",No,Toronto,368,9,Free Shipping
+Leonardo,Seascape,Surrealism,Charcoal,"16""x20""",No,New York,234,9,Standard
+Emma,Abstract,Realism,Oil,"30""x40""",Yes,New York,938,4,Free Shipping
+Frida,Seascape,Realism,Acrylic,"20""x30""",No,Miami,774,5,Standard
+Liam,Abstract,Cubism,Charcoal,"20""x30""",No,Montreal,731,3,Free Shipping
+Frida,Fantasy,Surrealism,Oil,"20""x30""",No,Los Angeles,384,5,Free Shipping
+Claude,Portrait,Modern,Charcoal,"18""x24""",Yes,Chicago,477,4,Free Shipping
+Jija,Wildlife,Modern,Watercolor,"24""x36""",Yes,Montreal,344,9,Free Shipping
+Frida,Portrait,Realism,Mixed Media,"30""x40""",No,Miami,528,7,Express
+Noah,Wildlife,Abstract Expressionism,Acrylic,"20""x30""",Yes,Montreal,450,6,Express
+Pablo,Fantasy,Surrealism,Charcoal,"16""x20""",No,Calgary,956,10,Standard
+Frida,Seascape,Modern,Acrylic,"30""x40""",Yes,Chicago,528,9,Standard
+Jija,Landscape,Surrealism,Watercolor,"16""x20""",No,Montreal,539,9,Express
+Emma,Seascape,Realism,Watercolor,"18""x24""",Yes,Toronto,913,9,Standard
+Vincent,Landscape,Impressionism,Watercolor,"30""x40""",No,Miami,909,10,Express
+Vincent,Landscape,Abstract Expressionism,Oil,"18""x24""",Yes,Miami,221,4,Express
+Emma,Landscape,Cubism,Oil,"18""x24""",No,Chicago,477,7,Free Shipping
+Vincent,Fantasy,Cubism,Charcoal,"20""x30""",Yes,Calgary,875,6,Standard
+Olivia,Landscape,Modern,Charcoal,"16""x20""",Yes,Miami,334,3,Free Shipping
+Liam,Still Life,Cubism,Mixed Media,"24""x36""",Yes,Miami,663,8,Free Shipping
+Jija,Portrait,Abstract Expressionism,Watercolor,"30""x40""",No,Montreal,649,4,Standard
+Vincent,Still Life,Abstract Expressionism,Watercolor,"24""x36""",Yes,Calgary,334,4,Free Shipping
+Pablo,Abstract,Surrealism,Mixed Media,"30""x40""",Yes,Calgary,339,4,Standard
+Pablo,Landscape,Abstract Expressionism,Watercolor,"24""x36""",Yes,Calgary,245,5,Express
+Vincent,Landscape,Modern,Acrylic,"18""x24""",Yes,Chicago,245,10,Free Shipping
+Frida,Fantasy,Modern,Charcoal,"16""x20""",No,Montreal,938,4,Express
+Olivia,Wildlife,Surrealism,Charcoal,"20""x30""",Yes,Calgary,149,10,Standard
+Claude,Fantasy,Realism,Oil,"18""x24""",No,Vancouver,205,5,Free Shipping
+Liam,Seascape,Abstract Expressionism,Charcoal,"24""x36""",Yes,Miami,499,7,Standard
+Leonardo,Still Life,Abstract Expressionism,Charcoal,"16""x20""",No,Calgary,813,4,Standard
+Jija,Landscape,Abstract Expressionism,Watercolor,"16""x20""",Yes,Montreal,515,6,Free Shipping
+Liam,Wildlife,Cubism,Charcoal,"24""x36""",No,Vancouver,657,10,Express
+Leonardo,Wildlife,Surrealism,Mixed Media,"24""x36""",No,New York,456,6,Standard
+Pablo,Wildlife,Surrealism,Charcoal,"20""x30""",Yes,Vancouver,657,10,Free Shipping
+Claude,Fantasy,Cubism,Watercolor,"20""x30""",No,Chicago,956,7,Express
+Olivia,Seascape,Abstract Expressionism,Mixed Media,"30""x40""",No,Vancouver,907,8,Free Shipping
+Liam,Fantasy,Modern,Acrylic,"20""x30""",No,Chicago,212,6,Standard
+Claude,Abstract,Modern,Mixed Media,"20""x30""",Yes,Vancouver,576,7,Standard
+Leonardo,Portrait,Impressionism,Mixed Media,"16""x20""",No,Miami,222,9,Standard
+Claude,Still Life,Realism,Acrylic,"30""x40""",Yes,Montreal,231,6,Express
+Noah,Landscape,Impressionism,Charcoal,"20""x30""",No,Los Angeles,221,10,Express
+Emma,Still Life,Impressionism,Oil,"30""x40""",No,Los Angeles,581,6,Free Shipping
+Vincent,Portrait,Impressionism,Charcoal,"20""x30""",No,Chicago,469,3,Express
+Noah,Portrait,Surrealism,Charcoal,"18""x24""",No,Chicago,205,8,Standard
+Vincent,Portrait,Cubism,Acrylic,"18""x24""",Yes,Toronto,334,7,Express
+Olivia,Abstract,Abstract Expressionism,Oil,"18""x24""",Yes,Miami,734,5,Free Shipping
+Claude,Wildlife,Cubism,Oil,"30""x40""",Yes,Chicago,581,3,Standard
+Olivia,Fantasy,Abstract Expressionism,Oil,"16""x20""",Yes,Vancouver,404,4,Standard
+Emma,Still Life,Impressionism,Mixed Media,"30""x40""",Yes,Los Angeles,943,7,Standard
+Noah,Seascape,Cubism,Oil,"30""x40""",No,New York,696,4,Standard
+Ava,Seascape,Cubism,Mixed Media,"24""x36""",Yes,Los Angeles,149,7,Express
+Jija,Landscape,Impressionism,Watercolor,"24""x36""",Yes,Montreal,576,7,Free Shipping
+Frida,Seascape,Cubism,Mixed Media,"30""x40""",Yes,Miami,704,9,Standard
+Leonardo,Still Life,Cubism,Oil,"16""x20""",No,Chicago,918,4,Standard
+Leonardo,Still Life,Modern,Watercolor,"20""x30""",No,Miami,719,3,Free Shipping
+Pablo,Portrait,Modern,Charcoal,"24""x36""",No,Vancouver,715,3,Free Shipping
+Vincent,Landscape,Surrealism,Watercolor,"16""x20""",Yes,Calgary,848,10,Express
+Olivia,Fantasy,Realism,Oil,"18""x24""",Yes,Vancouver,879,4,Free Shipping
+Jija,Still Life,Impressionism,Watercolor,"20""x30""",Yes,Montreal,515,5,Free Shipping
+Vincent,Still Life,Modern,Acrylic,"16""x20""",No,Los Angeles,680,9,Standard
+Vincent,Still Life,Surrealism,Mixed Media,"30""x40""",No,Toronto,938,10,Standard
+Olivia,Abstract,Modern,Oil,"24""x36""",No,Calgary,505,3,Standard
+Noah,Portrait,Modern,Charcoal,"24""x36""",Yes,Vancouver,221,9,Standard
+Vincent,Landscape,Abstract Expressionism,Acrylic,"16""x20""",Yes,Montreal,605,9,Standard
+Noah,Seascape,Realism,Watercolor,"18""x24""",Yes,New York,715,5,Standard
+Ava,Still Life,Cubism,Oil,"24""x36""",Yes,Toronto,231,5,Free Shipping
+Noah,Landscape,Surrealism,Acrylic,"20""x30""",No,Toronto,868,4,Free Shipping
+Jija,Still Life,Surrealism,Watercolor,"24""x36""",No,Montreal,450,4,Standard
+Ava,Seascape,Realism,Acrylic,"16""x20""",Yes,Vancouver,299,6,Standard
+Leonardo,Wildlife,Impressionism,Acrylic,"20""x30""",Yes,Calgary,222,10,Free Shipping
+Noah,Landscape,Realism,Charcoal,"18""x24""",No,Miami,231,4,Free Shipping
+Emma,Wildlife,Modern,Charcoal,"24""x36""",No,Chicago,396,8,Free Shipping
+Leonardo,Seascape,Impressionism,Acrylic,"16""x20""",Yes,Montreal,130,3,Express
+Jija,Seascape,Surrealism,Watercolor,"30""x40""",Yes,Montreal,704,4,Express
+Leonardo,Fantasy,Impressionism,Acrylic,"24""x36""",Yes,Chicago,469,9,Standard
+Leonardo,Seascape,Cubism,Charcoal,"30""x40""",No,Calgary,640,7,Express
+Emma,Portrait,Surrealism,Mixed Media,"18""x24""",No,New York,868,10,Free Shipping
+Vincent,Wildlife,Modern,Mixed Media,"16""x20""",Yes,New York,848,5,Free Shipping
+Pablo,Portrait,Surrealism,Acrylic,"24""x36""",Yes,Vancouver,127,3,Standard
+Frida,Abstract,Surrealism,Watercolor,"18""x24""",Yes,Toronto,157,4,Free Shipping
+Noah,Still Life,Modern,Charcoal,"18""x24""",Yes,Vancouver,909,9,Express
+Olivia,Seascape,Abstract Expressionism,Watercolor,"16""x20""",Yes,Miami,171,7,Free Shipping
+Liam,Wildlife,Impressionism,Acrylic,"16""x20""",Yes,Miami,918,10,Express
+Ava,Wildlife,Abstract Expressionism,Oil,"20""x30""",Yes,Los Angeles,854,10,Express
+Liam,Seascape,Abstract Expressionism,Oil,"16""x20""",No,Los Angeles,352,5,Standard
+Vincent,Abstract,Cubism,Oil,"24""x36""",Yes,Calgary,499,7,Express
+Vincent,Fantasy,Modern,Oil,"18""x24""",Yes,Montreal,161,3,Express
+Pablo,Landscape,Impressionism,Acrylic,"20""x30""",Yes,Los Angeles,657,7,Standard
+Liam,Still Life,Abstract Expressionism,Watercolor,"30""x40""",No,Chicago,404,7,Standard
+Leonardo,Seascape,Cubism,Charcoal,"18""x24""",No,Vancouver,933,7,Free Shipping
+Liam,Portrait,Surrealism,Charcoal,"24""x36""",Yes,New York,890,3,Standard
+Olivia,Landscape,Impressionism,Acrylic,"20""x30""",Yes,Toronto,450,3,Standard
+Vincent,Abstract,Realism,Mixed Media,"18""x24""",No,New York,890,4,Express
+Olivia,Abstract,Realism,Charcoal,"20""x30""",No,New York,825,5,Free Shipping
+Claude,Still Life,Surrealism,Watercolor,"24""x36""",No,New York,907,10,Express
+Leonardo,Still Life,Realism,Watercolor,"30""x40""",Yes,Vancouver,334,3,Express
+Frida,Seascape,Realism,Oil,"20""x30""",Yes,Los Angeles,640,6,Express
+Jija,Portrait,Realism,Watercolor,"20""x30""",Yes,Montreal,344,4,Free Shipping
+Jija,Landscape,Impressionism,Watercolor,"16""x20""",No,Montreal,245,9,Free Shipping
+Jija,Still Life,Abstract Expressionism,Watercolor,"16""x20""",Yes,Montreal,179,6,Express
+Emma,Portrait,Impressionism,Acrylic,"16""x20""",No,New York,785,7,Free Shipping
+Jija,Portrait,Realism,Watercolor,"20""x30""",Yes,Montreal,516,4,Express
+Frida,Abstract,Surrealism,Charcoal,"24""x36""",No,Montreal,680,4,Standard
+Pablo,Portrait,Modern,Oil,"18""x24""",Yes,Miami,605,3,Free Shipping
+Noah,Abstract,Modern,Charcoal,"30""x40""",No,Calgary,671,4,Standard
+Ava,Landscape,Realism,Acrylic,"18""x24""",No,New York,879,3,Express
+Liam,Abstract,Modern,Acrylic,"24""x36""",No,Vancouver,528,9,Express
+Olivia,Wildlife,Cubism,Mixed Media,"24""x36""",Yes,Vancouver,848,4,Free Shipping
+Pablo,Seascape,Cubism,Mixed Media,"20""x30""",Yes,Montreal,197,6,Express
+Leonardo,Abstract,Cubism,Oil,"18""x24""",No,Miami,450,10,Free Shipping
+Leonardo,Fantasy,Surrealism,Charcoal,"18""x24""",No,Vancouver,663,8,Free Shipping
+Jija,Fantasy,Cubism,Watercolor,"30""x40""",No,Montreal,528,8,Standard
+Liam,Still Life,Modern,Charcoal,"30""x40""",Yes,Calgary,605,6,Express
+Frida,Portrait,Abstract Expressionism,Watercolor,"20""x30""",No,New York,913,7,Free Shipping
+Leonardo,Wildlife,Cubism,Charcoal,"16""x20""",No,Montreal,157,9,Free Shipping
+Claude,Wildlife,Cubism,Charcoal,"20""x30""",Yes,Calgary,352,7,Free Shipping
+Emma,Wildlife,Realism,Acrylic,"20""x30""",Yes,Los Angeles,245,9,Express
+Noah,Wildlife,Abstract Expressionism,Oil,"18""x24""",Yes,New York,234,9,Standard
+Vincent,Abstract,Modern,Charcoal,"30""x40""",No,Los Angeles,774,8,Free Shipping
+Jija,Landscape,Abstract Expressionism,Watercolor,"18""x24""",Yes,Montreal,450,10,Standard
+Leonardo,Abstract,Abstract Expressionism,Mixed Media,"16""x20""",Yes,Vancouver,225,10,Standard
+Noah,Seascape,Realism,Acrylic,"30""x40""",No,Los Angeles,161,4,Standard
+Olivia,Fantasy,Cubism,Acrylic,"16""x20""",Yes,Montreal,848,9,Free Shipping
+Olivia,Wildlife,Realism,Oil,"30""x40""",No,New York,933,9,Free Shipping
+Frida,Seascape,Surrealism,Charcoal,"16""x20""",Yes,Toronto,234,7,Free Shipping
+Vincent,Landscape,Realism,Watercolor,"24""x36""",Yes,Chicago,384,5,Express
+Liam,Still Life,Surrealism,Oil,"20""x30""",No,Montreal,644,8,Standard
+Ava,Abstract,Modern,Acrylic,"18""x24""",Yes,Montreal,879,9,Free Shipping
+Pablo,Landscape,Surrealism,Watercolor,"16""x20""",Yes,Vancouver,704,6,Express
+Pablo,Portrait,Realism,Oil,"20""x30""",Yes,New York,719,7,Express
+Ava,Landscape,Surrealism,Mixed Media,"16""x20""",No,Montreal,853,3,Express
+Emma,Landscape,Realism,Charcoal,"20""x30""",No,Toronto,508,4,Standard
+Frida,Seascape,Modern,Charcoal,"30""x40""",No,Montreal,699,9,Express
+Vincent,Landscape,Impressionism,Mixed Media,"20""x30""",Yes,Vancouver,450,5,Standard
+Frida,Still Life,Realism,Mixed Media,"16""x20""",No,Toronto,221,3,Standard
+Pablo,Portrait,Realism,Oil,"30""x40""",No,Chicago,663,7,Express
+Claude,Landscape,Surrealism,Charcoal,"30""x40""",No,Chicago,657,4,Free Shipping
+Emma,Still Life,Realism,Oil,"18""x24""",No,New York,294,7,Standard
+Noah,Abstract,Abstract Expressionism,Watercolor,"24""x36""",Yes,Calgary,715,9,Free Shipping
+Emma,Wildlife,Cubism,Watercolor,"24""x36""",No,Miami,771,10,Express
+Jija,Abstract,Realism,Watercolor,"18""x24""",No,Montreal,231,6,Free Shipping
+Olivia,Still Life,Surrealism,Oil,"16""x20""",No,Los Angeles,875,6,Express
+Liam,Fantasy,Cubism,Acrylic,"16""x20""",No,Vancouver,782,8,Express
+Emma,Seascape,Surrealism,Mixed Media,"16""x20""",Yes,Toronto,231,7,Standard
+Olivia,Still Life,Surrealism,Charcoal,"24""x36""",No,New York,785,5,Express
+Frida,Wildlife,Realism,Watercolor,"20""x30""",Yes,Los Angeles,854,4,Free Shipping
+Emma,Abstract,Surrealism,Acrylic,"18""x24""",Yes,Toronto,149,3,Express
+Jija,Seascape,Cubism,Watercolor,"16""x20""",No,Montreal,918,6,Express
+Emma,Wildlife,Impressionism,Watercolor,"18""x24""",Yes,Miami,785,6,Standard
+Pablo,Landscape,Modern,Oil,"18""x24""",No,Montreal,644,7,Standard
+Claude,Abstract,Impressionism,Mixed Media,"16""x20""",No,New York,707,7,Free Shipping
+Frida,Abstract,Cubism,Charcoal,"30""x40""",No,Calgary,127,5,Standard
+Ava,Landscape,Modern,Oil,"30""x40""",No,Vancouver,539,3,Standard
+Leonardo,Landscape,Surrealism,Watercolor,"16""x20""",No,Miami,816,7,Standard
+Leonardo,Landscape,Impressionism,Acrylic,"18""x24""",Yes,Calgary,848,6,Express
+Vincent,Landscape,Abstract Expressionism,Mixed Media,"24""x36""",Yes,Miami,245,9,Standard
+Frida,Portrait,Surrealism,Watercolor,"24""x36""",Yes,Toronto,558,7,Free Shipping
+Leonardo,Landscape,Cubism,Watercolor,"20""x30""",Yes,Montreal,348,4,Standard
+Vincent,Wildlife,Abstract Expressionism,Mixed Media,"18""x24""",No,Chicago,785,6,Standard
+Frida,Still Life,Realism,Oil,"20""x30""",Yes,Los Angeles,212,7,Express
+Leonardo,Abstract,Surrealism,Charcoal,"30""x40""",Yes,Toronto,605,3,Express
+Jija,Wildlife,Abstract Expressionism,Watercolor,"24""x36""",No,Montreal,924,5,Free Shipping
+Vincent,Seascape,Surrealism,Watercolor,"16""x20""",No,Calgary,539,3,Express
+Pablo,Landscape,Impressionism,Oil,"30""x40""",Yes,New York,294,4,Express
+Ava,Wildlife,Impressionism,Oil,"20""x30""",No,Calgary,785,10,Standard
+Leonardo,Fantasy,Realism,Acrylic,"18""x24""",Yes,Montreal,663,4,Express
+Olivia,Fantasy,Modern,Oil,"30""x40""",No,New York,404,10,Express
+Leonardo,Portrait,Modern,Charcoal,"24""x36""",No,Miami,956,9,Express
+Jija,Abstract,Realism,Watercolor,"30""x40""",No,Montreal,913,9,Express
+Noah,Seascape,Cubism,Charcoal,"30""x40""",No,Montreal,605,6,Standard
+Vincent,Fantasy,Realism,Watercolor,"30""x40""",No,Montreal,857,4,Free Shipping
+Frida,Portrait,Cubism,Watercolor,"16""x20""",No,Los Angeles,348,7,Free Shipping
+Leonardo,Fantasy,Surrealism,Acrylic,"30""x40""",Yes,Calgary,179,6,Standard
+Leonardo,Still Life,Cubism,Acrylic,"20""x30""",Yes,Vancouver,854,8,Free Shipping
+Ava,Wildlife,Surrealism,Oil,"20""x30""",Yes,Los Angeles,413,10,Free Shipping
+Emma,Portrait,Cubism,Acrylic,"18""x24""",Yes,Toronto,699,10,Standard
+Liam,Wildlife,Cubism,Charcoal,"30""x40""",No,Chicago,933,3,Free Shipping
+Frida,Seascape,Modern,Charcoal,"16""x20""",No,Calgary,943,5,Express
+Pablo,Seascape,Abstract Expressionism,Charcoal,"20""x30""",No,New York,368,6,Free Shipping
+Frida,Portrait,Surrealism,Charcoal,"20""x30""",Yes,Los Angeles,785,3,Standard
+Pablo,Fantasy,Realism,Mixed Media,"16""x20""",No,New York,452,7,Express
+Ava,Seascape,Cubism,Oil,"24""x36""",Yes,Los Angeles,308,4,Free Shipping
+Liam,Still Life,Modern,Charcoal,"30""x40""",No,Los Angeles,205,7,Free Shipping
+Olivia,Fantasy,Cubism,Acrylic,"16""x20""",No,Los Angeles,879,4,Free Shipping
+Frida,Abstract,Realism,Charcoal,"30""x40""",Yes,Toronto,344,4,Standard
+Olivia,Fantasy,Realism,Oil,"20""x30""",No,Vancouver,879,9,Standard
+Noah,Landscape,Abstract Expressionism,Oil,"24""x36""",No,Toronto,265,10,Standard
+Leonardo,Portrait,Modern,Mixed Media,"24""x36""",No,Miami,450,8,Standard
+Emma,Wildlife,Impressionism,Acrylic,"18""x24""",Yes,Vancouver,649,7,Express
+Jija,Wildlife,Impressionism,Watercolor,"18""x24""",No,Montreal,459,3,Free Shipping
+Pablo,Fantasy,Cubism,Acrylic,"30""x40""",Yes,Miami,699,3,Express
+Claude,Still Life,Abstract Expressionism,Mixed Media,"18""x24""",Yes,Los Angeles,825,10,Standard
+Pablo,Abstract,Surrealism,Acrylic,"18""x24""",Yes,Vancouver,212,6,Free Shipping
+Leonardo,Wildlife,Impressionism,Acrylic,"24""x36""",Yes,Chicago,149,6,Free Shipping
+Jija,Fantasy,Cubism,Watercolor,"18""x24""",No,Montreal,179,10,Free Shipping
+Emma,Abstract,Modern,Watercolor,"18""x24""",No,Chicago,924,6,Standard
+Claude,Still Life,Abstract Expressionism,Acrylic,"18""x24""",Yes,Calgary,731,10,Standard
+Emma,Abstract,Realism,Charcoal,"18""x24""",No,Toronto,231,8,Standard
+Vincent,Still Life,Impressionism,Watercolor,"30""x40""",Yes,Chicago,913,4,Standard
+Pablo,Still Life,Abstract Expressionism,Watercolor,"16""x20""",Yes,Calgary,344,7,Free Shipping
+Ava,Fantasy,Cubism,Mixed Media,"16""x20""",Yes,Vancouver,727,8,Express
+Leonardo,Landscape,Abstract Expressionism,Oil,"16""x20""",Yes,Toronto,924,7,Free Shipping
+Emma,Landscape,Impressionism,Oil,"18""x24""",No,Montreal,746,5,Free Shipping
+Pablo,Wildlife,Modern,Acrylic,"18""x24""",No,Vancouver,771,5,Standard
+Noah,Seascape,Impressionism,Acrylic,"30""x40""",No,Miami,965,7,Express
+Ava,Wildlife,Realism,Oil,"24""x36""",Yes,Montreal,707,8,Standard
+Liam,Wildlife,Surrealism,Mixed Media,"16""x20""",No,Calgary,649,5,Standard
+Jija,Abstract,Realism,Watercolor,"18""x24""",Yes,Montreal,368,10,Free Shipping
+Noah,Portrait,Cubism,Oil,"16""x20""",No,Vancouver,933,7,Express
+Frida,Abstract,Surrealism,Watercolor,"30""x40""",No,New York,339,7,Free Shipping
+Frida,Abstract,Impressionism,Mixed Media,"16""x20""",Yes,Miami,348,5,Standard
+Claude,Fantasy,Impressionism,Charcoal,"30""x40""",Yes,Chicago,384,8,Express
+Pablo,Seascape,Abstract Expressionism,Oil,"24""x36""",Yes,New York,539,9,Express
+Olivia,Fantasy,Modern,Charcoal,"24""x36""",Yes,Montreal,868,7,Express
+Leonardo,Still Life,Abstract Expressionism,Watercolor,"18""x24""",Yes,Montreal,334,3,Express
+Pablo,Abstract,Impressionism,Mixed Media,"24""x36""",No,Chicago,245,3,Free Shipping
+Noah,Seascape,Surrealism,Mixed Media,"18""x24""",Yes,Calgary,505,4,Express
+Olivia,Portrait,Abstract Expressionism,Acrylic,"18""x24""",Yes,Los Angeles,348,9,Express
+Claude,Fantasy,Realism,Charcoal,"30""x40""",Yes,Calgary,290,7,Standard
+Frida,Portrait,Modern,Charcoal,"24""x36""",No,Vancouver,794,4,Free Shipping
+Ava,Fantasy,Impressionism,Mixed Media,"18""x24""",Yes,Calgary,222,3,Free Shipping
+Frida,Portrait,Surrealism,Charcoal,"30""x40""",Yes,Miami,680,7,Free Shipping
+Noah,Fantasy,Modern,Charcoal,"18""x24""",No,Calgary,868,7,Free Shipping
+Pablo,Landscape,Realism,Mixed Media,"18""x24""",No,Toronto,746,7,Standard
+Frida,Still Life,Impressionism,Watercolor,"16""x20""",Yes,Los Angeles,707,9,Standard
+Emma,Fantasy,Cubism,Acrylic,"16""x20""",Yes,Los Angeles,477,8,Standard
+Ava,Landscape,Abstract Expressionism,Charcoal,"18""x24""",Yes,Vancouver,696,7,Standard
+Ava,Seascape,Cubism,Oil,"16""x20""",Yes,Montreal,854,3,Free Shipping
+Noah,Still Life,Impressionism,Acrylic,"18""x24""",Yes,Miami,918,7,Standard
+Vincent,Fantasy,Impressionism,Watercolor,"18""x24""",Yes,Calgary,231,7,Free Shipping
+Liam,Portrait,Impressionism,Mixed Media,"30""x40""",No,Montreal,179,3,Express
+Leonardo,Fantasy,Impressionism,Oil,"24""x36""",Yes,Miami,727,4,Standard
+Ava,Fantasy,Modern,Acrylic,"18""x24""",Yes,Montreal,558,7,Standard
+Liam,Fantasy,Abstract Expressionism,Oil,"18""x24""",No,New York,334,8,Free Shipping
+Emma,Fantasy,Cubism,Oil,"30""x40""",No,New York,909,7,Standard
+Claude,Wildlife,Abstract Expressionism,Acrylic,"18""x24""",No,Vancouver,683,10,Standard
+Jija,Fantasy,Realism,Watercolor,"30""x40""",No,Montreal,339,8,Standard
+Pablo,Seascape,Realism,Mixed Media,"20""x30""",Yes,New York,450,8,Standard
+Jija,Fantasy,Modern,Watercolor,"18""x24""",Yes,Montreal,938,8,Express
+Noah,Fantasy,Realism,Watercolor,"16""x20""",Yes,Los Angeles,515,4,Express
+Vincent,Wildlife,Surrealism,Mixed Media,"30""x40""",Yes,Miami,965,10,Express
+Pablo,Portrait,Realism,Watercolor,"18""x24""",No,New York,290,10,Standard
+Liam,Landscape,Realism,Acrylic,"30""x40""",No,Vancouver,221,10,Standard
+Claude,Fantasy,Modern,Acrylic,"18""x24""",Yes,New York,782,5,Free Shipping
+Ava,Seascape,Surrealism,Oil,"30""x40""",No,Toronto,731,6,Standard
+Pablo,Landscape,Modern,Acrylic,"16""x20""",Yes,Calgary,404,4,Express
+Vincent,Seascape,Realism,Oil,"30""x40""",Yes,Los Angeles,352,10,Free Shipping
+Frida,Landscape,Modern,Mixed Media,"30""x40""",Yes,Toronto,294,9,Express
+Jija,Fantasy,Impressionism,Watercolor,"16""x20""",No,Montreal,707,6,Free Shipping
+Claude,Wildlife,Abstract Expressionism,Oil,"24""x36""",Yes,Toronto,924,7,Free Shipping
+Frida,Portrait,Realism,Acrylic,"24""x36""",Yes,Vancouver,663,6,Express
+Claude,Abstract,Surrealism,Oil,"30""x40""",Yes,Montreal,348,8,Standard
+Claude,Fantasy,Realism,Oil,"18""x24""",No,Montreal,913,6,Express
+Pablo,Still Life,Impressionism,Oil,"16""x20""",Yes,Toronto,222,4,Standard
+Liam,Landscape,Abstract Expressionism,Charcoal,"24""x36""",Yes,Calgary,558,7,Free Shipping
+Claude,Wildlife,Impressionism,Mixed Media,"16""x20""",No,Toronto,649,8,Express
+Vincent,Still Life,Realism,Mixed Media,"30""x40""",No,Miami,222,6,Standard
+Ava,Seascape,Abstract Expressionism,Watercolor,"18""x24""",Yes,Vancouver,450,4,Express
+Emma,Wildlife,Realism,Charcoal,"20""x30""",Yes,Montreal,179,10,Standard
+Jija,Wildlife,Realism,Watercolor,"20""x30""",No,Montreal,528,7,Free Shipping
+Jija,Wildlife,Modern,Watercolor,"18""x24""",No,Montreal,663,4,Express
+Emma,Still Life,Modern,Charcoal,"24""x36""",Yes,Vancouver,683,10,Standard
+Frida,Wildlife,Abstract Expressionism,Oil,"30""x40""",Yes,Calgary,649,5,Free Shipping
+Emma,Still Life,Realism,Charcoal,"18""x24""",No,New York,933,7,Free Shipping
+Frida,Still Life,Cubism,Oil,"16""x20""",Yes,Calgary,179,4,Standard
+Claude,Abstract,Realism,Watercolor,"30""x40""",Yes,New York,515,5,Free Shipping
+Liam,Wildlife,Abstract Expressionism,Oil,"30""x40""",Yes,Vancouver,225,9,Standard
+Ava,Seascape,Modern,Acrylic,"18""x24""",No,Los Angeles,909,5,Standard
+Leonardo,Wildlife,Cubism,Acrylic,"16""x20""",No,Toronto,857,10,Express
+Olivia,Portrait,Abstract Expressionism,Oil,"16""x20""",Yes,Chicago,558,7,Express
+Olivia,Landscape,Cubism,Acrylic,"20""x30""",Yes,Chicago,245,4,Free Shipping
+Olivia,Wildlife,Impressionism,Mixed Media,"24""x36""",Yes,Chicago,657,7,Express
+Vincent,Wildlife,Surrealism,Acrylic,"20""x30""",Yes,Los Angeles,558,7,Standard
+Noah,Still Life,Surrealism,Charcoal,"18""x24""",No,Los Angeles,265,5,Express
+Olivia,Wildlife,Realism,Charcoal,"16""x20""",Yes,Toronto,891,10,Free Shipping
+Leonardo,Seascape,Surrealism,Mixed Media,"18""x24""",Yes,Chicago,649,4,Free Shipping
+Frida,Fantasy,Impressionism,Charcoal,"30""x40""",No,Toronto,127,7,Express
+Olivia,Seascape,Modern,Mixed Media,"16""x20""",Yes,Montreal,516,7,Express
+Leonardo,Abstract,Cubism,Oil,"20""x30""",Yes,Montreal,933,3,Express
+Pablo,Abstract,Impressionism,Charcoal,"16""x20""",No,Calgary,731,10,Standard
+Vincent,Landscape,Modern,Watercolor,"18""x24""",Yes,Chicago,891,7,Standard
+Liam,Still Life,Cubism,Acrylic,"20""x30""",Yes,Vancouver,890,10,Standard
+Liam,Landscape,Cubism,Mixed Media,"16""x20""",No,Vancouver,907,10,Free Shipping
+Olivia,Portrait,Modern,Oil,"30""x40""",No,Miami,456,3,Express
+Leonardo,Landscape,Surrealism,Acrylic,"16""x20""",No,Calgary,225,7,Standard
+Vincent,Abstract,Surrealism,Oil,"20""x30""",No,Los Angeles,868,3,Standard
+Olivia,Fantasy,Impressionism,Oil,"18""x24""",Yes,Montreal,663,7,Express
+Ava,Fantasy,Impressionism,Acrylic,"24""x36""",No,Toronto,699,9,Free Shipping
+Leonardo,Still Life,Abstract Expressionism,Acrylic,"30""x40""",Yes,Chicago,774,3,Free Shipping
+Olivia,Landscape,Impressionism,Charcoal,"30""x40""",No,Montreal,339,9,Standard
+Noah,Landscape,Cubism,Watercolor,"30""x40""",Yes,Montreal,943,5,Express
+Liam,Still Life,Modern,Charcoal,"24""x36""",No,New York,913,7,Express
+Noah,Landscape,Realism,Watercolor,"24""x36""",Yes,New York,450,8,Express
+Claude,Abstract,Surrealism,Charcoal,"16""x20""",No,Los Angeles,649,9,Free Shipping
+Leonardo,Abstract,Abstract Expressionism,Charcoal,"16""x20""",Yes,Chicago,404,8,Express
+Olivia,Landscape,Impressionism,Acrylic,"30""x40""",No,Vancouver,649,9,Standard
+Noah,Seascape,Abstract Expressionism,Watercolor,"18""x24""",No,Toronto,699,9,Standard
+Liam,Landscape,Modern,Acrylic,"20""x30""",Yes,Calgary,771,3,Standard
+Liam,Wildlife,Modern,Acrylic,"20""x30""",No,Miami,368,8,Free Shipping
+Noah,Wildlife,Cubism,Acrylic,"18""x24""",Yes,New York,459,9,Standard
+Emma,Seascape,Surrealism,Watercolor,"24""x36""",No,Los Angeles,879,5,Free Shipping
+Liam,Fantasy,Cubism,Charcoal,"16""x20""",No,Toronto,813,6,Free Shipping
+Leonardo,Seascape,Cubism,Mixed Media,"16""x20""",No,New York,294,8,Express
+Pablo,Landscape,Cubism,Mixed Media,"24""x36""",Yes,Montreal,854,4,Standard
+Emma,Abstract,Modern,Oil,"20""x30""",Yes,Chicago,339,7,Standard
+Leonardo,Landscape,Surrealism,Watercolor,"16""x20""",No,Vancouver,640,4,Standard
+Noah,Seascape,Modern,Charcoal,"20""x30""",No,Los Angeles,746,5,Standard
+Noah,Still Life,Abstract Expressionism,Charcoal,"24""x36""",No,Los Angeles,222,4,Express
+Noah,Wildlife,Abstract Expressionism,Acrylic,"16""x20""",No,Montreal,649,7,Free Shipping
+Liam,Wildlife,Surrealism,Charcoal,"16""x20""",No,Toronto,657,10,Free Shipping
+Pablo,Seascape,Surrealism,Acrylic,"24""x36""",Yes,Los Angeles,161,9,Standard
+Noah,Landscape,Abstract Expressionism,Watercolor,"18""x24""",Yes,Vancouver,734,6,Standard
+Liam,Seascape,Modern,Watercolor,"24""x36""",Yes,Toronto,384,10,Express
+Claude,Seascape,Impressionism,Watercolor,"30""x40""",No,Chicago,840,7,Express
+Pablo,Abstract,Modern,Watercolor,"24""x36""",No,Toronto,339,4,Standard
+Pablo,Wildlife,Modern,Oil,"16""x20""",No,Montreal,943,4,Standard
+Liam,Seascape,Abstract Expressionism,Mixed Media,"18""x24""",Yes,New York,171,6,Free Shipping
+Claude,Still Life,Impressionism,Acrylic,"24""x36""",Yes,Montreal,404,10,Express
+Frida,Still Life,Surrealism,Mixed Media,"18""x24""",No,Montreal,719,3,Free Shipping
+Leonardo,Portrait,Realism,Charcoal,"20""x30""",No,Chicago,699,8,Standard
+Emma,Seascape,Cubism,Mixed Media,"18""x24""",Yes,Chicago,868,6,Free Shipping
+Olivia,Seascape,Surrealism,Oil,"30""x40""",No,Toronto,339,10,Free Shipping
+Vincent,Seascape,Abstract Expressionism,Mixed Media,"30""x40""",Yes,Vancouver,299,7,Standard
+Claude,Fantasy,Modern,Mixed Media,"30""x40""",No,Montreal,785,4,Express
+Noah,Seascape,Modern,Charcoal,"16""x20""",No,Vancouver,477,4,Free Shipping
+Pablo,Abstract,Impressionism,Charcoal,"24""x36""",Yes,Chicago,875,8,Standard
+Olivia,Portrait,Surrealism,Watercolor,"18""x24""",No,Toronto,265,9,Express
+Jija,Still Life,Impressionism,Watercolor,"30""x40""",No,Montreal,875,5,Standard
+Jija,Portrait,Abstract Expressionism,Watercolor,"24""x36""",Yes,Montreal,890,3,Express
+Pablo,Abstract,Realism,Oil,"30""x40""",No,New York,640,9,Standard
+Emma,Wildlife,Cubism,Charcoal,"20""x30""",No,Los Angeles,528,7,Standard
+Ava,Still Life,Impressionism,Acrylic,"16""x20""",No,Los Angeles,924,8,Express
+Jija,Still Life,Abstract Expressionism,Watercolor,"20""x30""",Yes,Montreal,825,4,Standard
+Vincent,Seascape,Impressionism,Watercolor,"18""x24""",No,Vancouver,853,6,Express
+Frida,Wildlife,Modern,Acrylic,"24""x36""",No,New York,825,3,Express
+Emma,Landscape,Impressionism,Charcoal,"18""x24""",Yes,New York,225,3,Express
+Vincent,Fantasy,Surrealism,Acrylic,"18""x24""",Yes,Toronto,499,8,Standard
+Olivia,Seascape,Cubism,Mixed Media,"16""x20""",No,Miami,384,7,Express
+Leonardo,Landscape,Abstract Expressionism,Watercolor,"24""x36""",No,Toronto,644,4,Free Shipping
+Leonardo,Portrait,Realism,Charcoal,"18""x24""",No,Vancouver,605,7,Express
+Emma,Wildlife,Cubism,Oil,"30""x40""",No,Montreal,890,3,Express
+Frida,Fantasy,Abstract Expressionism,Watercolor,"20""x30""",Yes,Los Angeles,774,7,Free Shipping
+Olivia,Wildlife,Realism,Charcoal,"16""x20""",Yes,Calgary,127,6,Free Shipping
+Ava,Landscape,Cubism,Acrylic,"16""x20""",Yes,Miami,558,5,Express
+Pablo,Seascape,Impressionism,Charcoal,"18""x24""",No,Toronto,231,10,Express
+Ava,Still Life,Impressionism,Mixed Media,"16""x20""",Yes,Miami,965,7,Free Shipping
+Olivia,Wildlife,Surrealism,Charcoal,"24""x36""",No,Montreal,130,7,Express
+Claude,Seascape,Cubism,Watercolor,"30""x40""",Yes,Miami,499,3,Free Shipping
+Frida,Abstract,Surrealism,Mixed Media,"20""x30""",No,Calgary,157,3,Express
+Frida,Abstract,Cubism,Charcoal,"24""x36""",No,Miami,848,7,Standard
+Olivia,Seascape,Impressionism,Oil,"16""x20""",No,New York,704,4,Free Shipping
+Leonardo,Fantasy,Surrealism,Charcoal,"20""x30""",No,Calgary,339,4,Standard
+Liam,Portrait,Impressionism,Watercolor,"16""x20""",No,Miami,890,7,Standard
+Pablo,Portrait,Cubism,Charcoal,"20""x30""",Yes,Miami,933,5,Free Shipping
+Noah,Seascape,Impressionism,Watercolor,"16""x20""",No,Calgary,907,10,Free Shipping
+Vincent,Seascape,Abstract Expressionism,Watercolor,"24""x36""",Yes,Chicago,956,6,Free Shipping
+Olivia,Abstract,Surrealism,Charcoal,"20""x30""",No,Montreal,782,7,Free Shipping
+Claude,Still Life,Impressionism,Mixed Media,"24""x36""",No,Calgary,456,4,Free Shipping
+Vincent,Seascape,Modern,Watercolor,"24""x36""",Yes,Montreal,299,9,Standard
+Ava,Portrait,Cubism,Mixed Media,"30""x40""",No,Toronto,771,4,Standard
+Olivia,Landscape,Realism,Charcoal,"30""x40""",Yes,Toronto,680,5,Express
+Liam,Abstract,Modern,Mixed Media,"20""x30""",Yes,Calgary,384,5,Free Shipping
+Claude,Seascape,Impressionism,Oil,"24""x36""",No,Los Angeles,965,10,Express
+Jija,Portrait,Surrealism,Watercolor,"20""x30""",No,Montreal,848,6,Standard
+Noah,Abstract,Realism,Charcoal,"18""x24""",No,Los Angeles,245,5,Standard
+Pablo,Portrait,Abstract Expressionism,Acrylic,"20""x30""",No,Chicago,933,9,Express
+Vincent,Wildlife,Realism,Acrylic,"24""x36""",Yes,Chicago,384,5,Free Shipping
+Jija,Landscape,Abstract Expressionism,Watercolor,"16""x20""",No,Montreal,222,9,Express
+Claude,Portrait,Realism,Oil,"30""x40""",No,Vancouver,663,5,Standard
+Olivia,Landscape,Impressionism,Watercolor,"20""x30""",Yes,Chicago,516,9,Express
+Emma,Wildlife,Surrealism,Acrylic,"18""x24""",Yes,Montreal,623,9,Standard
+Noah,Abstract,Impressionism,Oil,"24""x36""",No,Los Angeles,907,10,Express
+Ava,Seascape,Impressionism,Charcoal,"16""x20""",No,Montreal,975,5,Free Shipping
+Frida,Wildlife,Realism,Oil,"18""x24""",No,Los Angeles,558,8,Standard
+Jija,Wildlife,Realism,Watercolor,"20""x30""",Yes,Montreal,875,6,Express
+Noah,Fantasy,Surrealism,Charcoal,"20""x30""",Yes,Montreal,234,9,Free Shipping
+Emma,Still Life,Impressionism,Charcoal,"24""x36""",Yes,Toronto,907,7,Express
+Ava,Wildlife,Realism,Watercolor,"16""x20""",Yes,Toronto,719,9,Standard
+Liam,Still Life,Realism,Oil,"16""x20""",No,Chicago,245,5,Free Shipping
+Vincent,Wildlife,Modern,Mixed Media,"24""x36""",No,Calgary,396,5,Express
+Jija,Still Life,Surrealism,Watercolor,"18""x24""",Yes,Montreal,539,7,Free Shipping
+Noah,Still Life,Realism,Acrylic,"18""x24""",Yes,Montreal,782,8,Free Shipping
+Emma,Wildlife,Realism,Watercolor,"18""x24""",No,Montreal,975,9,Standard
+Liam,Fantasy,Modern,Watercolor,"24""x36""",Yes,Los Angeles,719,4,Standard
+Noah,Wildlife,Cubism,Watercolor,"24""x36""",No,Chicago,384,7,Free Shipping
+Pablo,Landscape,Surrealism,Watercolor,"16""x20""",Yes,Montreal,179,4,Standard
+Jija,Portrait,Cubism,Watercolor,"16""x20""",Yes,Montreal,452,8,Free Shipping
+Jija,Seascape,Realism,Watercolor,"18""x24""",No,Montreal,558,8,Free Shipping
+Vincent,Landscape,Impressionism,Watercolor,"20""x30""",No,Los Angeles,197,5,Free Shipping
+Claude,Still Life,Cubism,Mixed Media,"18""x24""",Yes,Chicago,956,4,Express
+Jija,Fantasy,Impressionism,Watercolor,"20""x30""",Yes,Montreal,157,6,Free Shipping
+Pablo,Portrait,Surrealism,Watercolor,"24""x36""",No,Toronto,704,8,Free Shipping
+Pablo,Abstract,Modern,Watercolor,"24""x36""",Yes,Montreal,913,7,Express
+Pablo,Still Life,Impressionism,Watercolor,"30""x40""",No,Chicago,127,6,Standard
+Olivia,Portrait,Realism,Watercolor,"24""x36""",No,Montreal,339,10,Free Shipping
+Claude,Still Life,Cubism,Acrylic,"20""x30""",Yes,Calgary,771,6,Free Shipping
+Pablo,Wildlife,Impressionism,Oil,"18""x24""",No,Vancouver,890,5,Free Shipping
+Pablo,Still Life,Modern,Oil,"16""x20""",No,Vancouver,816,3,Free Shipping
+Frida,Still Life,Abstract Expressionism,Acrylic,"30""x40""",No,Miami,581,9,Free Shipping
+Vincent,Abstract,Modern,Watercolor,"20""x30""",No,New York,879,7,Free Shipping
+Leonardo,Landscape,Impressionism,Mixed Media,"18""x24""",No,New York,840,10,Free Shipping
+Leonardo,Still Life,Realism,Oil,"16""x20""",No,Toronto,245,6,Standard
+Claude,Seascape,Cubism,Acrylic,"20""x30""",No,Vancouver,245,4,Free Shipping
+Noah,Still Life,Modern,Mixed Media,"18""x24""",No,Calgary,875,10,Express
+Liam,Wildlife,Abstract Expressionism,Charcoal,"30""x40""",No,New York,875,8,Standard
+Ava,Fantasy,Impressionism,Mixed Media,"16""x20""",No,Calgary,384,5,Express
+Jija,Wildlife,Cubism,Watercolor,"18""x24""",No,Montreal,130,3,Express
+Pablo,Seascape,Realism,Acrylic,"18""x24""",No,Montreal,179,10,Standard
+Ava,Seascape,Abstract Expressionism,Mixed Media,"20""x30""",Yes,Toronto,774,8,Standard
+Emma,Landscape,Modern,Charcoal,"24""x36""",Yes,Chicago,171,9,Express
+Pablo,Fantasy,Impressionism,Acrylic,"30""x40""",Yes,Chicago,348,6,Free Shipping
+Frida,Seascape,Surrealism,Watercolor,"16""x20""",No,Miami,222,10,Free Shipping
+Liam,Still Life,Surrealism,Oil,"18""x24""",Yes,Calgary,924,10,Standard
+Leonardo,Portrait,Abstract Expressionism,Acrylic,"16""x20""",Yes,Vancouver,683,6,Standard
+Noah,Portrait,Modern,Acrylic,"20""x30""",Yes,Montreal,663,3,Standard
+Noah,Portrait,Impressionism,Mixed Media,"30""x40""",Yes,Vancouver,212,6,Standard
+Claude,Seascape,Cubism,Charcoal,"20""x30""",Yes,Montreal,605,3,Free Shipping
+Leonardo,Fantasy,Modern,Charcoal,"24""x36""",No,Los Angeles,452,6,Standard
+Ava,Fantasy,Surrealism,Acrylic,"30""x40""",Yes,Miami,225,3,Free Shipping
+Frida,Wildlife,Impressionism,Charcoal,"20""x30""",Yes,Vancouver,290,5,Express
+Claude,Landscape,Cubism,Mixed Media,"16""x20""",Yes,Chicago,875,4,Standard
+Leonardo,Portrait,Surrealism,Charcoal,"20""x30""",Yes,Toronto,782,7,Free Shipping
+Leonardo,Portrait,Modern,Mixed Media,"30""x40""",Yes,Chicago,715,9,Free Shipping
+Noah,Still Life,Abstract Expressionism,Oil,"16""x20""",Yes,New York,413,7,Standard
+Jija,Landscape,Cubism,Watercolor,"30""x40""",Yes,Montreal,640,3,Express
+Noah,Fantasy,Realism,Acrylic,"24""x36""",No,Toronto,891,9,Standard
+Emma,Abstract,Modern,Acrylic,"30""x40""",No,Montreal,774,9,Standard
+Liam,Fantasy,Abstract Expressionism,Charcoal,"24""x36""",Yes,Miami,771,6,Free Shipping
+Frida,Seascape,Cubism,Oil,"18""x24""",No,Montreal,265,8,Standard
+Liam,Portrait,Impressionism,Acrylic,"16""x20""",No,Calgary,924,8,Standard
+Frida,Abstract,Realism,Watercolor,"30""x40""",Yes,Miami,719,4,Free Shipping
+Olivia,Seascape,Modern,Oil,"24""x36""",Yes,Toronto,171,4,Free Shipping
+Ava,Landscape,Cubism,Acrylic,"16""x20""",Yes,Toronto,205,5,Free Shipping
+Pablo,Abstract,Realism,Mixed Media,"24""x36""",Yes,Miami,459,10,Free Shipping
+Emma,Fantasy,Abstract Expressionism,Charcoal,"24""x36""",Yes,Montreal,384,7,Free Shipping
+Pablo,Landscape,Cubism,Oil,"16""x20""",Yes,Los Angeles,746,9,Standard
+Jija,Portrait,Abstract Expressionism,Watercolor,"24""x36""",No,Montreal,294,8,Standard
+Jija,Portrait,Impressionism,Watercolor,"24""x36""",No,Montreal,848,5,Express
+Emma,Landscape,Modern,Mixed Media,"30""x40""",No,Miami,813,4,Express
+Vincent,Seascape,Surrealism,Charcoal,"30""x40""",No,Calgary,222,4,Free Shipping
+Emma,Still Life,Impressionism,Oil,"30""x40""",No,Chicago,623,5,Free Shipping
+Frida,Landscape,Surrealism,Charcoal,"18""x24""",Yes,Chicago,956,9,Standard
+Liam,Portrait,Modern,Acrylic,"20""x30""",No,Calgary,499,10,Express
+Emma,Portrait,Modern,Oil,"16""x20""",No,Montreal,245,6,Standard
+Claude,Fantasy,Abstract Expressionism,Oil,"30""x40""",No,Vancouver,344,7,Express
+Vincent,Still Life,Modern,Mixed Media,"18""x24""",Yes,Los Angeles,875,7,Standard
+Noah,Landscape,Realism,Watercolor,"18""x24""",No,Miami,623,10,Free Shipping
+Ava,Fantasy,Abstract Expressionism,Oil,"20""x30""",Yes,New York,294,6,Express
+Emma,Abstract,Abstract Expressionism,Mixed Media,"24""x36""",Yes,Calgary,516,9,Free Shipping
+Vincent,Fantasy,Abstract Expressionism,Acrylic,"20""x30""",No,Calgary,205,10,Standard
+Vincent,Portrait,Cubism,Oil,"18""x24""",No,Miami,505,3,Express
+Noah,Fantasy,Abstract Expressionism,Oil,"24""x36""",No,New York,771,6,Free Shipping
+Emma,Portrait,Abstract Expressionism,Acrylic,"16""x20""",Yes,Miami,640,7,Express
+Leonardo,Wildlife,Realism,Mixed Media,"24""x36""",No,Montreal,459,4,Free Shipping
+Leonardo,Portrait,Abstract Expressionism,Oil,"20""x30""",No,Los Angeles,891,6,Express
+Olivia,Portrait,Impressionism,Acrylic,"24""x36""",No,New York,508,3,Free Shipping
+Jija,Landscape,Impressionism,Watercolor,"18""x24""",Yes,Montreal,384,4,Free Shipping
+Jija,Abstract,Modern,Watercolor,"20""x30""",Yes,Montreal,696,3,Standard
+Olivia,Portrait,Impressionism,Acrylic,"18""x24""",Yes,New York,853,10,Standard
+Frida,Landscape,Abstract Expressionism,Oil,"16""x20""",No,Toronto,368,8,Standard
+Vincent,Still Life,Realism,Oil,"20""x30""",Yes,Toronto,450,8,Express
+Jija,Landscape,Impressionism,Watercolor,"16""x20""",No,Montreal,938,4,Free Shipping
+Vincent,Seascape,Impressionism,Mixed Media,"30""x40""",Yes,Vancouver,857,8,Express
+Emma,Landscape,Abstract Expressionism,Charcoal,"24""x36""",No,New York,943,6,Free Shipping
+Jija,Still Life,Modern,Watercolor,"20""x30""",Yes,Montreal,368,4,Free Shipping
+Emma,Still Life,Impressionism,Charcoal,"18""x24""",No,Miami,696,9,Free Shipping
+Olivia,Still Life,Surrealism,Acrylic,"18""x24""",No,Montreal,813,5,Standard
+Jija,Seascape,Abstract Expressionism,Watercolor,"18""x24""",Yes,Montreal,938,5,Express
+Pablo,Abstract,Modern,Oil,"20""x30""",No,Los Angeles,290,8,Express
+Leonardo,Landscape,Realism,Oil,"18""x24""",No,New York,924,5,Express
+Olivia,Wildlife,Modern,Charcoal,"16""x20""",Yes,Vancouver,127,7,Standard
+Emma,Wildlife,Modern,Mixed Media,"18""x24""",No,Montreal,225,8,Express
+Liam,Abstract,Modern,Oil,"30""x40""",No,Calgary,265,9,Standard
+Liam,Wildlife,Modern,Watercolor,"18""x24""",No,Calgary,499,3,Free Shipping
+Frida,Landscape,Surrealism,Acrylic,"18""x24""",Yes,Calgary,515,9,Express
+Frida,Portrait,Realism,Acrylic,"24""x36""",No,Chicago,459,3,Express
+Pablo,Fantasy,Cubism,Oil,"30""x40""",No,Vancouver,450,8,Standard
+Vincent,Landscape,Modern,Acrylic,"16""x20""",Yes,Miami,396,7,Free Shipping
+Vincent,Still Life,Surrealism,Charcoal,"20""x30""",Yes,Los Angeles,352,5,Free Shipping
+Pablo,Landscape,Abstract Expressionism,Charcoal,"18""x24""",Yes,Vancouver,205,7,Free Shipping
+Claude,Still Life,Modern,Oil,"24""x36""",Yes,Montreal,334,7,Standard
+Frida,Wildlife,Surrealism,Watercolor,"16""x20""",Yes,New York,469,7,Standard
+Jija,Landscape,Surrealism,Watercolor,"18""x24""",No,Montreal,848,3,Standard
+Vincent,Wildlife,Impressionism,Oil,"18""x24""",No,Chicago,907,6,Express
+Liam,Fantasy,Cubism,Watercolor,"30""x40""",Yes,Toronto,794,5,Free Shipping
+Liam,Abstract,Modern,Watercolor,"16""x20""",No,Montreal,516,10,Standard
+Ava,Fantasy,Abstract Expressionism,Oil,"16""x20""",No,Calgary,731,10,Standard
+Emma,Seascape,Modern,Charcoal,"16""x20""",No,Calgary,576,7,Express
+Vincent,Portrait,Modern,Watercolor,"30""x40""",Yes,Miami,785,9,Express
+Ava,Portrait,Impressionism,Charcoal,"20""x30""",Yes,Miami,704,10,Free Shipping
+Leonardo,Portrait,Abstract Expressionism,Watercolor,"18""x24""",No,Calgary,774,6,Free Shipping
+Jija,Wildlife,Cubism,Watercolor,"20""x30""",Yes,Montreal,683,4,Free Shipping
+Liam,Still Life,Impressionism,Charcoal,"24""x36""",No,Calgary,459,9,Standard
+Leonardo,Wildlife,Abstract Expressionism,Charcoal,"24""x36""",No,Miami,943,9,Express
+Emma,Landscape,Modern,Oil,"24""x36""",No,Montreal,344,3,Free Shipping
+Olivia,Seascape,Surrealism,Mixed Media,"20""x30""",Yes,Calgary,663,4,Free Shipping
+Claude,Landscape,Modern,Mixed Media,"24""x36""",Yes,New York,205,6,Express
+Frida,Portrait,Impressionism,Charcoal,"18""x24""",No,Vancouver,161,4,Standard
+Pablo,Seascape,Cubism,Mixed Media,"18""x24""",No,Chicago,657,5,Express
+Ava,Portrait,Surrealism,Acrylic,"20""x30""",No,Calgary,294,9,Free Shipping
+Pablo,Still Life,Surrealism,Acrylic,"18""x24""",Yes,Calgary,794,5,Free Shipping
+Pablo,Still Life,Modern,Watercolor,"24""x36""",No,Montreal,413,10,Express
+Pablo,Abstract,Realism,Oil,"16""x20""",Yes,Toronto,221,7,Standard
+Vincent,Portrait,Impressionism,Charcoal,"20""x30""",No,Toronto,890,6,Express
+Jija,Seascape,Realism,Watercolor,"16""x20""",Yes,Montreal,404,7,Express
+Pablo,Portrait,Cubism,Oil,"24""x36""",Yes,Toronto,396,7,Free Shipping
+Jija,Fantasy,Modern,Watercolor,"18""x24""",Yes,Montreal,868,10,Standard
+Frida,Still Life,Impressionism,Watercolor,"18""x24""",Yes,Toronto,671,4,Free Shipping
+Noah,Fantasy,Impressionism,Oil,"20""x30""",No,Vancouver,581,7,Free Shipping
+Emma,Portrait,Modern,Charcoal,"16""x20""",Yes,Los Angeles,344,4,Express
+Olivia,Fantasy,Modern,Acrylic,"24""x36""",No,Calgary,294,3,Standard
+Ava,Landscape,Impressionism,Charcoal,"16""x20""",Yes,New York,222,7,Express
+Claude,Seascape,Surrealism,Mixed Media,"24""x36""",Yes,Miami,299,4,Standard
+Frida,Abstract,Realism,Acrylic,"24""x36""",Yes,Miami,848,7,Free Shipping
+Claude,Portrait,Impressionism,Watercolor,"24""x36""",Yes,Chicago,127,5,Express
+Liam,Abstract,Modern,Acrylic,"18""x24""",Yes,Vancouver,234,9,Express
+Olivia,Abstract,Impressionism,Charcoal,"30""x40""",Yes,Vancouver,734,7,Standard
+Ava,Abstract,Realism,Charcoal,"18""x24""",No,Montreal,734,9,Express
+Noah,Wildlife,Abstract Expressionism,Charcoal,"20""x30""",No,Calgary,671,7,Free Shipping
+Leonardo,Landscape,Abstract Expressionism,Mixed Media,"16""x20""",Yes,Miami,731,9,Standard
+Noah,Abstract,Surrealism,Charcoal,"30""x40""",Yes,Chicago,965,4,Free Shipping
+Leonardo,Landscape,Cubism,Charcoal,"18""x24""",Yes,New York,299,10,Standard
+Emma,Landscape,Realism,Oil,"18""x24""",Yes,Miami,231,10,Standard
+Frida,Landscape,Cubism,Charcoal,"30""x40""",Yes,Montreal,222,8,Express
+Noah,Landscape,Cubism,Oil,"16""x20""",No,New York,508,9,Standard
+Liam,Still Life,Cubism,Mixed Media,"18""x24""",Yes,New York,719,4,Standard
+Frida,Seascape,Abstract Expressionism,Mixed Media,"18""x24""",No,Vancouver,771,10,Standard
+Liam,Still Life,Surrealism,Mixed Media,"20""x30""",No,Miami,515,9,Express
+Noah,Fantasy,Impressionism,Charcoal,"30""x40""",Yes,Calgary,130,6,Standard
+Frida,Fantasy,Realism,Oil,"24""x36""",No,Calgary,943,9,Standard
+Liam,Abstract,Cubism,Charcoal,"18""x24""",No,Toronto,857,6,Free Shipping
+Olivia,Portrait,Abstract Expressionism,Acrylic,"24""x36""",Yes,Calgary,918,10,Express
+Frida,Abstract,Cubism,Acrylic,"18""x24""",No,Toronto,891,9,Express
+Noah,Abstract,Cubism,Watercolor,"24""x36""",No,Miami,707,3,Standard
+Olivia,Seascape,Modern,Charcoal,"30""x40""",Yes,Calgary,771,10,Free Shipping
+Pablo,Wildlife,Realism,Mixed Media,"30""x40""",No,New York,469,5,Free Shipping
+Leonardo,Fantasy,Modern,Watercolor,"18""x24""",Yes,Chicago,943,10,Express
+Emma,Landscape,Modern,Oil,"18""x24""",No,Toronto,469,9,Express
+Liam,Portrait,Impressionism,Mixed Media,"30""x40""",Yes,Los Angeles,605,6,Express
+Jija,Fantasy,Impressionism,Watercolor,"18""x24""",No,Montreal,746,10,Free Shipping

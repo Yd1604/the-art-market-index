@@ -1,0 +1,7 @@
+Features,Model,MAE,RMSE,R2
+Original Features,Dummy Regressor,227.548,257.8228,-0.0023
+Original Features,Linear Regression,228.9321,260.7509,-0.0252
+Original Features,Random Forest,233.8301,271.4994,-0.1114
+Engineered Features,Dummy Regressor,227.548,257.8228,-0.0023
+Engineered Features,Linear Regression,228.8658,260.6737,-0.0247
+Engineered Features,Random Forest,235.0771,272.2717,-0.1177
